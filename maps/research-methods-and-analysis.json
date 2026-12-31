@@ -1,0 +1,2647 @@
+{
+  "title": "Research Methods and Analysis",
+  "twoSided": true,
+  "nodes": [
+    {
+      "id": "n1",
+      "parent": null,
+      "text": "Research Methods and Analysis",
+      "x": 0,
+      "y": 0,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n2",
+      "parent": "n1",
+      "text": "Research Process, Methodology and Design",
+      "x": 260,
+      "y": -3618.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n3",
+      "parent": "n2",
+      "text": "Foundations of research",
+      "x": 520,
+      "y": -4481.25,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n4",
+      "parent": "n3",
+      "text": "💡 Methodology = logic and justification of inquiry",
+      "x": 780,
+      "y": -4593.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n5",
+      "parent": "n3",
+      "text": "💡 Method = systematic strategy for collecting and analysing evidence",
+      "x": 780,
+      "y": -4518.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n6",
+      "parent": "n3",
+      "text": "💡 Technique = specific instrument or procedure, such as interview guide or questionnaire",
+      "x": 780,
+      "y": -4443.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n7",
+      "parent": "n3",
+      "text": "💡 Research design = overall plan connecting question, concepts, population, sampling, collection, analysis and ethics",
+      "x": 780,
+      "y": -4368.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n8",
+      "parent": "n2",
+      "text": "Research process",
+      "x": 520,
+      "y": -3956.25,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n9",
+      "parent": "n8",
+      "text": "Identify research problem and define its scope",
+      "x": 780,
+      "y": -4293.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n10",
+      "parent": "n8",
+      "text": "Review literature to identify gaps, debates and concepts",
+      "x": 780,
+      "y": -4218.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n11",
+      "parent": "n8",
+      "text": "Formulate objectives, research questions and theoretical framework",
+      "x": 780,
+      "y": -4143.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n12",
+      "parent": "n8",
+      "text": "Define concepts and operationalise them into observable indicators where appropriate",
+      "x": 780,
+      "y": -4068.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n13",
+      "parent": "n8",
+      "text": "Select research design and methods according to question and ethical constraints",
+      "x": 780,
+      "y": -3993.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n14",
+      "parent": "n8",
+      "text": "Define universe, sampling frame, unit of analysis and sampling strategy",
+      "x": 780,
+      "y": -3918.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n15",
+      "parent": "n8",
+      "text": "Prepare tools, conduct pilot study and revise instruments",
+      "x": 780,
+      "y": -3843.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n16",
+      "parent": "n8",
+      "text": "Collect data systematically and maintain field records",
+      "x": 780,
+      "y": -3768.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n17",
+      "parent": "n8",
+      "text": "Process and analyse data; test propositions or develop themes",
+      "x": 780,
+      "y": -3693.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n18",
+      "parent": "n8",
+      "text": "Interpret findings, assess quality, report limitations and conclusions",
+      "x": 780,
+      "y": -3618.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n19",
+      "parent": "n2",
+      "text": "Research designs",
+      "x": 520,
+      "y": -3356.25,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n20",
+      "parent": "n19",
+      "text": "Exploratory design clarifies poorly understood issues, concepts and possible hypotheses",
+      "x": 780,
+      "y": -3543.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n21",
+      "parent": "n19",
+      "text": "Descriptive design maps characteristics or distribution of a phenomenon",
+      "x": 780,
+      "y": -3468.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n22",
+      "parent": "n19",
+      "text": "Explanatory or analytical design examines relationships and possible causal mechanisms",
+      "x": 780,
+      "y": -3393.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n23",
+      "parent": "n19",
+      "text": "Experimental design manipulates an independent variable and compares outcomes while controlling alternatives",
+      "x": 780,
+      "y": -3318.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n24",
+      "parent": "n19",
+      "text": "Cross-sectional design collects data at one point or short period; weak for temporal ordering",
+      "x": 780,
+      "y": -3243.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n25",
+      "parent": "n19",
+      "text": "Longitudinal design follows units or populations over time; captures change but faces attrition and cost",
+      "x": 780,
+      "y": -3168.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n26",
+      "parent": "n2",
+      "text": "Research purpose and units",
+      "x": 520,
+      "y": -2756.25,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n27",
+      "parent": "n26",
+      "text": "Basic research advances conceptual or theoretical understanding",
+      "x": 780,
+      "y": -3093.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n28",
+      "parent": "n26",
+      "text": "Applied research addresses a defined practical problem, such as welfare programme evaluation",
+      "x": 780,
+      "y": -3018.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n29",
+      "parent": "n26",
+      "text": "Action research combines inquiry, intervention and reflection, often with participant involvement",
+      "x": 780,
+      "y": -2943.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n30",
+      "parent": "n26",
+      "text": "Evaluation research assesses programme design, implementation, outcomes or impact",
+      "x": 780,
+      "y": -2868.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n31",
+      "parent": "n26",
+      "text": "Unit of observation is the entity from which data are collected",
+      "x": 780,
+      "y": -2793.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n32",
+      "parent": "n26",
+      "text": "Unit of analysis is the entity about which conclusions are drawn; it may differ from observation unit",
+      "x": 780,
+      "y": -2718.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n33",
+      "parent": "n26",
+      "text": "Ecological fallacy: inferring individual behaviour from aggregate relationships",
+      "x": 780,
+      "y": -2643.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n34",
+      "parent": "n26",
+      "text": "Atomistic fallacy: inferring group patterns from individual findings without justification",
+      "x": 780,
+      "y": -2568.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n35",
+      "parent": "n26",
+      "text": "Population or universe is the complete set of units relevant to the question",
+      "x": 780,
+      "y": -2493.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n36",
+      "parent": "n26",
+      "text": "Sampling frame is the operational list or source from which a sample is drawn",
+      "x": 780,
+      "y": -2418.75,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n37",
+      "parent": "n1",
+      "text": "Qualitative and Quantitative Methods",
+      "x": 260,
+      "y": -862.5,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n38",
+      "parent": "n37",
+      "text": "Quantitative research",
+      "x": 520,
+      "y": -2081.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n39",
+      "parent": "n38",
+      "text": "💡 Converts specified attributes into numerical data and analyses distributions, associations, differences or effects",
+      "x": 780,
+      "y": -2343.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n40",
+      "parent": "n38",
+      "text": "Typical questions: how many, how much, how frequently, and whether variables are associated",
+      "x": 780,
+      "y": -2268.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n41",
+      "parent": "n38",
+      "text": "Common tools: structured surveys, closed questionnaires, schedules, structured observation, experiments and administrative datasets",
+      "x": 780,
+      "y": -2193.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n42",
+      "parent": "n38",
+      "text": "Strength: standardisation, comparability, prevalence measurement, statistical testing and trend analysis",
+      "x": 780,
+      "y": -2118.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n43",
+      "parent": "n38",
+      "text": "Strength: potential generalisation when sampling and measurement are sound",
+      "x": 780,
+      "y": -2043.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n44",
+      "parent": "n38",
+      "text": "Limitation: operational definitions may flatten complex meanings and impose researcher categories",
+      "x": 780,
+      "y": -1968.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n45",
+      "parent": "n38",
+      "text": "Limitation: self-report, non-response and measurement bias; correlation does not establish causation",
+      "x": 780,
+      "y": -1893.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n46",
+      "parent": "n38",
+      "text": "Limitation: numerical indicators may conceal lived experience and rare populations",
+      "x": 780,
+      "y": -1818.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n47",
+      "parent": "n37",
+      "text": "Qualitative research",
+      "x": 520,
+      "y": -1481.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n48",
+      "parent": "n47",
+      "text": "💡 Studies meanings, experiences, interactions, processes and context using textual, visual or observational evidence",
+      "x": 780,
+      "y": -1743.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n49",
+      "parent": "n47",
+      "text": "Typical questions: how people experience practices, interpret institutions and negotiate meanings",
+      "x": 780,
+      "y": -1668.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n50",
+      "parent": "n47",
+      "text": "Common tools: participant observation, ethnography, in-depth interviews, life histories, focus groups and documents",
+      "x": 780,
+      "y": -1593.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n51",
+      "parent": "n47",
+      "text": "Strength: depth, context, process, agency and unexpected findings",
+      "x": 780,
+      "y": -1518.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n52",
+      "parent": "n47",
+      "text": "Strength: captures marginalised or hard-to-measure experiences and allows flexible inquiry",
+      "x": 780,
+      "y": -1443.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n53",
+      "parent": "n47",
+      "text": "Limitation: time-intensive collection, transcription and analysis",
+      "x": 780,
+      "y": -1368.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n54",
+      "parent": "n47",
+      "text": "Limitation: researcher position and interpretation require reflexivity and transparency",
+      "x": 780,
+      "y": -1293.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n55",
+      "parent": "n47",
+      "text": "Limitation: statistical generalisation is usually limited; transferability depends on contextual description",
+      "x": 780,
+      "y": -1218.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n56",
+      "parent": "n37",
+      "text": "Comparison and integration",
+      "x": 520,
+      "y": -956.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n57",
+      "parent": "n56",
+      "text": "Quantitative work often uses deductive logic and structured designs; qualitative work often uses inductive or abductive logic and flexible designs",
+      "x": 780,
+      "y": -1143.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n58",
+      "parent": "n56",
+      "text": "These are tendencies, not rigid rules: qualitative research can test propositions and quantitative research can be exploratory",
+      "x": 780,
+      "y": -1068.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n59",
+      "parent": "n56",
+      "text": "Quantitative sampling often uses probability designs for population estimates; qualitative sampling often uses purposive or theoretical selection",
+      "x": 780,
+      "y": -993.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n60",
+      "parent": "n56",
+      "text": "Quantitative quality commonly considers reliability, measurement validity and generalisability",
+      "x": 780,
+      "y": -918.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n61",
+      "parent": "n56",
+      "text": "Qualitative quality commonly considers credibility, dependability, transferability, confirmability and reflexivity",
+      "x": 780,
+      "y": -843.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n62",
+      "parent": "n56",
+      "text": "Neither qualitative research is inherently unscientific nor quantitative research automatically objective",
+      "x": 780,
+      "y": -768.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n63",
+      "parent": "n37",
+      "text": "Methodological pluralism and triangulation",
+      "x": 520,
+      "y": -393.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n64",
+      "parent": "n63",
+      "text": "💡 Methodological pluralism selects or combines methods according to the research question, not a universal hierarchy",
+      "x": 780,
+      "y": -693.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n65",
+      "parent": "n63",
+      "text": "👤 Norman K. Denzin: data triangulation uses different sources, times or places",
+      "x": 780,
+      "y": -618.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n66",
+      "parent": "n63",
+      "text": "👤 Denzin: investigator triangulation uses more than one researcher",
+      "x": 780,
+      "y": -543.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n67",
+      "parent": "n63",
+      "text": "👤 Denzin: theory triangulation uses more than one theoretical lens",
+      "x": 780,
+      "y": -468.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n68",
+      "parent": "n63",
+      "text": "👤 Denzin: methodological triangulation uses more than one method",
+      "x": 780,
+      "y": -393.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n69",
+      "parent": "n63",
+      "text": "Triangulation can corroborate, reveal contradictions, compensate for weaknesses and deepen explanation",
+      "x": 780,
+      "y": -318.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n70",
+      "parent": "n63",
+      "text": "Disagreement between sources is analytically valuable; triangulation is not vote counting",
+      "x": 780,
+      "y": -243.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n71",
+      "parent": "n63",
+      "text": "👤 Michael Hammersley distinguishes triangulation, facilitation and complementarity",
+      "x": 780,
+      "y": -168.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n72",
+      "parent": "n63",
+      "text": "📌 Housing discrimination: survey estimates prevalence; interviews explore experience; observation and documents examine institutional practice",
+      "x": 780,
+      "y": -93.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n73",
+      "parent": "n37",
+      "text": "Grounded theory and theory-driven research",
+      "x": 520,
+      "y": 356.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n74",
+      "parent": "n73",
+      "text": "👤 Barney Glaser and Anselm Strauss developed grounded theory; The Discovery of Grounded Theory (1967)",
+      "x": 780,
+      "y": -18.75,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n75",
+      "parent": "n73",
+      "text": "Grounded theory develops concepts and explanations through iterative data collection and analysis",
+      "x": 780,
+      "y": 56.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n76",
+      "parent": "n73",
+      "text": "Core procedures: simultaneous collection and analysis, coding, constant comparison, memo-writing and theoretical sampling",
+      "x": 780,
+      "y": 131.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n77",
+      "parent": "n73",
+      "text": "Theoretical sampling selects cases to refine emerging categories, not to achieve statistical representativeness",
+      "x": 780,
+      "y": 206.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n78",
+      "parent": "n73",
+      "text": "Theoretical saturation concerns the development of categories; it is not simply a large sample",
+      "x": 780,
+      "y": 281.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n79",
+      "parent": "n73",
+      "text": "Grounded theory is not theory-free: prior knowledge and sensitising concepts remain relevant",
+      "x": 780,
+      "y": 356.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n80",
+      "parent": "n73",
+      "text": "👤 Kathy Charmaz: constructivist grounded theory recognises co-construction and researcher position",
+      "x": 780,
+      "y": 431.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n81",
+      "parent": "n73",
+      "text": "Theory-driven research begins with an existing framework, derives propositions, operationalises concepts and evaluates evidence",
+      "x": 780,
+      "y": 506.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n82",
+      "parent": "n73",
+      "text": "Grounded theory is emergent and generative; theory-driven research tests, refines or challenges prior theory",
+      "x": 780,
+      "y": 581.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n83",
+      "parent": "n73",
+      "text": "Grounded theory risks underplaying prior theory; theory-driven research risks confirmation bias and conceptual closure",
+      "x": 780,
+      "y": 656.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n84",
+      "parent": "n73",
+      "text": "A study may move iteratively between theory generation and theory testing",
+      "x": 780,
+      "y": 731.25,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n85",
+      "parent": "n1",
+      "text": "Techniques of Data Collection",
+      "x": 260,
+      "y": 3618.75,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n86",
+      "parent": "n85",
+      "text": "Observation",
+      "x": 520,
+      "y": 1143.75,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n87",
+      "parent": "n86",
+      "text": "💡 Systematic watching, listening and recording of behaviour and interaction; may be qualitative or quantitative",
+      "x": 780,
+      "y": 806.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n88",
+      "parent": "n86",
+      "text": "Participant observation involves joining activities while observing; non-participant observation does not",
+      "x": 780,
+      "y": 881.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n89",
+      "parent": "n86",
+      "text": "Overt observation discloses the research role; covert observation conceals it and raises consent and privacy concerns",
+      "x": 780,
+      "y": 956.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n90",
+      "parent": "n86",
+      "text": "Structured observation uses predetermined categories; unstructured observation is open-ended",
+      "x": 780,
+      "y": 1031.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n91",
+      "parent": "n86",
+      "text": "Naturalistic observation occurs in ordinary settings; controlled observation occurs in managed settings",
+      "x": 780,
+      "y": 1106.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n92",
+      "parent": "n86",
+      "text": "Strength: records practices, context, routines and non-verbal interaction, not merely reported behaviour",
+      "x": 780,
+      "y": 1181.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n93",
+      "parent": "n86",
+      "text": "Limitation: observer effect, gatekeeper bias, selective attention, role conflict, ethical risk and limited representativeness",
+      "x": 780,
+      "y": 1256.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n94",
+      "parent": "n86",
+      "text": "👤 W.F. Whyte: Street Corner Society, urban participant observation",
+      "x": 780,
+      "y": 1331.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n95",
+      "parent": "n86",
+      "text": "👤 M.N. Srinivas: village fieldwork and studies of social change",
+      "x": 780,
+      "y": 1406.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n96",
+      "parent": "n86",
+      "text": "👤 Bronislaw Malinowski: ethnographic fieldwork in the Trobriand Islands",
+      "x": 780,
+      "y": 1481.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n97",
+      "parent": "n85",
+      "text": "Interview",
+      "x": 520,
+      "y": 1818.75,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n98",
+      "parent": "n97",
+      "text": "💡 Purposeful verbal interaction eliciting meanings, experiences, attitudes or factual information",
+      "x": 780,
+      "y": 1556.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n99",
+      "parent": "n97",
+      "text": "Structured interview uses standardised questions and order for comparability",
+      "x": 780,
+      "y": 1631.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n100",
+      "parent": "n97",
+      "text": "Semi-structured interview uses a common guide with probing and flexibility",
+      "x": 780,
+      "y": 1706.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n101",
+      "parent": "n97",
+      "text": "Unstructured or in-depth interview is open-ended and guided by research aims",
+      "x": 780,
+      "y": 1781.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n102",
+      "parent": "n97",
+      "text": "Panel interviews repeat interviews with the same respondents over time",
+      "x": 780,
+      "y": 1856.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n103",
+      "parent": "n97",
+      "text": "Strength: clarification, probing, rich accounts and access to sensitive experiences",
+      "x": 780,
+      "y": 1931.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n104",
+      "parent": "n97",
+      "text": "Limitation: interviewer effects, social desirability, recall error, power asymmetry, cost and transcription burden",
+      "x": 780,
+      "y": 2006.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n105",
+      "parent": "n97",
+      "text": "Good practice: neutral wording, consent, rapport without coercion, non-leading probes and privacy",
+      "x": 780,
+      "y": 2081.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n106",
+      "parent": "n85",
+      "text": "Questionnaire and schedule",
+      "x": 520,
+      "y": 2493.75,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n107",
+      "parent": "n106",
+      "text": "💡 Questionnaire is a written or digital instrument usually completed by respondents themselves",
+      "x": 780,
+      "y": 2156.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n108",
+      "parent": "n106",
+      "text": "Questionnaire items may be open/closed, factual/attitudinal, direct/indirect, filter or contingency questions",
+      "x": 780,
+      "y": 2231.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n109",
+      "parent": "n106",
+      "text": "Closed questions aid coding and comparison but constrain answers; open questions allow detail but require interpretation",
+      "x": 780,
+      "y": 2306.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n110",
+      "parent": "n106",
+      "text": "Strength: economical for dispersed populations, standardised and potentially anonymous",
+      "x": 780,
+      "y": 2381.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n111",
+      "parent": "n106",
+      "text": "Limitation: literacy barriers, low response, misunderstanding, incomplete answers and inability to probe",
+      "x": 780,
+      "y": 2456.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n112",
+      "parent": "n106",
+      "text": "Good questionnaire design: one idea per item, simple neutral wording, avoid leading/double-barrelled questions and pilot-test",
+      "x": 780,
+      "y": 2531.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n113",
+      "parent": "n106",
+      "text": "💡 Schedule is a structured set of questions asked and filled by an investigator or enumerator",
+      "x": 780,
+      "y": 2606.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n114",
+      "parent": "n106",
+      "text": "Schedule permits clarification and includes respondents with limited literacy; often used in censuses and household surveys",
+      "x": 780,
+      "y": 2681.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n115",
+      "parent": "n106",
+      "text": "Schedule limitations: higher cost, interviewer influence, time burden and reduced anonymity",
+      "x": 780,
+      "y": 2756.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n116",
+      "parent": "n106",
+      "text": "❗ Questionnaire is respondent-completed; schedule is investigator-administered",
+      "x": 780,
+      "y": 2831.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n117",
+      "parent": "n85",
+      "text": "Focus Group Discussion",
+      "x": 520,
+      "y": 3093.75,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n118",
+      "parent": "n117",
+      "text": "💡 Moderated discussion among a small group selected around a research topic",
+      "x": 780,
+      "y": 2906.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n119",
+      "parent": "n117",
+      "text": "Useful for shared norms, language, disagreement, group narratives and negotiated meanings",
+      "x": 780,
+      "y": 2981.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n120",
+      "parent": "n117",
+      "text": "Interaction can stimulate ideas and efficiently reveal collective meanings",
+      "x": 780,
+      "y": 3056.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n121",
+      "parent": "n117",
+      "text": "Limitations: dominant participants, conformity, social desirability, moderator effects and confidentiality limits",
+      "x": 780,
+      "y": 3131.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n122",
+      "parent": "n117",
+      "text": "Highly sensitive issues may be difficult to discuss in a group",
+      "x": 780,
+      "y": 3206.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n123",
+      "parent": "n117",
+      "text": "Moderator should balance participation, manage power differences and avoid promising impossible confidentiality",
+      "x": 780,
+      "y": 3281.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n124",
+      "parent": "n85",
+      "text": "Case study, ethnography and life history",
+      "x": 520,
+      "y": 3768.75,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n125",
+      "parent": "n124",
+      "text": "💡 Case study is intensive empirical investigation of a bounded case in real-life context",
+      "x": 780,
+      "y": 3356.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n126",
+      "parent": "n124",
+      "text": "A case may be an individual, family, organisation, community, event or programme",
+      "x": 780,
+      "y": 3431.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n127",
+      "parent": "n124",
+      "text": "Case study is a research strategy, not merely one data-collection tool; it can combine interviews, observation, documents and statistics",
+      "x": 780,
+      "y": 3506.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n128",
+      "parent": "n124",
+      "text": "Types include intrinsic, instrumental, collective/multiple, historical, observational and life-history cases",
+      "x": 780,
+      "y": 3581.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n129",
+      "parent": "n124",
+      "text": "Strength: depth, context, process tracing, complex mechanisms and rare or deviant cases",
+      "x": 780,
+      "y": 3656.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n130",
+      "parent": "n124",
+      "text": "Limitation: selection bias, subjectivity, time and limited statistical generalisation; analytical generalisation may remain possible",
+      "x": 780,
+      "y": 3731.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n131",
+      "parent": "n124",
+      "text": "📌 One panchayat welfare study can explain local exclusion mechanisms but not estimate national prevalence",
+      "x": 780,
+      "y": 3806.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n132",
+      "parent": "n124",
+      "text": "💡 Ethnography is sustained systematic study of a group or setting through fieldwork and contextual documentation",
+      "x": 780,
+      "y": 3881.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n133",
+      "parent": "n124",
+      "text": "Ethnography aims for thick description of social life",
+      "x": 780,
+      "y": 3956.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n134",
+      "parent": "n124",
+      "text": "👤 Malinowski, Argonauts of the Western Pacific: classic long-term ethnographic fieldwork",
+      "x": 780,
+      "y": 4031.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n135",
+      "parent": "n124",
+      "text": "Life history reconstructs an individual trajectory through interviews and personal documents, linking biography with structure and history",
+      "x": 780,
+      "y": 4106.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n136",
+      "parent": "n124",
+      "text": "👤 Thomas and Znaniecki, The Polish Peasant: letters and life documents illuminate migration and identity",
+      "x": 780,
+      "y": 4181.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n137",
+      "parent": "n85",
+      "text": "Content and document analysis",
+      "x": 520,
+      "y": 4518.75,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n138",
+      "parent": "n137",
+      "text": "💡 Content analysis systematically examines communication: texts, speeches, news, images, films, posts and official documents",
+      "x": 780,
+      "y": 4256.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n139",
+      "parent": "n137",
+      "text": "Quantitative content analysis codes frequency or co-occurrence of categories",
+      "x": 780,
+      "y": 4331.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n140",
+      "parent": "n137",
+      "text": "Qualitative or thematic analysis interprets patterns, frames and meanings",
+      "x": 780,
+      "y": 4406.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n141",
+      "parent": "n137",
+      "text": "Discourse analysis examines how language constructs objects, identities and power relations",
+      "x": 780,
+      "y": 4481.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n142",
+      "parent": "n137",
+      "text": "Strength: unobtrusive use of existing material, historical comparison and large corpora",
+      "x": 780,
+      "y": 4556.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n143",
+      "parent": "n137",
+      "text": "Limitation: documents may omit voices, reflect original purposes and lose context or audience reception",
+      "x": 780,
+      "y": 4631.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n144",
+      "parent": "n137",
+      "text": "Digital data create consent and privacy issues",
+      "x": 780,
+      "y": 4706.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n145",
+      "parent": "n137",
+      "text": "Good procedure: define corpus and period, unit of analysis, coding frame, coder training and intercoder agreement",
+      "x": 780,
+      "y": 4781.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n146",
+      "parent": "n85",
+      "text": "Survey, census and secondary data",
+      "x": 520,
+      "y": 5156.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n147",
+      "parent": "n146",
+      "text": "💡 Social survey collects standardised information from a population or sample, often using questionnaires or schedules",
+      "x": 780,
+      "y": 4856.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n148",
+      "parent": "n146",
+      "text": "Survey may be factual, attitudinal or explanatory",
+      "x": 780,
+      "y": 4931.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n149",
+      "parent": "n146",
+      "text": "Census attempts enumeration of every unit in a defined population; sample survey studies selected units",
+      "x": 780,
+      "y": 5006.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n150",
+      "parent": "n146",
+      "text": "Census avoids sampling error in principle but retains coverage, non-response, measurement, processing and classification errors",
+      "x": 780,
+      "y": 5081.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n151",
+      "parent": "n146",
+      "text": "Secondary data are collected by another agency or researcher for a different or related purpose",
+      "x": 780,
+      "y": 5156.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n152",
+      "parent": "n146",
+      "text": "Indian examples: Census, NFHS, NSS/NSO surveys, administrative records, IHDS, reports and archives",
+      "x": 780,
+      "y": 5231.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n153",
+      "parent": "n146",
+      "text": "Secondary data strengths: economy, scale, historical comparison and access to large datasets",
+      "x": 780,
+      "y": 5306.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n154",
+      "parent": "n146",
+      "text": "Limitations: mismatch with research question, definitions, missing data, changing categories, quality and access",
+      "x": 780,
+      "y": 5381.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n155",
+      "parent": "n146",
+      "text": "Before use, examine collector, purpose, timing, variable definitions, sampling, response, coverage, weighting and missingness",
+      "x": 780,
+      "y": 5456.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n156",
+      "parent": "n85",
+      "text": "Longitudinal, pilot and experimental methods",
+      "x": 520,
+      "y": 6093.75,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n157",
+      "parent": "n156",
+      "text": "💡 Panel study repeatedly observes the same individuals or units",
+      "x": 780,
+      "y": 5531.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n158",
+      "parent": "n156",
+      "text": "💡 Cohort study follows a group sharing a defining experience or starting point",
+      "x": 780,
+      "y": 5606.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n159",
+      "parent": "n156",
+      "text": "💡 Trend study samples the same population at different times, not necessarily the same individuals",
+      "x": 780,
+      "y": 5681.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n160",
+      "parent": "n156",
+      "text": "Longitudinal strengths: tracks change, temporal sequence, transitions and life-course processes",
+      "x": 780,
+      "y": 5756.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n161",
+      "parent": "n156",
+      "text": "Longitudinal limitations: attrition, panel conditioning, cost, changing instruments and age-period-cohort difficulties",
+      "x": 780,
+      "y": 5831.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n162",
+      "parent": "n156",
+      "text": "💡 Pilot study is a small preliminary exercise testing feasibility and instruments before full fieldwork",
+      "x": 780,
+      "y": 5906.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n163",
+      "parent": "n156",
+      "text": "Pilot identifies unclear questions, translation problems, timing, access barriers, discomfort, coding and training needs",
+      "x": 780,
+      "y": 5981.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n164",
+      "parent": "n156",
+      "text": "Pilot improves design but does not prove validity or guarantee full-study success",
+      "x": 780,
+      "y": 6056.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n165",
+      "parent": "n156",
+      "text": "💡 Experiment manipulates an independent variable, measures an outcome and seeks to control alternatives",
+      "x": 780,
+      "y": 6131.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n166",
+      "parent": "n156",
+      "text": "Random assignment, where feasible, helps balance confounders",
+      "x": 780,
+      "y": 6206.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n167",
+      "parent": "n156",
+      "text": "Laboratory experiments offer control but may be artificial; field experiments face practical and ethical constraints",
+      "x": 780,
+      "y": 6281.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n168",
+      "parent": "n156",
+      "text": "Natural experiments use externally occurring variation without researcher assignment",
+      "x": 780,
+      "y": 6356.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n169",
+      "parent": "n156",
+      "text": "Social variables such as caste, gender and class cannot ethically be manipulated; spillovers and non-compliance matter",
+      "x": 780,
+      "y": 6431.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n170",
+      "parent": "n156",
+      "text": "💡 Comparative method examines similarities and differences across societies, groups, institutions or historical periods",
+      "x": 780,
+      "y": 6506.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n171",
+      "parent": "n156",
+      "text": "👤 Durkheim used comparison in Suicide; 👤 Weber used comparative-historical analysis of religion and economic conduct",
+      "x": 780,
+      "y": 6581.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n172",
+      "parent": "n156",
+      "text": "Comparisons require conceptual equivalence and like-with-like cases; beware ethnocentrism, selection bias and false causal claims",
+      "x": 780,
+      "y": 6656.25,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n173",
+      "parent": "n1",
+      "text": "Variables, Concepts and Hypothesis",
+      "x": -260,
+      "y": -3215.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n174",
+      "parent": "n173",
+      "text": "Concepts, indicators and variables",
+      "x": -520,
+      "y": -4603.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n175",
+      "parent": "n174",
+      "text": "💡 Variable is an attribute that takes different values across persons, groups, cases or time",
+      "x": -780,
+      "y": -4790.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n176",
+      "parent": "n174",
+      "text": "💡 Concept is an abstract idea; indicator is an observable sign used to assess it",
+      "x": -780,
+      "y": -4715.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n177",
+      "parent": "n174",
+      "text": "Variable records variation in an indicator or attribute",
+      "x": -780,
+      "y": -4640.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n178",
+      "parent": "n174",
+      "text": "📌 Social inequality may be operationalised through income, wealth, education, occupation, landholding and service access",
+      "x": -780,
+      "y": -4565.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n179",
+      "parent": "n174",
+      "text": "No single indicator necessarily captures a multidimensional concept",
+      "x": -780,
+      "y": -4490.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n180",
+      "parent": "n174",
+      "text": "Variables translate theoretical propositions into researchable relationships, organise data and support comparison",
+      "x": -780,
+      "y": -4415.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n181",
+      "parent": "n173",
+      "text": "Types of variables",
+      "x": -520,
+      "y": -4040.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n182",
+      "parent": "n181",
+      "text": "Independent variable is the explanatory or predictor variable hypothesised to influence another",
+      "x": -780,
+      "y": -4340.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n183",
+      "parent": "n181",
+      "text": "Dependent variable is the outcome to be explained",
+      "x": -780,
+      "y": -4265.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n184",
+      "parent": "n181",
+      "text": "Control variable is held constant or statistically adjusted to reduce alternative explanations",
+      "x": -780,
+      "y": -4190.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n185",
+      "parent": "n181",
+      "text": "Extraneous variable may influence the outcome but is not the focus",
+      "x": -780,
+      "y": -4115.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n186",
+      "parent": "n181",
+      "text": "Confounding variable is associated with predictor and outcome, distorting their apparent relationship",
+      "x": -780,
+      "y": -4040.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n187",
+      "parent": "n181",
+      "text": "Mediating or intervening variable lies on a causal pathway between IV and DV",
+      "x": -780,
+      "y": -3965.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n188",
+      "parent": "n181",
+      "text": "Moderating variable changes the strength or direction of a relationship",
+      "x": -780,
+      "y": -3890.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n189",
+      "parent": "n181",
+      "text": "Categorical variables include religion and occupation; quantitative variables include age and income",
+      "x": -780,
+      "y": -3815.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n190",
+      "parent": "n181",
+      "text": "Discrete variables take countable values; continuous variables take a range of values",
+      "x": -780,
+      "y": -3740.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n191",
+      "parent": "n173",
+      "text": "Measurement scales",
+      "x": -520,
+      "y": -3553.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n192",
+      "parent": "n191",
+      "text": "Nominal scale classifies categories without order",
+      "x": -780,
+      "y": -3665.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n193",
+      "parent": "n191",
+      "text": "Ordinal scale ranks categories without equal intervals",
+      "x": -780,
+      "y": -3590.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n194",
+      "parent": "n191",
+      "text": "Interval scale has equal intervals but no true zero, such as Celsius temperature",
+      "x": -780,
+      "y": -3515.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n195",
+      "parent": "n191",
+      "text": "Ratio scale has equal intervals and a meaningful zero, such as age or income",
+      "x": -780,
+      "y": -3440.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n196",
+      "parent": "n173",
+      "text": "Operationalisation and relationships",
+      "x": -520,
+      "y": -3065.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n197",
+      "parent": "n196",
+      "text": "💡 Operationalisation specifies how an abstract concept will be observed or measured",
+      "x": -780,
+      "y": -3365.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n198",
+      "parent": "n196",
+      "text": "It requires conceptual clarity, appropriate indicators, transparent coding rules and contextual sensitivity",
+      "x": -780,
+      "y": -3290.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n199",
+      "parent": "n196",
+      "text": "📌 Educational inequality may use years of schooling, completion, learning outcomes, school quality and digital access",
+      "x": -780,
+      "y": -3215.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n200",
+      "parent": "n196",
+      "text": "Measurement error may be random fluctuation or systematic bias",
+      "x": -780,
+      "y": -3140.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n201",
+      "parent": "n196",
+      "text": "Poor operationalisation can reliably measure the wrong construct",
+      "x": -780,
+      "y": -3065.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n202",
+      "parent": "n196",
+      "text": "Correlation means variables vary together; positive and negative correlations move in same or opposite directions",
+      "x": -780,
+      "y": -2990.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n203",
+      "parent": "n196",
+      "text": "Weak or zero linear correlation does not rule out every possible relationship",
+      "x": -780,
+      "y": -2915.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n204",
+      "parent": "n196",
+      "text": "❗ Correlation does not establish causation",
+      "x": -780,
+      "y": -2840.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n205",
+      "parent": "n196",
+      "text": "Causal claims require temporal order, association, plausible mechanism and attention to confounders and alternatives",
+      "x": -780,
+      "y": -2765.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n206",
+      "parent": "n173",
+      "text": "Hypothesis: meaning and sources",
+      "x": -520,
+      "y": -2465.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n207",
+      "parent": "n206",
+      "text": "💡 Hypothesis is a tentative, logically derived and empirically testable proposition about variables or social patterns",
+      "x": -780,
+      "y": -2690.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n208",
+      "parent": "n206",
+      "text": "It guides inquiry, connects theory with evidence and clarifies required data",
+      "x": -780,
+      "y": -2615.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n209",
+      "parent": "n206",
+      "text": "Not every qualitative or exploratory study requires a formal hypothesis",
+      "x": -780,
+      "y": -2540.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n210",
+      "parent": "n206",
+      "text": "Good hypothesis is clear, specific, grounded, testable, feasible, parsimonious and linked to indicators",
+      "x": -780,
+      "y": -2465.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n211",
+      "parent": "n206",
+      "text": "A hypothesis should not be tautological or value-loaded",
+      "x": -780,
+      "y": -2390.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n212",
+      "parent": "n206",
+      "text": "Sources: theory, prior findings, observation, anomalies, policy problems, analogy and exploratory fieldwork",
+      "x": -780,
+      "y": -2315.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n213",
+      "parent": "n206",
+      "text": "Formulation: problem → theory/evidence → concepts → variables → expected relationship → indicators and conditions",
+      "x": -780,
+      "y": -2240.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n214",
+      "parent": "n173",
+      "text": "Types and functions of hypothesis",
+      "x": -520,
+      "y": -1828.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n215",
+      "parent": "n214",
+      "text": "Null hypothesis (H0) states no specified association or difference in the population model",
+      "x": -780,
+      "y": -2165.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n216",
+      "parent": "n214",
+      "text": "Alternative hypothesis (H1) states an association or difference",
+      "x": -780,
+      "y": -2090.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n217",
+      "parent": "n214",
+      "text": "Directional hypothesis predicts direction; non-directional predicts a relationship without direction",
+      "x": -780,
+      "y": -2015.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n218",
+      "parent": "n214",
+      "text": "Simple hypothesis specifies one predictor and one outcome; complex hypothesis involves multiple variables",
+      "x": -780,
+      "y": -1940.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n219",
+      "parent": "n214",
+      "text": "Associative hypothesis proposes co-variation; causal hypothesis proposes an effect and needs stronger design",
+      "x": -780,
+      "y": -1865.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n220",
+      "parent": "n214",
+      "text": "Research or working hypothesis guides substantive inquiry; statistical hypothesis is formally tested",
+      "x": -780,
+      "y": -1790.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n221",
+      "parent": "n214",
+      "text": "Hypothesis narrows scope, guides collection, links theory to observation and makes claims criticisable",
+      "x": -780,
+      "y": -1715.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n222",
+      "parent": "n214",
+      "text": "Limitations: can force data into prior categories and oversimplify complex social processes",
+      "x": -780,
+      "y": -1640.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n223",
+      "parent": "n214",
+      "text": "Inductive qualitative work may generate propositions during inquiry; grounded theory need not fix hypotheses at outset",
+      "x": -780,
+      "y": -1565.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n224",
+      "parent": "n214",
+      "text": "📌 Example: among comparable households, higher parental education is associated with greater school continuation among girls; assess confounders",
+      "x": -780,
+      "y": -1490.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n225",
+      "parent": "n1",
+      "text": "Sampling",
+      "x": -260,
+      "y": -215.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n226",
+      "parent": "n225",
+      "text": "Core concepts",
+      "x": -520,
+      "y": -1190.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n227",
+      "parent": "n226",
+      "text": "💡 Sampling selects a subset of units from a defined population for inference or in-depth study",
+      "x": -780,
+      "y": -1415.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n228",
+      "parent": "n226",
+      "text": "Population or universe: all units to which the research question refers",
+      "x": -780,
+      "y": -1340.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n229",
+      "parent": "n226",
+      "text": "Sampling frame: list or operational source used to select units",
+      "x": -780,
+      "y": -1265.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n230",
+      "parent": "n226",
+      "text": "Sampling unit: unit selected at a particular stage; element: basic unit about which information is collected",
+      "x": -780,
+      "y": -1190.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n231",
+      "parent": "n226",
+      "text": "Sample: selected subset of the population",
+      "x": -780,
+      "y": -1115.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n232",
+      "parent": "n226",
+      "text": "Representativeness depends on frame coverage, selection, response, sample size and population heterogeneity",
+      "x": -780,
+      "y": -1040.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n233",
+      "parent": "n226",
+      "text": "A large biased sample can be less useful than a smaller well-designed sample",
+      "x": -780,
+      "y": -965.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n234",
+      "parent": "n225",
+      "text": "Probability sampling",
+      "x": -520,
+      "y": -553.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n235",
+      "parent": "n234",
+      "text": "💡 Each population unit has a known, non-zero selection probability; unequal probabilities are possible",
+      "x": -780,
+      "y": -890.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n236",
+      "parent": "n234",
+      "text": "Probability designs support design-based estimates and calculation of sampling error",
+      "x": -780,
+      "y": -815.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n237",
+      "parent": "n234",
+      "text": "Simple random sampling gives each unit equal selection probability using random numbers or lottery",
+      "x": -780,
+      "y": -740.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n238",
+      "parent": "n234",
+      "text": "Systematic sampling selects every kth unit after a random start; periodicity in the list is a risk",
+      "x": -780,
+      "y": -665.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n239",
+      "parent": "n234",
+      "text": "Stratified random sampling divides population into relevant strata and samples within each",
+      "x": -780,
+      "y": -590.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n240",
+      "parent": "n234",
+      "text": "Stratification can improve subgroup representation and precision",
+      "x": -780,
+      "y": -515.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n241",
+      "parent": "n234",
+      "text": "Cluster sampling selects naturally occurring groups such as villages or schools, then studies units within them",
+      "x": -780,
+      "y": -440.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n242",
+      "parent": "n234",
+      "text": "Cluster sampling is economical for dispersed populations but may increase sampling error",
+      "x": -780,
+      "y": -365.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n243",
+      "parent": "n234",
+      "text": "Multistage sampling selects through stages, such as state → district → village → household → individual",
+      "x": -780,
+      "y": -290.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n244",
+      "parent": "n234",
+      "text": "Disproportionate sampling or oversampling increases small subgroup representation; weights may be needed",
+      "x": -780,
+      "y": -215.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n245",
+      "parent": "n225",
+      "text": "Non-probability sampling",
+      "x": -520,
+      "y": 84.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n246",
+      "parent": "n245",
+      "text": "💡 Selection probabilities are not known for all population units; conventional design-based margins of error are unavailable",
+      "x": -780,
+      "y": -140.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n247",
+      "parent": "n245",
+      "text": "Convenience or accidental sampling selects accessible cases; fast but vulnerable to selection bias",
+      "x": -780,
+      "y": -65.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n248",
+      "parent": "n245",
+      "text": "Purposive or judgemental sampling selects information-rich cases relevant to the question",
+      "x": -780,
+      "y": 9.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n249",
+      "parent": "n245",
+      "text": "Quota sampling fills subgroup quotas without random selection within categories",
+      "x": -780,
+      "y": 84.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n250",
+      "parent": "n245",
+      "text": "Snowball or network sampling uses participant referrals; useful for hidden populations but overrepresents connected networks",
+      "x": -780,
+      "y": 159.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n251",
+      "parent": "n245",
+      "text": "Volunteer or self-selection sampling invites respondents to opt in and risks strong self-selection bias",
+      "x": -780,
+      "y": 234.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n252",
+      "parent": "n245",
+      "text": "Theoretical sampling iteratively selects cases to refine concepts in grounded theory, not for statistical representativeness",
+      "x": -780,
+      "y": 309.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n253",
+      "parent": "n225",
+      "text": "Errors and choosing a design",
+      "x": -520,
+      "y": 759.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n254",
+      "parent": "n253",
+      "text": "💡 Sampling error is the difference between sample estimate and population value due to observing a sample",
+      "x": -780,
+      "y": 384.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n255",
+      "parent": "n253",
+      "text": "Non-sampling errors include coverage, non-response, measurement, interviewer, recording, coding and processing errors",
+      "x": -780,
+      "y": 459.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n256",
+      "parent": "n253",
+      "text": "Non-sampling errors can occur in censuses and sample surveys",
+      "x": -780,
+      "y": 534.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n257",
+      "parent": "n253",
+      "text": "Non-response bias occurs when respondents differ systematically from non-respondents",
+      "x": -780,
+      "y": 609.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n258",
+      "parent": "n253",
+      "text": "Weighting helps only when auxiliary information and assumptions support it",
+      "x": -780,
+      "y": 684.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n259",
+      "parent": "n253",
+      "text": "Sample size affects precision but cannot cure systematic bias",
+      "x": -780,
+      "y": 759.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n260",
+      "parent": "n253",
+      "text": "Consider design effect, clustering, stratification, variability, subgroup analysis and non-response",
+      "x": -780,
+      "y": 834.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n261",
+      "parent": "n253",
+      "text": "Use probability sampling for population estimates and statistical generalisation when a usable frame exists",
+      "x": -780,
+      "y": 909.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n262",
+      "parent": "n253",
+      "text": "Use purposive or theoretical sampling for depth, process, rare experiences and conceptual development",
+      "x": -780,
+      "y": 984.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n263",
+      "parent": "n253",
+      "text": "Use snowball sampling for hidden populations while acknowledging network bias and protecting confidentiality",
+      "x": -780,
+      "y": 1059.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n264",
+      "parent": "n253",
+      "text": "📌 Statewide digital-exclusion prevalence calls for probability design; understanding service navigation by a hidden group may require purposive recruitment",
+      "x": -780,
+      "y": 1134.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n265",
+      "parent": "n1",
+      "text": "Reliability, Validity, Ethics and Reflexivity",
+      "x": -260,
+      "y": 3215.625,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n266",
+      "parent": "n265",
+      "text": "Reliability",
+      "x": -520,
+      "y": 1434.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n267",
+      "parent": "n266",
+      "text": "💡 Reliability is consistency, stability or dependability of a measurement or procedure under specified conditions",
+      "x": -780,
+      "y": 1209.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n268",
+      "parent": "n266",
+      "text": "Test–retest reliability assesses stability across time",
+      "x": -780,
+      "y": 1284.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n269",
+      "parent": "n266",
+      "text": "Inter-rater reliability assesses agreement between observers or coders",
+      "x": -780,
+      "y": 1359.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n270",
+      "parent": "n266",
+      "text": "Internal consistency assesses whether items intended to measure a construct cohere; Cronbach alpha needs cautious interpretation",
+      "x": -780,
+      "y": 1434.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n271",
+      "parent": "n266",
+      "text": "Parallel-forms reliability compares equivalent instruments",
+      "x": -780,
+      "y": 1509.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n272",
+      "parent": "n266",
+      "text": "Threats: ambiguous questions, inconsistent administration, poor training, unstable coding, fatigue and random error",
+      "x": -780,
+      "y": 1584.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n273",
+      "parent": "n266",
+      "text": "Improve reliability through clear definitions, standardisation, training, pilot tests, coding manuals and repeated checks",
+      "x": -780,
+      "y": 1659.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n274",
+      "parent": "n265",
+      "text": "Validity",
+      "x": -520,
+      "y": 2071.875,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n275",
+      "parent": "n274",
+      "text": "💡 Validity concerns whether an instrument or inference captures what it claims to measure",
+      "x": -780,
+      "y": 1734.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n276",
+      "parent": "n274",
+      "text": "Face validity: appears appropriate on its face; weak evidence alone",
+      "x": -780,
+      "y": 1809.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n277",
+      "parent": "n274",
+      "text": "Content validity: adequately covers dimensions of the concept",
+      "x": -780,
+      "y": 1884.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n278",
+      "parent": "n274",
+      "text": "Construct validity: behaves as expected relative to theoretically relevant concepts; includes convergent and discriminant evidence",
+      "x": -780,
+      "y": 1959.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n279",
+      "parent": "n274",
+      "text": "Criterion validity: correspondence with an external criterion; may be concurrent or predictive",
+      "x": -780,
+      "y": 2034.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n280",
+      "parent": "n274",
+      "text": "Internal validity concerns credibility of causal inference within the study",
+      "x": -780,
+      "y": 2109.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n281",
+      "parent": "n274",
+      "text": "Threats to internal validity include confounding, selection, history, maturation, attrition and measurement problems",
+      "x": -780,
+      "y": 2184.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n282",
+      "parent": "n274",
+      "text": "External validity concerns travel to other populations, settings or times",
+      "x": -780,
+      "y": 2259.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n283",
+      "parent": "n274",
+      "text": "Ecological validity concerns whether findings reflect real-life settings",
+      "x": -780,
+      "y": 2334.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n284",
+      "parent": "n274",
+      "text": "Statistical generalisability depends heavily on sampling and design; analytical transferability uses context and theory",
+      "x": -780,
+      "y": 2409.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n285",
+      "parent": "n265",
+      "text": "Reliability–validity relationship",
+      "x": -520,
+      "y": 2634.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n286",
+      "parent": "n285",
+      "text": "Reliability asks whether measurement is consistent; validity asks whether it measures the intended construct or supports the inference",
+      "x": -780,
+      "y": 2484.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n287",
+      "parent": "n285",
+      "text": "Reliability is necessary for many forms of measurement validity but is not sufficient",
+      "x": -780,
+      "y": 2559.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n288",
+      "parent": "n285",
+      "text": "📌 A weighing scale always reading 2 kg too high is reliable but invalid",
+      "x": -780,
+      "y": 2634.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n289",
+      "parent": "n285",
+      "text": "A randomly fluctuating measure is unreliable and unlikely to be valid",
+      "x": -780,
+      "y": 2709.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n290",
+      "parent": "n285",
+      "text": "Validity concerns interpretation and use of evidence in a context, not merely a tool in isolation",
+      "x": -780,
+      "y": 2784.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n291",
+      "parent": "n265",
+      "text": "Qualitative trustworthiness",
+      "x": -520,
+      "y": 3084.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n292",
+      "parent": "n291",
+      "text": "Credibility concerns plausibility of interpretation",
+      "x": -780,
+      "y": 2859.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n293",
+      "parent": "n291",
+      "text": "Transferability provides rich context for judging applicability elsewhere",
+      "x": -780,
+      "y": 2934.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n294",
+      "parent": "n291",
+      "text": "Dependability concerns a transparent and traceable research process",
+      "x": -780,
+      "y": 3009.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n295",
+      "parent": "n291",
+      "text": "Confirmability shows findings are grounded in evidence rather than unexamined preference",
+      "x": -780,
+      "y": 3084.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n296",
+      "parent": "n291",
+      "text": "Strategies: prolonged engagement, triangulation, negative-case analysis and member reflection where appropriate",
+      "x": -780,
+      "y": 3159.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n297",
+      "parent": "n291",
+      "text": "Strategies: audit trail, thick description, peer debriefing and reflexive field notes",
+      "x": -780,
+      "y": 3234.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n298",
+      "parent": "n291",
+      "text": "Do not mechanically equate qualitative credibility with quantitative validity; use criteria appropriate to the tradition",
+      "x": -780,
+      "y": 3309.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n299",
+      "parent": "n265",
+      "text": "Research ethics",
+      "x": -520,
+      "y": 3759.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n300",
+      "parent": "n299",
+      "text": "Informed consent requires understanding of purpose, procedures, risks, benefits, data use and voluntariness",
+      "x": -780,
+      "y": 3384.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n301",
+      "parent": "n299",
+      "text": "Voluntary participation and right to withdraw require avoiding coercion, undue inducement and gatekeeper pressure",
+      "x": -780,
+      "y": 3459.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n302",
+      "parent": "n299",
+      "text": "Privacy and confidentiality require data minimisation, anonymisation, security and explanation of limits",
+      "x": -780,
+      "y": 3534.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n303",
+      "parent": "n299",
+      "text": "Non-maleficence means minimising physical, psychological, social, legal and reputational harm",
+      "x": -780,
+      "y": 3609.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n304",
+      "parent": "n299",
+      "text": "Justice requires fair selection and distribution of research burdens and benefits",
+      "x": -780,
+      "y": 3684.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n305",
+      "parent": "n299",
+      "text": "Integrity requires honest reporting and no fabrication, falsification or plagiarism",
+      "x": -780,
+      "y": 3759.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n306",
+      "parent": "n299",
+      "text": "Overt fieldwork may change behaviour; covert fieldwork may breach consent and privacy",
+      "x": -780,
+      "y": 3834.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n307",
+      "parent": "n299",
+      "text": "Researcher may witness harmful conduct; confidentiality can conflict with legal duties or safety",
+      "x": -780,
+      "y": 3909.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n308",
+      "parent": "n299",
+      "text": "Long-term rapport may blur boundaries and create role conflict or emotional involvement",
+      "x": -780,
+      "y": 3984.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n309",
+      "parent": "n299",
+      "text": "Gatekeepers may silence marginal voices; small communities risk deductive disclosure",
+      "x": -780,
+      "y": 4059.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n310",
+      "parent": "n299",
+      "text": "Ethical practice requires ongoing consent, risk assessment, secure records and institutional ethics review",
+      "x": -780,
+      "y": 4134.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n311",
+      "parent": "n265",
+      "text": "Positionality and reflexivity",
+      "x": -520,
+      "y": 4321.875,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n312",
+      "parent": "n311",
+      "text": "💡 Positionality concerns how social location, identity, institutional role and power shape access and interpretation",
+      "x": -780,
+      "y": 4209.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n313",
+      "parent": "n311",
+      "text": "💡 Reflexivity is systematic examination of how researcher assumptions, choices and presence influence knowledge production",
+      "x": -780,
+      "y": 4284.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n314",
+      "parent": "n311",
+      "text": "Feminist methodology challenges the myth of a detached universal knower and emphasises situated knowledge and accountability",
+      "x": -780,
+      "y": 4359.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n315",
+      "parent": "n311",
+      "text": "Reflexivity makes conditions of knowledge production visible; it does not abandon evidence or make all interpretations equal",
+      "x": -780,
+      "y": 4434.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n316",
+      "parent": "n265",
+      "text": "Scholars and classic studies",
+      "x": -520,
+      "y": 4996.875,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n317",
+      "parent": "n316",
+      "text": "👤 Émile Durkheim: The Rules of Sociological Method and Suicide; social facts, comparison and statistics",
+      "x": -780,
+      "y": 4509.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n318",
+      "parent": "n316",
+      "text": "👤 Max Weber: Economy and Society and The Protestant Ethic; interpretive and comparative-historical method",
+      "x": -780,
+      "y": 4584.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n319",
+      "parent": "n316",
+      "text": "👤 William F. Ogburn: quantitative orientation and statistical approaches",
+      "x": -780,
+      "y": 4659.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n320",
+      "parent": "n316",
+      "text": "👤 Paul Lazarsfeld: survey research, operationalisation and empirical social research",
+      "x": -780,
+      "y": 4734.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n321",
+      "parent": "n316",
+      "text": "👤 Joseph A. Maxwell: qualitative research design, conceptual framework, questions, methods and validity",
+      "x": -780,
+      "y": 4809.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n322",
+      "parent": "n316",
+      "text": "👤 Alan Bryman: mixed methods and research design",
+      "x": -780,
+      "y": 4884.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n323",
+      "parent": "n316",
+      "text": "👤 Ray Pawson: methodological pluralism and critique of rigid qualitative–quantitative division",
+      "x": -780,
+      "y": 4959.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n324",
+      "parent": "n316",
+      "text": "👤 Robert K. Merton: serendipity pattern—unexpected, anomalous and strategic empirical finding",
+      "x": -780,
+      "y": 5034.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n325",
+      "parent": "n316",
+      "text": "📌 Durkheim, Suicide (1897): comparison of rates and social integration/regulation",
+      "x": -780,
+      "y": 5109.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n326",
+      "parent": "n316",
+      "text": "📌 Malinowski, Argonauts of the Western Pacific (1922): long-term ethnographic fieldwork",
+      "x": -780,
+      "y": 5184.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n327",
+      "parent": "n316",
+      "text": "📌 W.F. Whyte, Street Corner Society (1943): participant observation in urban neighbourhood",
+      "x": -780,
+      "y": 5259.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n328",
+      "parent": "n316",
+      "text": "📌 Thomas and Znaniecki, The Polish Peasant (1918–20): life documents and migration",
+      "x": -780,
+      "y": 5334.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n329",
+      "parent": "n316",
+      "text": "📌 Glaser and Strauss, The Discovery of Grounded Theory (1967): theory generation from data",
+      "x": -780,
+      "y": 5409.375,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n330",
+      "parent": "n316",
+      "text": "❗ Humphreys, Tearoom Trade (1970): covert observation and ethical caution",
+      "x": -780,
+      "y": 5484.375,
+      "color": "#4b47c9"
+    }
+  ],
+  "links": []
+}
