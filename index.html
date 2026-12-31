@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mind map designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+:root{color-scheme:light dark;--paper:#f3f5fc;--glow:#dfe4ff;--ink:#1d2140;--bar:#ffffff;--soft:#eef0fa;--dot:#c3c8e4;--node:#ffffff;--accent:#4b47c9}
+@media(prefers-color-scheme:dark){:root{--paper:#14162b;--glow:#262a55;--ink:#eceeff;--bar:#1e2140;--soft:#2a2e55;--dot:#3b4070;--node:#232749;--accent:#8e8bff}}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font:14px 'Atkinson Hyperlegible',system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+header{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--bar);box-shadow:0 2px 14px #1d214018;overflow-x:auto;flex:none;z-index:1}
+@media(min-width:900px){header{flex-wrap:wrap;overflow:visible}}
+.g{display:flex;gap:2px;padding:3px;background:var(--soft);border-radius:12px;flex:none}
+button,input,select{font:inherit;color:inherit;border:0;border-radius:9px;padding:7px 11px;background:transparent;white-space:nowrap}
+button{cursor:pointer}
+button:hover{background:var(--bar)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+[data-a=child],[data-a=pdf],button[value=ok]{background:var(--accent);color:#fff;font-weight:700}
+[data-a=child]:hover,[data-a=pdf]:hover,button[value=ok]:hover{background:var(--accent);filter:brightness(1.12)}
+[data-a=del]{color:#d2416a}
+#title{font-size:17px;font-weight:700;width:180px;flex:none;background:var(--soft)}
+#color{width:38px;height:34px;padding:5px;cursor:pointer}
+#saved{max-width:170px}
+#wrap{flex:1;min-height:0;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,var(--glow),var(--paper) 70%)}
+canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+#edit{position:absolute;display:none;width:220px;background:var(--node);box-shadow:0 0 0 2px var(--accent),0 8px 24px #0004}
+#status{position:absolute;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:92vw;padding:7px 14px;font-size:12px;text-align:center;background:var(--bar);border-radius:18px;box-shadow:0 4px 18px #1d214022;pointer-events:none}
+dialog{margin:auto;padding:20px;border:0;border-radius:16px;background:var(--bar);color:var(--ink);width:min(380px,92vw);box-shadow:0 24px 60px #0006}
+dialog::backdrop{background:#14162b99}
+dialog input{width:100%;margin:6px 0 12px;background:var(--soft)}
+</style>
+</head>
+<body>
+<header>
+<input id="title" aria-label="Map name" value="My mind map">
+<div class="g"><button data-a="child">Add child</button><button data-a="sibling">Add sibling</button><button data-a="rename">Rename</button><button data-a="del">Delete</button>
+</div><div class="g"><input id="color" type="color" aria-label="Branch colour" value="#4b47c9">
+<button data-a="fold">Collapse</button><button data-a="layout">Tidy layout</button><button data-a="fit">Fit</button>
+</div><div class="g"><button data-a="undo">Undo</button><button data-a="redo">Redo</button>
+</div><div class="g"><button data-a="new">New</button><button data-a="open">Open file</button><button data-a="json">Download JSON</button><button data-a="pdf">Save PDF</button>
+<select id="saved" aria-label="Saved maps"></select>
+<button data-a="gh">Save to GitHub</button>
+</div><input id="file" type="file" accept=".json" hidden>
+</header>
+<div id="wrap"><canvas id="c"></canvas><input id="edit" aria-label="Node text"><div id="status" role="status">Drag a node onto another to move the branch there. Tab adds a child, Enter a sibling, double-click renames.</div></div>
+<dialog id="dlg"><form method="dialog">
+<label>Repository (owner/name)<input id="repo" placeholder="shebin/mindmap"></label>
+<label>Fine-grained token with Contents read and write<input id="token" type="password" autocomplete="off"></label>
+<button value="ok">Save map</button> <button value="no" formnovalidate>Cancel</button>
+</form></dialog>
+<script>
+const $=id=>document.getElementById(id),cv=$('c'),ctx=cv.getContext('2d'),ed=$('edit');
+const PAL=['#4b47c9','#c2305f','#0f766e','#a85a00','#7a3fb0','#1f66b8'];
+let map,sel,view={x:0,y:0,z:1},undo=[],redo=[],editing=null,token='';
+const uid=()=>Math.random().toString(36).slice(2,9);
+const node=id=>map.nodes.find(n=>n.id===id);
+const kids=id=>map.nodes.filter(n=>n.parent===id);
+const tree=n=>[n,...kids(n.id).flatMap(tree)];
+const root=()=>map.nodes.find(n=>!n.parent);
+const slug=()=>map.title.trim().toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'-').replace(/^-|-$/g,'')||'mind-map';
+let hide;const say=t=>{const s=$('status');s.textContent=t;s.hidden=false;clearTimeout(hide);hide=setTimeout(()=>s.hidden=true,7000)};
+const fresh=()=>({title:'My mind map',nodes:[{id:uid(),parent:null,text:'Central idea',x:0,y:0,color:PAL[0]}]});
+
+function lines(g,n){
+  g.font=(n.parent?'':'bold ')+'16px "Atkinson Hyperlegible",sans-serif';
+  const out=[''];
+  for(let w of n.text.split(' ')){
+    const i=out.length-1,t=out[i]?out[i]+' '+w:w;
+    if(g.measureText(t).width<=180){out[i]=t;continue}
+    if(out[i])out.push('');
+    for(const ch of w){const j=out.length-1;if(g.measureText(out[j]+ch).width>180)out.push(ch);else out[j]+=ch}
+  }
+  n._w=Math.max(80,...out.map(l=>g.measureText(l).width+36));n._h=out.length*20+(n.parent?18:30);
+  return out;
+}
+function visible(){const v=[];(function walk(n){v.push(n);if(!n.collapsed)kids(n.id).forEach(walk)})(root());return v}
+const onColor=c=>{const v=parseInt(c.slice(1),16);return (v>>16)*.299+(v>>8&255)*.587+(v&255)*.114>150?'#1d2140':'#ffffff'};
+function paint(g,nodes,fill,ink,forScreen){
+  const text=new Map(nodes.map(n=>[n,lines(g,n)]));
+  g.lineCap='round';
+  for(const n of nodes){
+    if(!n.parent)continue;
+    const p=node(n.parent),s=n.x>=p.x?1:-1,x1=p.x+s*(p._w/2-8),x2=n.x-s*n._w/2,m=(x1+x2)/2;
+    g.strokeStyle=n.color;g.lineWidth=p.parent?2.5:6;
+    g.beginPath();g.moveTo(x1,p.y);g.bezierCurveTo(m,p.y,m,n.y,x2,n.y);g.stroke();
+  }
+  g.textAlign='center';g.textBaseline='middle';
+  for(const n of nodes){
+    const solid=!n.parent||!node(n.parent).parent,x=n.x-n._w/2,y=n.y-n._h/2,r=Math.min(n._h/2,19);
+    const box=(pad,fillStyle)=>{g.beginPath();g.roundRect(x-pad,y-pad,n._w+pad*2,n._h+pad*2,r+pad);if(fillStyle){g.fillStyle=fillStyle;g.fill()}};
+    if(forScreen&&n.id===sel){box(6,n.color+'33');g.strokeStyle=n.color;g.lineWidth=2;g.stroke()}
+    g.save();
+    if(forScreen){g.shadowColor=n.color+'55';g.shadowBlur=16;g.shadowOffsetY=5}
+    box(0,solid?n.color:fill);g.restore();
+    if(!solid){box(0,n.color+'1c');g.strokeStyle=n.color;g.lineWidth=1.5;g.stroke()}
+    g.fillStyle=solid?onColor(n.color):ink;
+    const l=text.get(n);lines(g,n);
+    l.forEach((t,i)=>g.fillText(t,n.x,n.y+(i-(l.length-1)/2)*20));
+    if(n.collapsed&&kids(n.id).length){g.fillStyle=ink;g.fillText('+'+(tree(n).length-1),n.x,n.y+n._h/2+14)}
+  }
+}
+function draw(){
+  const r=cv.getBoundingClientRect(),d=devicePixelRatio||1,css=getComputedStyle(document.body);
+  cv.width=r.width*d;cv.height=r.height*d;ctx.setTransform(d,0,0,d,0,0);
+  const step=28*view.z;ctx.fillStyle=css.getPropertyValue('--dot');
+  if(step>10)for(let x=view.x%step;x<r.width;x+=step)for(let y=view.y%step;y<r.height;y+=step)ctx.fillRect(x,y,1.5,1.5);
+  ctx.translate(view.x,view.y);ctx.scale(view.z,view.z);
+  paint(ctx,visible(),css.getPropertyValue('--node'),css.getPropertyValue('--ink'),true);
+}
+function bounds(){
+  const v=visible();v.forEach(n=>lines(ctx,n));
+  const x=Math.min(...v.map(n=>n.x-n._w/2))-40,y=Math.min(...v.map(n=>n.y-n._h/2))-40;
+  return{v,x,y,w:Math.max(...v.map(n=>n.x+n._w/2))+40-x,h:Math.max(...v.map(n=>n.y+n._h/2))+40-y};
+}
+function fit(){
+  const b=bounds(),r=cv.getBoundingClientRect();
+  view.z=Math.min(1.2,r.width/b.w,r.height/b.h);
+  view.x=(r.width-b.w*view.z)/2-b.x*view.z;view.y=(r.height-b.h*view.z)/2-b.y*view.z;draw();
+}
+const snap=()=>JSON.stringify(map,(k,v)=>k[0]==='_'?undefined:v,2);
+function mark(){undo.push(snap());if(undo.length>100)undo.shift();redo=[]}
+function store(){
+  try{localStorage.setItem('mm:current',snap())}catch(e){say('Browser storage is unavailable. Download the JSON to keep your map.')}
+}
+function changed(){store();draw()}
+function load(data){
+  const ids=new Set(data?.nodes?.map(n=>n.id));
+  const roots=data?.nodes?.filter(n=>!n.parent);
+  if(roots?.length!==1||data.nodes.some(n=>typeof n.text!=='string'||!isFinite(n.x)||!isFinite(n.y)||(n.parent&&!ids.has(n.parent))))throw Error('This is not a mind map file.');
+  const old=map;map=data;
+  if(visible().length>data.nodes.length||tree(root()).length!==data.nodes.length){map=old;throw Error('This map has broken links.')}
+  map.title=data.title||'My mind map';$('title').value=map.title;sel=root().id;store();fit();
+}
+function tidy(){
+  let row=0;
+  (function place(n,depth){
+    const c=n.collapsed?[]:kids(n.id);
+    n.x=depth*260;
+    if(!c.length)n.y=row++*75;else{c.forEach(k=>place(k,depth+1));n.y=(c[0].y+c[c.length-1].y)/2}
+  })(root(),0);
+}
+function add(sibling){
+  let p=node(sel)||root();if(sibling&&p.parent)p=node(p.parent);
+  mark();p.collapsed=false;
+  const c=kids(p.id),n={id:uid(),parent:p.id,text:'New idea',x:p.x+240,y:c.length?Math.max(...c.map(k=>k.y))+75:p.y,color:p.parent?p.color:PAL[(c.length+1)%PAL.length]};
+  map.nodes.push(n);sel=n.id;changed();rename();
+}
+function rename(){
+  const n=node(sel);if(!n)return;
+  const r=cv.getBoundingClientRect();
+  editing=n;ed.value=n.text;ed.style.display='block';
+  ed.style.left=Math.max(4,Math.min(r.width-224,n.x*view.z+view.x-110))+'px';
+  ed.style.top=Math.max(4,Math.min(r.height-44,n.y*view.z+view.y-19))+'px';
+  ed.focus();ed.select();
+}
+function done(keep){
+  const n=editing;if(!n)return;editing=null;ed.style.display='none';
+  const t=ed.value.trim();if(keep&&t&&t!==n.text){mark();n.text=t;changed()}
+}
+ed.onblur=()=>done(true);
+ed.onkeydown=e=>{e.stopPropagation();if(e.key==='Enter')done(true);if(e.key==='Escape')done(false)};
+
+function download(name,blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function pdf(){
+  if(!window.jspdf)return say('The PDF library did not load. Check your connection and reload.');
+  const b=bounds(),k=Math.min(3,8000/b.w,8000/b.h,Math.sqrt(16e6/(b.w*b.h)));
+  const o=document.createElement('canvas');o.width=b.w*k;o.height=b.h*k;
+  const g=o.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,o.width,o.height);
+  g.scale(k,k);g.translate(-b.x,-b.y);paint(g,b.v,'#fff','#17323a',false);
+  const doc=new jspdf.jsPDF({orientation:b.w>b.h?'l':'p',unit:'mm',format:'a4'});
+  const W=doc.internal.pageSize.getWidth(),H=doc.internal.pageSize.getHeight(),s=Math.min((W-16)/b.w,(H-16)/b.h);
+  doc.addImage(o.toDataURL('image/png'),'PNG',(W-b.w*s)/2,(H-b.h*s)/2,b.w*s,b.h*s,'','FAST');
+  doc.save(slug()+'.pdf');
+}
+const api=(path,opt={})=>fetch(`https://api.github.com/repos/${$('repo').value.trim()}/contents/${path}`,{cache:'no-store',...opt,headers:token?{Authorization:'Bearer '+token}:{}});
+async function listMaps(){
+  $('saved').innerHTML='<option value="">Open from website</option>';
+  if(!$('repo').value)return;
+  try{const r=await api('maps');if(r.ok)for(const f of await r.json())if(f.name.endsWith('.json'))$('saved').add(new Option(f.name.slice(0,-5),f.name))}
+  catch(e){say('Could not list saved maps.')}
+}
+async function openSite(name){
+  try{const r=await fetch('maps/'+encodeURIComponent(name),{cache:'no-store'});if(!r.ok)throw Error('Not published yet. Wait a minute and try again.');const data=await r.json();mark();load(data)}
+  catch(e){say(e.message)}
+}
+$('dlg').onclose=async()=>{
+  if($('dlg').returnValue!=='ok')return;
+  token=$('token').value.trim();
+  if(!token||!$('repo').value.includes('/'))return say('Enter both the repository and the token.');
+  try{
+    const path=`maps/${encodeURIComponent(slug())}.json`,old=await api(path);
+    if(!old.ok&&old.status!==404)throw Error(old.status);
+    const sha=old.ok?(await old.json()).sha:undefined;
+    if(sha&&!confirm(`Replace the saved map "${slug()}"?`))return;
+    const bytes=new TextEncoder().encode(snap());
+    const r=await api(path,{method:'PUT',body:JSON.stringify({message:'Save mind map '+slug(),sha,content:btoa(Array.from(bytes,x=>String.fromCharCode(x)).join(''))})});
+    if(!r.ok)throw Error(r.status);
+    try{localStorage.setItem('mm:repo',$('repo').value)}catch(e){}
+    say('Saved to GitHub. The website updates in about a minute.');listMaps();
+  }catch(e){token='';$('token').value='';say('GitHub save failed ('+e.message+'). Check the repository name and token permissions.')}
+};
+const actions={
+  child:()=>add(false),sibling:()=>add(true),rename,fit,
+  del(){const n=node(sel);if(!n?.parent)return say('The central idea cannot be deleted.');mark();const gone=new Set(tree(n));map.nodes=map.nodes.filter(x=>!gone.has(x));sel=n.parent;changed()},
+  fold(){const n=node(sel);if(!n||!kids(n.id).length)return;mark();n.collapsed=!n.collapsed;changed()},
+  layout(){mark();tidy();store();fit()},
+  undo(){if(!undo.length)return;redo.push(snap());map=JSON.parse(undo.pop());$('title').value=map.title;changed()},
+  redo(){if(!redo.length)return;undo.push(snap());map=JSON.parse(redo.pop());$('title').value=map.title;changed()},
+  new(){mark();load(fresh())},
+  open:()=>$('file').click(),
+  json:()=>download(slug()+'.json',new Blob([snap()],{type:'application/json'})),
+  pdf,
+  gh:()=>$('dlg').showModal()
+};
+document.querySelector('header').onclick=e=>actions[e.target.dataset.a]?.();
+$('title').onchange=e=>{mark();map.title=e.target.value;store()};
+$('color').onchange=e=>{const n=node(sel);if(!n)return;mark();tree(n).forEach(x=>x.color=e.target.value);changed()};
+$('saved').onchange=e=>e.target.value&&openSite(e.target.value);
+$('repo').onchange=listMaps;
+async function openFile(f){if(!f)return;try{const d=JSON.parse(await f.text());mark();load(d)}catch(e){say(e.message)}}
+$('file').onchange=e=>{openFile(e.target.files[0]);e.target.value=''};
+cv.ondragover=e=>e.preventDefault();
+cv.ondrop=e=>{e.preventDefault();openFile(e.dataTransfer.files[0])};
+
+const pts=new Map();let drag=null;
+const pos=e=>{const r=cv.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
+const hit=(p,skip)=>{const x=(p.x-view.x)/view.z,y=(p.y-view.y)/view.z;return visible().reverse().find(n=>!skip?.has(n)&&Math.abs(x-n.x)<n._w/2&&Math.abs(y-n.y)<n._h/2)};
+function zoom(p,f){const z=Math.max(.15,Math.min(3,view.z*f));view.x=p.x-(p.x-view.x)*z/view.z;view.y=p.y-(p.y-view.y)*z/view.z;view.z=z}
+cv.onpointerdown=e=>{
+  done(true);cv.setPointerCapture(e.pointerId);pts.set(e.pointerId,pos(e));
+  if(pts.size>1){drag=null;return}
+  const p=pos(e),n=hit(p);if(n)sel=n.id;
+  drag={n,last:p,start:p,moved:false};draw();
+};
+cv.onpointermove=e=>{
+  if(!pts.has(e.pointerId))return;
+  const p=pos(e);
+  if(pts.size===2){
+    const other=[...pts].find(([id])=>id!==e.pointerId)[1],was=pts.get(e.pointerId);
+    zoom(other,Math.hypot(p.x-other.x,p.y-other.y)/(Math.hypot(was.x-other.x,was.y-other.y)||1));
+    pts.set(e.pointerId,p);return draw();
+  }
+  pts.set(e.pointerId,p);if(!drag)return;
+  if(!drag.moved&&Math.hypot(p.x-drag.start.x,p.y-drag.start.y)<5)return;
+  if(!drag.moved&&drag.n)mark();
+  drag.moved=true;
+  const dx=p.x-drag.last.x,dy=p.y-drag.last.y;drag.last=p;
+  if(drag.n)tree(drag.n).forEach(n=>{n.x+=dx/view.z;n.y+=dy/view.z});else{view.x+=dx;view.y+=dy}
+  draw();
+};
+cv.onpointerup=cv.onpointercancel=e=>{
+  pts.delete(e.pointerId);
+  const d=drag;drag=null;if(!d?.n||!d.moved)return;
+  const t=e.type==='pointerup'&&d.n.parent&&hit(pos(e),new Set(tree(d.n)));
+  if(t&&t.id!==d.n.parent){
+    const dx=t.x+240-d.n.x,dy=t.y+kids(t.id).length*75-d.n.y;
+    tree(d.n).forEach(n=>{n.x+=dx;n.y+=dy});d.n.parent=t.id;t.collapsed=false;
+  }
+  changed();
+};
+cv.ondblclick=e=>{if(hit(pos(e)))rename()};
+cv.onwheel=e=>{e.preventDefault();done(true);zoom(pos(e),Math.exp(-e.deltaY*.0015));draw()};
+addEventListener('keydown',e=>{
+  if(/INPUT|SELECT|BUTTON/.test(e.target.tagName)||$('dlg').open)return;
+  const k=e.key.toLowerCase(),a=(e.ctrlKey||e.metaKey)?(k==='z'?(e.shiftKey?'redo':'undo'):k==='y'?'redo':null):{tab:'child',enter:'sibling',delete:'del',backspace:'del',f2:'rename'}[k];
+  if(a){e.preventDefault();actions[a]()}
+});
+new ResizeObserver(()=>draw()).observe($('wrap'));
+
+map=fresh();sel=root().id;say($('status').textContent);
+try{const s=localStorage.getItem('mm:current');if(s)load(JSON.parse(s))}catch(e){}
+try{
+  const owner=location.hostname.endsWith('.github.io')?location.hostname.split('.')[0]:'';
+  const first=location.pathname.split('/')[1];
+  $('repo').value=localStorage.getItem('mm:repo')||(owner?owner+'/'+(first&&!first.endsWith('.html')?first:owner+'.github.io'):'');
+}catch(e){}
+fit();listMaps();
+const q=new URLSearchParams(location.search).get('map');if(q)openSite(q+'.json');
+document.fonts.ready.then(draw);
+</script>
+</body>
+</html>
