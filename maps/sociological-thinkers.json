@@ -1,0 +1,4575 @@
+{
+  "title": "Sociological Thinkers",
+  "twoSided": true,
+  "nodes": [
+    {
+      "id": "n1",
+      "parent": null,
+      "text": "Sociological Thinkers",
+      "x": 9.010447766293243,
+      "y": -68.86556507095548,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n2",
+      "parent": "n1",
+      "text": "Karl Marx — historical materialism, mode of production, alienation and class struggle",
+      "x": 269.0104477662931,
+      "y": -7526.678065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n3",
+      "parent": "n2",
+      "text": "Intellectual orientation and method",
+      "x": 529.0104477662932,
+      "y": -10057.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n4",
+      "parent": "n3",
+      "text": "💡 Materialism — material production and reproduction condition institutions and dominant consciousness; ideas retain relative efficacy.",
+      "x": 789.0104477662932,
+      "y": -10207.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n5",
+      "parent": "n3",
+      "text": "💡 Dialectics — historically specific social formations contain contradictions that generate change.",
+      "x": 789.0104477662932,
+      "y": -10132.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n6",
+      "parent": "n3",
+      "text": "💡 Praxis — people make history through practical activity within inherited conditions.",
+      "x": 789.0104477662932,
+      "y": -10057.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n7",
+      "parent": "n3",
+      "text": "💡 Historical specificity — property, labour and class are not timeless categories.",
+      "x": 789.0104477662932,
+      "y": -9982.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n8",
+      "parent": "n3",
+      "text": "❗ Avoid economic determinism: politics, law, ideology and organisation mediate material processes.",
+      "x": 789.0104477662932,
+      "y": -9907.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n9",
+      "parent": "n2",
+      "text": "Historical materialism",
+      "x": 529.0104477662932,
+      "y": -9082.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n10",
+      "parent": "n9",
+      "text": "Core analytical concepts",
+      "x": 789.0104477662932,
+      "y": -9570.428065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n11",
+      "parent": "n10",
+      "text": "💡 Forces of production — means of production plus labour power, skills and knowledge.",
+      "x": 1062.5261194157326,
+      "y": -9890.208768728098,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n12",
+      "parent": "n10",
+      "text": "Means of production — land, tools, machinery, technology and infrastructure.",
+      "x": 1049.010447766293,
+      "y": -9757.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n13",
+      "parent": "n10",
+      "text": "Labour power — human capacity to work, including physical and intellectual capacities.",
+      "x": 1049.010447766293,
+      "y": -9682.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n14",
+      "parent": "n10",
+      "text": "💡 Relations of production — ownership, control, authority and appropriation of surplus.",
+      "x": 1049.010447766293,
+      "y": -9607.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n15",
+      "parent": "n10",
+      "text": "💡 Mode of production — historically specific unity of forces and relations of production.",
+      "x": 1049.010447766293,
+      "y": -9532.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n16",
+      "parent": "n10",
+      "text": "Economic structure/base — organisation of production and property relations.",
+      "x": 1049.010447766293,
+      "y": -9457.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n17",
+      "parent": "n10",
+      "text": "Superstructure — political, legal, ideological institutions and forms of consciousness related to the material structure.",
+      "x": 1049.010447766293,
+      "y": -9382.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n18",
+      "parent": "n10",
+      "text": "Contradiction — tension between developing productive forces and existing production relations.",
+      "x": 1049.010447766293,
+      "y": -9307.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n19",
+      "parent": "n9",
+      "text": "Mechanism of historical change",
+      "x": 789.0104477662932,
+      "y": -9045.428065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n20",
+      "parent": "n19",
+      "text": "Productive forces develop within existing relations.",
+      "x": 1049.010447766293,
+      "y": -9232.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n21",
+      "parent": "n19",
+      "text": "Contradictions emerge when relations constrain productive development.",
+      "x": 1049.010447766293,
+      "y": -9157.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n22",
+      "parent": "n19",
+      "text": "Class interests become structured around property and production.",
+      "x": 1049.010447766293,
+      "y": -9082.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n23",
+      "parent": "n19",
+      "text": "Struggle may take economic, political and ideological forms.",
+      "x": 1049.010447766293,
+      "y": -9007.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n24",
+      "parent": "n19",
+      "text": "Transformation produces a new historically specific mode of production.",
+      "x": 1049.010447766293,
+      "y": -8932.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n25",
+      "parent": "n19",
+      "text": "❗ Do not present the sequence as automatic or identical in every society.",
+      "x": 1049.010447766293,
+      "y": -8857.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n26",
+      "parent": "n9",
+      "text": "Modes of production",
+      "x": 789.0104477662932,
+      "y": -8595.428065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n27",
+      "parent": "n26",
+      "text": "Primitive communal — collective forms of access and production in early social formations.",
+      "x": 1049.010447766293,
+      "y": -8782.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n28",
+      "parent": "n26",
+      "text": "Ancient — slavery, property and direct political domination.",
+      "x": 1049.010447766293,
+      "y": -8707.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n29",
+      "parent": "n26",
+      "text": "Feudal — land-based production, lord–serf relations and customary obligations.",
+      "x": 1049.010447766293,
+      "y": -8632.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n30",
+      "parent": "n26",
+      "text": "Capitalist — private ownership, wage labour, commodity production and profit.",
+      "x": 1049.010447766293,
+      "y": -8557.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n31",
+      "parent": "n26",
+      "text": "Transitions — variable historical pathways shaped by contradiction and struggle.",
+      "x": 1049.010447766293,
+      "y": -8482.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n32",
+      "parent": "n26",
+      "text": "❗ These are analytical-historical categories, not a universal ladder followed identically by all societies.",
+      "x": 1049.010447766293,
+      "y": -8407.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n33",
+      "parent": "n2",
+      "text": "Capitalism and political economy",
+      "x": 529.0104477662932,
+      "y": -7732.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n34",
+      "parent": "n33",
+      "text": "Commodity and value",
+      "x": 789.0104477662932,
+      "y": -8145.428065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n35",
+      "parent": "n34",
+      "text": "Commodity — product made for exchange; has use-value and exchange-value.",
+      "x": 1049.010447766293,
+      "y": -8332.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n36",
+      "parent": "n34",
+      "text": "Use-value — utility of a commodity in satisfying a need.",
+      "x": 1049.010447766293,
+      "y": -8257.928065070952,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n37",
+      "parent": "n34",
+      "text": "Exchange-value — quantitative relation in which commodities exchange.",
+      "x": 1049.010447766293,
+      "y": -8182.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n38",
+      "parent": "n34",
+      "text": "Labour power — capacity to work sold by workers under capitalism.",
+      "x": 1049.010447766293,
+      "y": -8107.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n39",
+      "parent": "n34",
+      "text": "Surplus value — value created beyond the value represented by wages and appropriated by capital.",
+      "x": 1049.010447766293,
+      "y": -8032.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n40",
+      "parent": "n34",
+      "text": "Exploitation — structural appropriation of surplus rooted in unequal ownership, not merely harsh treatment.",
+      "x": 1049.010447766293,
+      "y": -7957.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n41",
+      "parent": "n33",
+      "text": "Capital accumulation and reproduction",
+      "x": 789.0104477662932,
+      "y": -7695.428065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n42",
+      "parent": "n41",
+      "text": "Private ownership separates workers from means of production.",
+      "x": 1049.010447766293,
+      "y": -7882.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n43",
+      "parent": "n41",
+      "text": "Wage labour makes labour power available as a commodity.",
+      "x": 1049.010447766293,
+      "y": -7807.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n44",
+      "parent": "n41",
+      "text": "Surplus appropriation enables accumulation and expansion of capital.",
+      "x": 1049.010447766293,
+      "y": -7732.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n45",
+      "parent": "n41",
+      "text": "Competition pressures firms to reorganise production and pursue productivity.",
+      "x": 1049.010447766293,
+      "y": -7657.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n46",
+      "parent": "n41",
+      "text": "Primitive accumulation — historical separation of producers from means of production.",
+      "x": 1049.010447766293,
+      "y": -7582.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n47",
+      "parent": "n41",
+      "text": "Illustration: enclosure, dispossession and livelihood displacement; use with historical context.",
+      "x": 1049.010447766293,
+      "y": -7507.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n48",
+      "parent": "n33",
+      "text": "Commodity fetishism",
+      "x": 789.0104477662932,
+      "y": -7320.428065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n49",
+      "parent": "n48",
+      "text": "Social relations among producers appear as relations among commodities.",
+      "x": 1049.010447766293,
+      "y": -7432.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n50",
+      "parent": "n48",
+      "text": "Market exchange conceals the labour and power relations embodied in goods.",
+      "x": 1049.010447766293,
+      "y": -7357.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n51",
+      "parent": "n48",
+      "text": "The commodity form makes historically produced relations appear natural.",
+      "x": 1049.010447766293,
+      "y": -7282.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n52",
+      "parent": "n48",
+      "text": "📌 Contemporary application — opaque global supply chains and platform markets can obscure labour relations.",
+      "x": 1049.010447766293,
+      "y": -7207.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n53",
+      "parent": "n2",
+      "text": "Alienation",
+      "x": 529.0104477662932,
+      "y": -6720.428065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n54",
+      "parent": "n53",
+      "text": "Four dimensions of alienation",
+      "x": 789.0104477662932,
+      "y": -7020.428065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n55",
+      "parent": "n54",
+      "text": "💡 From product — worker lacks control over the object produced, which confronts them as another’s property.",
+      "x": 1049.010447766293,
+      "y": -7132.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n56",
+      "parent": "n54",
+      "text": "💡 From process — work is externally directed, fragmented and instrumental rather than self-directed.",
+      "x": 1049.010447766293,
+      "y": -7057.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n57",
+      "parent": "n54",
+      "text": "💡 From species-being — creative, conscious and social productive potential is restricted.",
+      "x": 1049.010447766293,
+      "y": -6982.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n58",
+      "parent": "n54",
+      "text": "💡 From other people — competition and property relations estrange workers from co-workers and those controlling production.",
+      "x": 1049.010447766293,
+      "y": -6907.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n59",
+      "parent": "n53",
+      "text": "Analytical distinctions",
+      "x": 789.0104477662932,
+      "y": -6720.428065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n60",
+      "parent": "n59",
+      "text": "Alienation = estrangement from product, activity, human potential and others.",
+      "x": 1049.010447766293,
+      "y": -6832.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n61",
+      "parent": "n59",
+      "text": "Exploitation = appropriation of surplus through unequal production relations.",
+      "x": 1049.010447766293,
+      "y": -6757.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n62",
+      "parent": "n59",
+      "text": "Commodity fetishism = appearance that conceals social relations between producers.",
+      "x": 1049.010447766293,
+      "y": -6682.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n63",
+      "parent": "n59",
+      "text": "❗ These concepts are connected but not interchangeable.",
+      "x": 1049.010447766293,
+      "y": -6607.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n64",
+      "parent": "n53",
+      "text": "Contemporary illustrations",
+      "x": 789.0104477662932,
+      "y": -6420.428065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n65",
+      "parent": "n64",
+      "text": "📌 Algorithmic monitoring and tightly controlled work pace.",
+      "x": 1049.010447766293,
+      "y": -6532.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n66",
+      "parent": "n64",
+      "text": "📌 Gig workers competing for ratings, shifts and contracts.",
+      "x": 1049.010447766293,
+      "y": -6457.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n67",
+      "parent": "n64",
+      "text": "📌 Repetitive work with little autonomy or control over output.",
+      "x": 1049.010447766293,
+      "y": -6382.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n68",
+      "parent": "n64",
+      "text": "📌 Digital labour and data production without control over the resulting assets.",
+      "x": 1049.010447766293,
+      "y": -6307.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n69",
+      "parent": "n2",
+      "text": "Class and class struggle",
+      "x": 529.0104477662932,
+      "y": -5745.428065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n70",
+      "parent": "n69",
+      "text": "Class structure",
+      "x": 789.0104477662932,
+      "y": -6082.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n71",
+      "parent": "n70",
+      "text": "Class is rooted in relations to means of production, not simply income or prestige.",
+      "x": 1049.010447766293,
+      "y": -6232.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n72",
+      "parent": "n70",
+      "text": "Bourgeoisie — owners or controllers of capital and means of production.",
+      "x": 1049.010447766293,
+      "y": -6157.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n73",
+      "parent": "n70",
+      "text": "Proletariat — those who sell labour power.",
+      "x": 1049.010447766293,
+      "y": -6082.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n74",
+      "parent": "n70",
+      "text": "Class-in-itself — shared structural location in production.",
+      "x": 1049.010447766293,
+      "y": -6007.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n75",
+      "parent": "n70",
+      "text": "Class-for-itself — development of collective consciousness, organisation and action.",
+      "x": 1049.010447766293,
+      "y": -5932.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n76",
+      "parent": "n69",
+      "text": "Class struggle",
+      "x": 789.0104477662932,
+      "y": -5745.428065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n77",
+      "parent": "n76",
+      "text": "Economic struggle — wages, conditions and control over labour.",
+      "x": 1049.010447766293,
+      "y": -5857.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n78",
+      "parent": "n76",
+      "text": "Political struggle — organisation and contestation over state power.",
+      "x": 1049.010447766293,
+      "y": -5782.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n79",
+      "parent": "n76",
+      "text": "Ideological struggle — contest over ideas that legitimise or challenge existing relations.",
+      "x": 1049.010447766293,
+      "y": -5707.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n80",
+      "parent": "n76",
+      "text": "Class formation is not automatic; organisation, institutions and divisions within labour matter.",
+      "x": 1049.010447766293,
+      "y": -5632.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n81",
+      "parent": "n69",
+      "text": "Critiques and extensions",
+      "x": 789.0104477662932,
+      "y": -5407.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n82",
+      "parent": "n81",
+      "text": "Weber — class alone cannot capture status honour and political power.",
+      "x": 1049.010447766293,
+      "y": -5557.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n83",
+      "parent": "n81",
+      "text": "Pluralist critique — middle classes and varied market situations complicate a simple binary.",
+      "x": 1049.010447766293,
+      "y": -5482.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n84",
+      "parent": "n81",
+      "text": "Feminist critique — unpaid reproductive labour and gendered power require integration.",
+      "x": 1049.010447766293,
+      "y": -5407.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n85",
+      "parent": "n81",
+      "text": "Contemporary class analysis — service work, knowledge labour and financialisation change class composition without necessarily ending ownership inequalities.",
+      "x": 1049.010447766293,
+      "y": -5332.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n86",
+      "parent": "n81",
+      "text": "📌 Platform work, contract labour, global supply chains and digital surveillance.",
+      "x": 1049.010447766293,
+      "y": -5257.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n87",
+      "parent": "n2",
+      "text": "Key works and answer use",
+      "x": 529.0104477662932,
+      "y": -4995.428065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n88",
+      "parent": "n87",
+      "text": "👤 Economic and Philosophic Manuscripts of 1844 — alienation.",
+      "x": 789.0104477662932,
+      "y": -5182.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n89",
+      "parent": "n87",
+      "text": "👤 The German Ideology — materialist conception of history.",
+      "x": 789.0104477662932,
+      "y": -5107.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n90",
+      "parent": "n87",
+      "text": "👤 The Communist Manifesto — class struggle and historical transformation.",
+      "x": 789.0104477662932,
+      "y": -5032.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n91",
+      "parent": "n87",
+      "text": "👤 A Contribution to the Critique of Political Economy — base/superstructure formulation.",
+      "x": 789.0104477662932,
+      "y": -4957.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n92",
+      "parent": "n87",
+      "text": "👤 Capital, Volume I — commodity, labour power, surplus value and exploitation.",
+      "x": 789.0104477662932,
+      "y": -4882.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n93",
+      "parent": "n87",
+      "text": "❓ PYQ emphasis: historical materialism, modes of production, alienation, commodity fetishism and contemporary relevance.",
+      "x": 789.0104477662932,
+      "y": -4807.928065070957,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n94",
+      "parent": "n1",
+      "text": "Émile Durkheim — social facts, division of labour, suicide, religion and society",
+      "x": 269.0104477662931,
+      "y": -2407.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n95",
+      "parent": "n94",
+      "text": "Intellectual orientation",
+      "x": 529.0104477662932,
+      "y": -4620.428065070957,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n96",
+      "parent": "n95",
+      "text": "Sociology as an autonomous science with a distinct subject matter.",
+      "x": 789.0104477662932,
+      "y": -4732.928065070957,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n97",
+      "parent": "n95",
+      "text": "Society is not merely the sum of individuals; it has emergent properties and collective representations.",
+      "x": 789.0104477662932,
+      "y": -4657.928065070957,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n98",
+      "parent": "n95",
+      "text": "Central problem — social order, solidarity, integration and moral regulation.",
+      "x": 789.0104477662932,
+      "y": -4582.928065070957,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n99",
+      "parent": "n95",
+      "text": "👤 The Division of Labour in Society; The Rules of Sociological Method; Suicide; The Elementary Forms of Religious Life.",
+      "x": 789.0104477662932,
+      "y": -4507.928065070957,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n100",
+      "parent": "n94",
+      "text": "Social facts",
+      "x": 529.0104477662932,
+      "y": -4020.4280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n101",
+      "parent": "n100",
+      "text": "Definition and characteristics",
+      "x": 789.0104477662932,
+      "y": -4282.928065070957,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n102",
+      "parent": "n101",
+      "text": "💡 Ways of acting, thinking or feeling external to the individual and endowed with coercive power.",
+      "x": 1049.010447766293,
+      "y": -4432.928065070957,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n103",
+      "parent": "n101",
+      "text": "Externality — precede and exist independently of a particular individual.",
+      "x": 1049.010447766293,
+      "y": -4357.928065070957,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n104",
+      "parent": "n101",
+      "text": "Coerciveness — exert pressure or sanctions when individuals depart from expectations.",
+      "x": 1049.010447766293,
+      "y": -4282.928065070957,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n105",
+      "parent": "n101",
+      "text": "Generality — widely found within a society; generality alone is insufficient as a definition.",
+      "x": 1049.010447766293,
+      "y": -4207.928065070957,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n106",
+      "parent": "n101",
+      "text": "❗ Treat social facts as things means investigate empirically, not regard them as physical objects.",
+      "x": 1049.010447766293,
+      "y": -4132.928065070956,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n107",
+      "parent": "n100",
+      "text": "Types",
+      "x": 789.0104477662932,
+      "y": -4020.4280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n108",
+      "parent": "n107",
+      "text": "Material social facts — law, population distribution, communication infrastructure and institutional forms.",
+      "x": 1049.010447766293,
+      "y": -4057.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n109",
+      "parent": "n107",
+      "text": "Non-material social facts — norms, values, collective conscience and currents of opinion.",
+      "x": 1049.010447766293,
+      "y": -3982.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n110",
+      "parent": "n100",
+      "text": "Rules for sociological explanation",
+      "x": 789.0104477662932,
+      "y": -3757.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n111",
+      "parent": "n110",
+      "text": "Define the phenomenon precisely and separate it from preconceptions.",
+      "x": 1049.010447766293,
+      "y": -3907.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n112",
+      "parent": "n110",
+      "text": "Distinguish normal and pathological in their social context.",
+      "x": 1049.010447766293,
+      "y": -3832.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n113",
+      "parent": "n110",
+      "text": "Explain a social fact through another social fact.",
+      "x": 1049.010447766293,
+      "y": -3757.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n114",
+      "parent": "n110",
+      "text": "Use comparison to identify patterned variation.",
+      "x": 1049.010447766293,
+      "y": -3682.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n115",
+      "parent": "n110",
+      "text": "📌 Law and institutional rules illustrate external and constraining social facts.",
+      "x": 1049.010447766293,
+      "y": -3607.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n116",
+      "parent": "n94",
+      "text": "Division of labour and solidarity",
+      "x": 529.0104477662932,
+      "y": -2951.6780650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n117",
+      "parent": "n116",
+      "text": "Central argument",
+      "x": 789.0104477662932,
+      "y": -3457.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n118",
+      "parent": "n117",
+      "text": "Division of labour is not merely economic efficiency; it is also a moral phenomenon.",
+      "x": 1049.010447766293,
+      "y": -3532.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n119",
+      "parent": "n117",
+      "text": "Differentiation produces specialisation and interdependence.",
+      "x": 1049.010447766293,
+      "y": -3457.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n120",
+      "parent": "n117",
+      "text": "Interdependence creates solidarity only when supported by appropriate moral and institutional regulation.",
+      "x": 1049.010447766293,
+      "y": -3382.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n121",
+      "parent": "n116",
+      "text": "Mechanical solidarity",
+      "x": 789.0104477662932,
+      "y": -3157.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n122",
+      "parent": "n121",
+      "text": "Basis — similarity and shared beliefs.",
+      "x": 1049.010447766293,
+      "y": -3307.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n123",
+      "parent": "n121",
+      "text": "Typical social form — relatively segmental societies.",
+      "x": 1049.010447766293,
+      "y": -3232.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n124",
+      "parent": "n121",
+      "text": "Collective conscience — extensive and strongly shared.",
+      "x": 1049.010447766293,
+      "y": -3157.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n125",
+      "parent": "n121",
+      "text": "Law — predominantly repressive; punishment expresses collective sentiments.",
+      "x": 1049.010447766293,
+      "y": -3082.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n126",
+      "parent": "n121",
+      "text": "Cohesion — people are bound by likeness.",
+      "x": 1049.010447766293,
+      "y": -3007.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n127",
+      "parent": "n116",
+      "text": "Organic solidarity",
+      "x": 789.0104477662932,
+      "y": -2782.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n128",
+      "parent": "n127",
+      "text": "Basis — difference, specialisation and interdependence.",
+      "x": 1049.010447766293,
+      "y": -2932.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n129",
+      "parent": "n127",
+      "text": "Typical social form — differentiated and complex societies.",
+      "x": 1049.010447766293,
+      "y": -2857.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n130",
+      "parent": "n127",
+      "text": "Collective conscience — less encompassing; individual autonomy expands.",
+      "x": 1049.010447766293,
+      "y": -2782.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n131",
+      "parent": "n127",
+      "text": "Law — predominantly restitutive; restores relations and coordinates functions.",
+      "x": 1049.010447766293,
+      "y": -2707.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n132",
+      "parent": "n127",
+      "text": "Cohesion — people depend on one another through differentiated roles.",
+      "x": 1049.010447766293,
+      "y": -2632.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n133",
+      "parent": "n116",
+      "text": "Abnormal forms of division of labour",
+      "x": 789.0104477662932,
+      "y": -2445.4280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n134",
+      "parent": "n133",
+      "text": "Anomic division — inadequate regulation among specialised functions.",
+      "x": 1049.010447766293,
+      "y": -2557.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n135",
+      "parent": "n133",
+      "text": "Forced division — inherited privilege and external constraints distort allocation of positions.",
+      "x": 1049.010447766293,
+      "y": -2482.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n136",
+      "parent": "n133",
+      "text": "Inadequate coordination — specialised functions fail to coordinate effectively.",
+      "x": 1049.010447766293,
+      "y": -2407.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n137",
+      "parent": "n133",
+      "text": "❗ Specialisation does not automatically generate healthy solidarity.",
+      "x": 1049.010447766293,
+      "y": -2332.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n138",
+      "parent": "n94",
+      "text": "Suicide",
+      "x": 529.0104477662932,
+      "y": -1864.1780650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n139",
+      "parent": "n138",
+      "text": "Sociological method",
+      "x": 789.0104477662932,
+      "y": -2145.4280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n140",
+      "parent": "n139",
+      "text": "Suicide rates show patterned social variation beyond isolated individual motives.",
+      "x": 1049.010447766293,
+      "y": -2257.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n141",
+      "parent": "n139",
+      "text": "Durkheim relates variation to integration and moral regulation.",
+      "x": 1049.010447766293,
+      "y": -2182.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n142",
+      "parent": "n139",
+      "text": "Comparative statistics support a sociological explanation at group level.",
+      "x": 1049.010447766293,
+      "y": -2107.9280650709575,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n143",
+      "parent": "n139",
+      "text": "❗ Rates do not reveal the full motives of every individual case.",
+      "x": 1049.010447766293,
+      "y": -2032.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n144",
+      "parent": "n138",
+      "text": "Types by integration",
+      "x": 789.0104477662932,
+      "y": -1920.4280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n145",
+      "parent": "n144",
+      "text": "Egoistic — insufficient integration; weak attachment to groups and collective purposes.",
+      "x": 1049.010447766293,
+      "y": -1957.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n146",
+      "parent": "n144",
+      "text": "Altruistic — excessive integration; individual self subordinated to group obligation.",
+      "x": 1049.010447766293,
+      "y": -1882.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n147",
+      "parent": "n138",
+      "text": "Types by regulation",
+      "x": 789.0104477662932,
+      "y": -1770.4280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n148",
+      "parent": "n147",
+      "text": "Anomic — insufficient regulation; normative disruption and unregulated aspirations.",
+      "x": 1049.010447766293,
+      "y": -1807.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n149",
+      "parent": "n147",
+      "text": "Fatalistic — excessive regulation; oppressive control and blocked futures; briefly discussed by Durkheim.",
+      "x": 1049.010447766293,
+      "y": -1732.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n150",
+      "parent": "n138",
+      "text": "Two-dimensional recall",
+      "x": 789.0104477662932,
+      "y": -1582.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n151",
+      "parent": "n150",
+      "text": "Integration asks how strongly individuals are attached to groups.",
+      "x": 1049.010447766293,
+      "y": -1657.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n152",
+      "parent": "n150",
+      "text": "Regulation asks how far desires and expectations are morally bounded.",
+      "x": 1049.010447766293,
+      "y": -1582.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n153",
+      "parent": "n150",
+      "text": "📌 Sudden social and economic change can disrupt regulation.",
+      "x": 1049.010447766293,
+      "y": -1507.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n154",
+      "parent": "n94",
+      "text": "Religion and society",
+      "x": 529.0104477662932,
+      "y": -982.9280650709554,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n155",
+      "parent": "n154",
+      "text": "Sacred and profane",
+      "x": 789.0104477662932,
+      "y": -1357.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n156",
+      "parent": "n155",
+      "text": "Sacred — set apart, protected by prohibitions and treated with special reverence.",
+      "x": 1049.010447766293,
+      "y": -1432.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n157",
+      "parent": "n155",
+      "text": "Profane — ordinary domain of everyday life.",
+      "x": 1049.010447766293,
+      "y": -1357.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n158",
+      "parent": "n155",
+      "text": "Religion organises beliefs and practices in relation to sacred things.",
+      "x": 1049.010447766293,
+      "y": -1282.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n159",
+      "parent": "n154",
+      "text": "Collective representations and ritual",
+      "x": 789.0104477662932,
+      "y": -1057.928065070955,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n160",
+      "parent": "n159",
+      "text": "Collective representations — shared symbols expressing and organising social meanings.",
+      "x": 1049.010447766293,
+      "y": -1207.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n161",
+      "parent": "n159",
+      "text": "Collective effervescence — heightened emotional energy and belonging during collective ritual.",
+      "x": 1049.010447766293,
+      "y": -1132.9280650709547,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n162",
+      "parent": "n159",
+      "text": "Ritual renews group attachment and makes collective life experientially present.",
+      "x": 1049.010447766293,
+      "y": -1057.928065070955,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n163",
+      "parent": "n159",
+      "text": "Totemism — totem symbolises both sacred object and clan.",
+      "x": 1049.010447766293,
+      "y": -982.9280650709554,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n164",
+      "parent": "n159",
+      "text": "Society symbolically venerates its collective force through the sacred symbol.",
+      "x": 1049.010447766293,
+      "y": -907.9280650709554,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n165",
+      "parent": "n154",
+      "text": "Analytical significance and critique",
+      "x": 789.0104477662932,
+      "y": -607.9280650709554,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n166",
+      "parent": "n165",
+      "text": "Religion’s social function cannot be reduced to individual belief.",
+      "x": 1049.010447766293,
+      "y": -832.9280650709554,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n167",
+      "parent": "n165",
+      "text": "❗ Durkheim offers a sociological analysis, not a theological proof of religious truth.",
+      "x": 1049.010447766293,
+      "y": -757.9280650709554,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n168",
+      "parent": "n165",
+      "text": "Marx — solidarity may obscure exploitation and ideological power.",
+      "x": 1049.010447766293,
+      "y": -682.9280650709554,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n169",
+      "parent": "n165",
+      "text": "Weber — macro structures may neglect subjective meanings and motives.",
+      "x": 1049.010447766293,
+      "y": -607.9280650709554,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n170",
+      "parent": "n165",
+      "text": "Interactionists — everyday production of norms and identities can be underplayed.",
+      "x": 1049.010447766293,
+      "y": -532.9280650709554,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n171",
+      "parent": "n165",
+      "text": "Feminist critique — gendered power and patriarchal institutions receive insufficient attention.",
+      "x": 1049.010447766293,
+      "y": -457.9280650709553,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n172",
+      "parent": "n165",
+      "text": "📌 Contemporary linkage — public rituals, online collective events, institutional trust and group belonging.",
+      "x": 1049.010447766293,
+      "y": -382.9280650709553,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n173",
+      "parent": "n94",
+      "text": "Criticisms and integrated use",
+      "x": 529.0104477662932,
+      "y": -195.42806507095537,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n174",
+      "parent": "n173",
+      "text": "Conflict perspective — consensus can conceal domination and unequal power.",
+      "x": 789.0104477662932,
+      "y": -307.9280650709553,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n175",
+      "parent": "n173",
+      "text": "Methodological critique — aggregate rates cannot explain every individual trajectory.",
+      "x": 789.0104477662932,
+      "y": -232.92806507095537,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n176",
+      "parent": "n173",
+      "text": "Contemporary application — integration, trust, rapid change and regulatory gaps.",
+      "x": 789.0104477662932,
+      "y": -157.92806507095545,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n177",
+      "parent": "n173",
+      "text": "❓ PYQ emphasis: social facts, division of labour, solidarity, suicide, religion and Durkheim–Merton anomie comparison.",
+      "x": 789.0104477662932,
+      "y": -82.92806507095553,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n178",
+      "parent": "n1",
+      "text": "Max Weber — social action, ideal types, authority, bureaucracy and Protestant ethic",
+      "x": 269.0104477662931,
+      "y": 2710.8219349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n179",
+      "parent": "n178",
+      "text": "Interpretive sociology and social action",
+      "x": 529.0104477662932,
+      "y": 442.0719349290447,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n180",
+      "parent": "n179",
+      "text": "Definition",
+      "x": 789.0104477662932,
+      "y": 104.57193492904455,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n181",
+      "parent": "n180",
+      "text": "Sociology seeks interpretive understanding of social action to arrive at causal explanation.",
+      "x": 1049.010447766293,
+      "y": -7.9280650709555,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n182",
+      "parent": "n180",
+      "text": "Social action involves subjective meaning and orientation to the behaviour of others.",
+      "x": 1049.010447766293,
+      "y": 67.07193492904446,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n183",
+      "parent": "n180",
+      "text": "Verstehen — interpretive understanding of the meaning actors attach to action; not mere empathy or agreement.",
+      "x": 1049.010447766293,
+      "y": 142.07193492904463,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n184",
+      "parent": "n180",
+      "text": "Weber combines meaning-oriented interpretation with causal explanation.",
+      "x": 1049.010447766293,
+      "y": 217.07193492904474,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n185",
+      "parent": "n179",
+      "text": "Four types of social action",
+      "x": 789.0104477662932,
+      "y": 442.0719349290447,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n186",
+      "parent": "n185",
+      "text": "Instrumentally rational (zweckrational) — calculates means, ends and consequences.",
+      "x": 1049.010447766293,
+      "y": 292.0719349290447,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n187",
+      "parent": "n185",
+      "text": "Value-rational (wertrational) — commitment to an intrinsic value irrespective of success.",
+      "x": 1049.010447766293,
+      "y": 367.0719349290447,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n188",
+      "parent": "n185",
+      "text": "Affectual — driven by emotion or feeling.",
+      "x": 1049.010447766293,
+      "y": 442.0719349290447,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n189",
+      "parent": "n185",
+      "text": "Traditional — guided by habit or established custom.",
+      "x": 1049.010447766293,
+      "y": 517.0719349290446,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n190",
+      "parent": "n185",
+      "text": "📌 One act may contain mixed orientations; types are analytical distinctions.",
+      "x": 1049.010447766293,
+      "y": 592.0719349290446,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n191",
+      "parent": "n179",
+      "text": "Causal adequacy and method",
+      "x": 789.0104477662932,
+      "y": 779.5719349290446,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n192",
+      "parent": "n191",
+      "text": "Interpretive adequacy — account makes sense of the subjective meaning of action.",
+      "x": 1049.010447766293,
+      "y": 667.0719349290446,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n193",
+      "parent": "n191",
+      "text": "Causal adequacy — explanation identifies a plausible causal sequence and regularity.",
+      "x": 1049.010447766293,
+      "y": 742.0719349290446,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n194",
+      "parent": "n191",
+      "text": "Historical comparison helps identify conditions and consequences.",
+      "x": 1049.010447766293,
+      "y": 817.0719349290446,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n195",
+      "parent": "n191",
+      "text": "❗ Verstehen is not a substitute for causal explanation.",
+      "x": 1049.010447766293,
+      "y": 892.0719349290446,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n196",
+      "parent": "n178",
+      "text": "Ideal types",
+      "x": 529.0104477662932,
+      "y": 1173.3219349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n197",
+      "parent": "n196",
+      "text": "Definition and construction",
+      "x": 789.0104477662932,
+      "y": 1042.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n198",
+      "parent": "n197",
+      "text": "💡 Deliberately accentuated analytical construct formed by selecting and intensifying features of reality.",
+      "x": 1049.010447766293,
+      "y": 967.0719349290446,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n199",
+      "parent": "n197",
+      "text": "Not a moral ideal, average, statistical mean or literal description of an empirical case.",
+      "x": 1049.010447766293,
+      "y": 1042.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n200",
+      "parent": "n197",
+      "text": "Constructed to organise complex reality and make meaningful contrasts.",
+      "x": 1049.010447766293,
+      "y": 1117.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n201",
+      "parent": "n196",
+      "text": "Analytical uses",
+      "x": 789.0104477662932,
+      "y": 1304.5719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n202",
+      "parent": "n201",
+      "text": "Compare empirical cases against a clear conceptual benchmark.",
+      "x": 1049.010447766293,
+      "y": 1192.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n203",
+      "parent": "n201",
+      "text": "Identify deviations and combinations in real institutions.",
+      "x": 1049.010447766293,
+      "y": 1267.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n204",
+      "parent": "n201",
+      "text": "Can be built around historical configurations, social phenomena and forms of action.",
+      "x": 1049.010447766293,
+      "y": 1342.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n205",
+      "parent": "n201",
+      "text": "📌 Ideal-typical bureaucracy provides a benchmark for assessing actual organisations.",
+      "x": 1049.010447766293,
+      "y": 1417.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n206",
+      "parent": "n178",
+      "text": "Power, domination and authority",
+      "x": 529.0104477662932,
+      "y": 1848.3219349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n207",
+      "parent": "n206",
+      "text": "Conceptual distinctions",
+      "x": 789.0104477662932,
+      "y": 1604.5719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n208",
+      "parent": "n207",
+      "text": "Power (Macht) — probability of carrying out one’s will despite resistance.",
+      "x": 1049.010447766293,
+      "y": 1492.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n209",
+      "parent": "n207",
+      "text": "Domination (Herrschaft) — probability that commands will be obeyed.",
+      "x": 1049.010447766293,
+      "y": 1567.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n210",
+      "parent": "n207",
+      "text": "Authority — legitimate domination supported by belief in legitimacy.",
+      "x": 1049.010447766293,
+      "y": 1642.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n211",
+      "parent": "n207",
+      "text": "❗ Power and authority are not synonyms.",
+      "x": 1049.010447766293,
+      "y": 1717.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n212",
+      "parent": "n206",
+      "text": "Types of legitimate authority",
+      "x": 789.0104477662932,
+      "y": 1867.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n213",
+      "parent": "n212",
+      "text": "Traditional — legitimacy from sanctity of age-old rules and inherited authority.",
+      "x": 1049.010447766293,
+      "y": 1792.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n214",
+      "parent": "n212",
+      "text": "Charismatic — devotion to exceptional qualities or mission of a leader.",
+      "x": 1049.010447766293,
+      "y": 1867.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n215",
+      "parent": "n212",
+      "text": "Rational-legal — belief in legality of enacted rules and right of office-holders.",
+      "x": 1049.010447766293,
+      "y": 1942.0719349290453,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n216",
+      "parent": "n206",
+      "text": "Charisma and change",
+      "x": 789.0104477662932,
+      "y": 2092.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n217",
+      "parent": "n216",
+      "text": "Charisma can be unstable because succession is uncertain.",
+      "x": 1049.010447766293,
+      "y": 2017.071934929044,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n218",
+      "parent": "n216",
+      "text": "Routinisation of charisma seeks continuity after the founding leader.",
+      "x": 1049.010447766293,
+      "y": 2092.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n219",
+      "parent": "n216",
+      "text": "Routinised charisma may become traditional or rational-legal arrangements.",
+      "x": 1049.010447766293,
+      "y": 2167.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n220",
+      "parent": "n178",
+      "text": "Bureaucracy and rationalisation",
+      "x": 529.0104477662932,
+      "y": 2917.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n221",
+      "parent": "n220",
+      "text": "Ideal-typical features of bureaucracy",
+      "x": 789.0104477662932,
+      "y": 2429.5719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n222",
+      "parent": "n221",
+      "text": "Hierarchy of offices and defined chains of command.",
+      "x": 1049.010447766293,
+      "y": 2242.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n223",
+      "parent": "n221",
+      "text": "Fixed jurisdiction and division of official duties.",
+      "x": 1049.010447766293,
+      "y": 2317.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n224",
+      "parent": "n221",
+      "text": "Written documents, files and records.",
+      "x": 1049.010447766293,
+      "y": 2392.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n225",
+      "parent": "n221",
+      "text": "Technical qualifications and specialised training.",
+      "x": 1049.010447766293,
+      "y": 2467.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n226",
+      "parent": "n221",
+      "text": "Impersonal rules and official conduct.",
+      "x": 1049.010447766293,
+      "y": 2542.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n227",
+      "parent": "n221",
+      "text": "Career structure, salary and separation of office from private property.",
+      "x": 1049.010447766293,
+      "y": 2617.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n228",
+      "parent": "n220",
+      "text": "Technical strengths",
+      "x": 789.0104477662932,
+      "y": 2804.5719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n229",
+      "parent": "n228",
+      "text": "Precision and continuity.",
+      "x": 1049.010447766293,
+      "y": 2692.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n230",
+      "parent": "n228",
+      "text": "Calculability and predictability.",
+      "x": 1049.010447766293,
+      "y": 2767.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n231",
+      "parent": "n228",
+      "text": "Expertise and specialised administration.",
+      "x": 1049.010447766293,
+      "y": 2842.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n232",
+      "parent": "n228",
+      "text": "Rule-governed and consistent procedures.",
+      "x": 1049.010447766293,
+      "y": 2917.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n233",
+      "parent": "n220",
+      "text": "Iron cage and limitations",
+      "x": 789.0104477662932,
+      "y": 3104.5719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n234",
+      "parent": "n233",
+      "text": "💡 Iron cage — formal rationality may trap individuals in impersonal systems of calculation, rules and control.",
+      "x": 1049.010447766293,
+      "y": 2992.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n235",
+      "parent": "n233",
+      "text": "Efficiency can restrict freedom, spontaneity and substantive values.",
+      "x": 1049.010447766293,
+      "y": 3067.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n236",
+      "parent": "n233",
+      "text": "Critical theory — apparently neutral procedures may conceal domination.",
+      "x": 1049.010447766293,
+      "y": 3142.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n237",
+      "parent": "n233",
+      "text": "📌 Contemporary application — digital bureaucracy, algorithmic management, audit culture and e-governance.",
+      "x": 1049.010447766293,
+      "y": 3217.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n238",
+      "parent": "n220",
+      "text": "Rationalisation",
+      "x": 789.0104477662932,
+      "y": 3404.5719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n239",
+      "parent": "n238",
+      "text": "Expansion of systematic calculation, predictability, specialised knowledge and rule-governed organisation.",
+      "x": 1049.010447766293,
+      "y": 3292.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n240",
+      "parent": "n238",
+      "text": "Formal rationality — calculability and procedural efficiency.",
+      "x": 1049.010447766293,
+      "y": 3367.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n241",
+      "parent": "n238",
+      "text": "Substantive rationality — evaluation against wider values and ethical ends.",
+      "x": 1049.010447766293,
+      "y": 3442.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n242",
+      "parent": "n238",
+      "text": "Rationalisation extends across law, administration and economic life.",
+      "x": 1049.010447766293,
+      "y": 3517.0719349290425,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n243",
+      "parent": "n178",
+      "text": "Protestant ethic and spirit of capitalism",
+      "x": 957.1163666761429,
+      "y": 4011.523639406071,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n244",
+      "parent": "n243",
+      "text": "Research question and thesis",
+      "x": 1217.1163666761427,
+      "y": 3749.023639406071,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n245",
+      "parent": "n244",
+      "text": "Weber investigates an elective affinity between ascetic Protestantism and disciplined conduct associated with modern capitalism.",
+      "x": 1477.1163666761454,
+      "y": 3674.023639406071,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n246",
+      "parent": "n244",
+      "text": "He does not claim Protestantism alone caused capitalism.",
+      "x": 1477.1163666761454,
+      "y": 3749.023639406071,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n247",
+      "parent": "n244",
+      "text": "His explanation is multi-causal and historically specific.",
+      "x": 1477.1163666761454,
+      "y": 3824.023639406071,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n248",
+      "parent": "n243",
+      "text": "Religious ideas and conduct",
+      "x": 1217.1163666761427,
+      "y": 4011.523639406071,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n249",
+      "parent": "n248",
+      "text": "Calling — worldly work understood as a religious vocation.",
+      "x": 1477.1163666761454,
+      "y": 3899.023639406071,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n250",
+      "parent": "n248",
+      "text": "Predestination — salvation predetermined; believers sought signs of election.",
+      "x": 1477.1163666761454,
+      "y": 3974.023639406071,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n251",
+      "parent": "n248",
+      "text": "Inner-worldly asceticism — disciplined conduct within everyday life rather than withdrawal from the world.",
+      "x": 1477.1163666761454,
+      "y": 4049.023639406071,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n252",
+      "parent": "n248",
+      "text": "Methodical work and restraint in consumption could support accumulation and reinvestment.",
+      "x": 1477.1163666761454,
+      "y": 4124.023639406072,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n253",
+      "parent": "n243",
+      "text": "Paradox and debate",
+      "x": 1217.1163666761427,
+      "y": 4274.023639406076,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n254",
+      "parent": "n253",
+      "text": "Religious motivations may weaken while disciplined economic order persists.",
+      "x": 1477.1163666761454,
+      "y": 4199.023639406076,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n255",
+      "parent": "n253",
+      "text": "Weber does not simply refute Marx; he demonstrates how ideas can shape economic conduct alongside material and institutional conditions.",
+      "x": 1477.1163666761454,
+      "y": 4274.023639406076,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n256",
+      "parent": "n253",
+      "text": "❗ Avoid one-factor causal claims.",
+      "x": 1477.1163666761454,
+      "y": 4349.023639406076,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n257",
+      "parent": "n178",
+      "text": "Class, status and party — linked extension",
+      "x": 529.0104477662932,
+      "y": 4529.571934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n258",
+      "parent": "n257",
+      "text": "Three dimensions",
+      "x": 789.0104477662932,
+      "y": 4417.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n259",
+      "parent": "n258",
+      "text": "Class — market situation and life chances shaped by ownership, skills and marketable resources.",
+      "x": 1049.010447766293,
+      "y": 4342.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n260",
+      "parent": "n258",
+      "text": "Status — social honour and prestige, expressed through lifestyle and social closure.",
+      "x": 1049.010447766293,
+      "y": 4417.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n261",
+      "parent": "n258",
+      "text": "Party — organised pursuit of power and influence over collective action.",
+      "x": 1049.010447766293,
+      "y": 4492.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n262",
+      "parent": "n257",
+      "text": "Analytical significance",
+      "x": 789.0104477662932,
+      "y": 4642.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n263",
+      "parent": "n262",
+      "text": "Wealth, prestige and political influence intersect but do not perfectly overlap.",
+      "x": 1049.010447766293,
+      "y": 4567.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n264",
+      "parent": "n262",
+      "text": "Weber’s multidimensional account contrasts with ownership-centred class analysis.",
+      "x": 1049.010447766293,
+      "y": 4642.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n265",
+      "parent": "n262",
+      "text": "❗ Stratification is a separate syllabus unit; retain this as a thinker-linked extension.",
+      "x": 1049.010447766293,
+      "y": 4717.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n266",
+      "parent": "n178",
+      "text": "Criticisms, works and PYQ use",
+      "x": 529.0104477662932,
+      "y": 4979.571934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n267",
+      "parent": "n266",
+      "text": "Marxist critique — multidimensional analysis may understate structural centrality of ownership.",
+      "x": 789.0104477662932,
+      "y": 4792.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n268",
+      "parent": "n266",
+      "text": "Interpretive critique — reconstruction of meaning and causal adequacy can be difficult to verify.",
+      "x": 789.0104477662932,
+      "y": 4867.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n269",
+      "parent": "n266",
+      "text": "Critical theory — formal rationality may conceal domination.",
+      "x": 789.0104477662932,
+      "y": 4942.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n270",
+      "parent": "n266",
+      "text": "👤 The Protestant Ethic and the Spirit of Capitalism — religious ethic and capitalist conduct.",
+      "x": 789.0104477662932,
+      "y": 5017.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n271",
+      "parent": "n266",
+      "text": "👤 Economy and Society — social action, authority and bureaucracy.",
+      "x": 789.0104477662932,
+      "y": 5092.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n272",
+      "parent": "n266",
+      "text": "❓ PYQ emphasis: Verstehen, ideal types, authority, bureaucracy, class/status/party and Protestant ethic.",
+      "x": 789.0104477662932,
+      "y": 5167.071934929043,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n273",
+      "parent": "n1",
+      "text": "Talcott Parsons — social system and pattern variables",
+      "x": 269.0104477662931,
+      "y": 7388.946934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n274",
+      "parent": "n273",
+      "text": "Structural functionalism and action frame",
+      "x": 529.0104477662932,
+      "y": 5598.321934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n275",
+      "parent": "n274",
+      "text": "Theory of action",
+      "x": 789.0104477662932,
+      "y": 5429.571934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n276",
+      "parent": "n275",
+      "text": "Parsons seeks a general theory of social action and social order.",
+      "x": 1049.010447766293,
+      "y": 5242.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n277",
+      "parent": "n275",
+      "text": "Action is not a mechanical response to stimuli; actors pursue ends within situations.",
+      "x": 1049.010447766293,
+      "y": 5317.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n278",
+      "parent": "n275",
+      "text": "Actor — individual or collective pursuing an end.",
+      "x": 1049.010447766293,
+      "y": 5392.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n279",
+      "parent": "n275",
+      "text": "End — future state toward which action is directed.",
+      "x": 1049.010447766293,
+      "y": 5467.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n280",
+      "parent": "n275",
+      "text": "Situation — conditions, resources and constraints.",
+      "x": 1049.010447766293,
+      "y": 5542.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n281",
+      "parent": "n275",
+      "text": "Normative orientation — values and norms guide selection of goals and means.",
+      "x": 1049.010447766293,
+      "y": 5617.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n282",
+      "parent": "n274",
+      "text": "Action is structured",
+      "x": 789.0104477662932,
+      "y": 5767.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n283",
+      "parent": "n282",
+      "text": "Actors interpret situations through shared symbolic and normative frameworks.",
+      "x": 1049.010447766293,
+      "y": 5692.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n284",
+      "parent": "n282",
+      "text": "Means and ends are selected within constraints and institutional expectations.",
+      "x": 1049.010447766293,
+      "y": 5767.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n285",
+      "parent": "n282",
+      "text": "Norms coordinate expectations and make interaction more predictable.",
+      "x": 1049.010447766293,
+      "y": 5842.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n286",
+      "parent": "n273",
+      "text": "Social system",
+      "x": 529.0104477662932,
+      "y": 6254.571934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n287",
+      "parent": "n286",
+      "text": "Definition",
+      "x": 789.0104477662932,
+      "y": 5954.571934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n288",
+      "parent": "n287",
+      "text": "💡 Patterned network of interactions among actors structured by shared norms, roles and expectations.",
+      "x": 1049.010447766293,
+      "y": 5917.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n289",
+      "parent": "n287",
+      "text": "Institutions stabilise expectations and coordinate conduct.",
+      "x": 1049.010447766293,
+      "y": 5992.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n290",
+      "parent": "n286",
+      "text": "Interconnected systems",
+      "x": 789.0104477662932,
+      "y": 6217.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n291",
+      "parent": "n290",
+      "text": "Social system — interaction, roles and institutional relationships.",
+      "x": 1049.010447766293,
+      "y": 6067.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n292",
+      "parent": "n290",
+      "text": "Cultural system — values, symbols and meaning patterns.",
+      "x": 1049.010447766293,
+      "y": 6142.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n293",
+      "parent": "n290",
+      "text": "Personality system — motivation and individual orientations.",
+      "x": 1049.010447766293,
+      "y": 6217.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n294",
+      "parent": "n290",
+      "text": "Behavioural organism — physical and biological conditions.",
+      "x": 1049.010447766293,
+      "y": 6292.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n295",
+      "parent": "n290",
+      "text": "These systems are analytically distinct but interdependent.",
+      "x": 1049.010447766293,
+      "y": 6367.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n296",
+      "parent": "n286",
+      "text": "Order and integration",
+      "x": 789.0104477662932,
+      "y": 6554.571934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n297",
+      "parent": "n296",
+      "text": "Shared values provide normative orientation.",
+      "x": 1049.010447766293,
+      "y": 6442.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n298",
+      "parent": "n296",
+      "text": "Roles connect actors to institutional expectations.",
+      "x": 1049.010447766293,
+      "y": 6517.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n299",
+      "parent": "n296",
+      "text": "Institutions coordinate conduct and manage recurrent interaction.",
+      "x": 1049.010447766293,
+      "y": 6592.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n300",
+      "parent": "n296",
+      "text": "Social order depends on patterned expectations, not merely coercion.",
+      "x": 1049.010447766293,
+      "y": 6667.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n301",
+      "parent": "n273",
+      "text": "Pattern variables",
+      "x": 529.0104477662932,
+      "y": 7435.821934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n302",
+      "parent": "n301",
+      "text": "Meaning and use",
+      "x": 789.0104477662932,
+      "y": 6779.571934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n303",
+      "parent": "n302",
+      "text": "💡 Paired alternative orientations that analyse normative choices in social relationships.",
+      "x": 1049.010447766293,
+      "y": 6742.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n304",
+      "parent": "n302",
+      "text": "They are analytical dimensions, not rigid labels for entire societies.",
+      "x": 1049.010447766293,
+      "y": 6817.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n305",
+      "parent": "n301",
+      "text": "Affectivity / affective neutrality",
+      "x": 789.0104477662932,
+      "y": 6967.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n306",
+      "parent": "n305",
+      "text": "Affectivity — emotional gratification is expected in the relationship.",
+      "x": 1049.010447766293,
+      "y": 6892.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n307",
+      "parent": "n305",
+      "text": "Affective neutrality — emotional restraint is expected.",
+      "x": 1049.010447766293,
+      "y": 6967.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n308",
+      "parent": "n305",
+      "text": "📌 Family interaction may permit affectivity; formal professional decisions often require restraint.",
+      "x": 1049.010447766293,
+      "y": 7042.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n309",
+      "parent": "n301",
+      "text": "Self-orientation / collectivity-orientation",
+      "x": 789.0104477662932,
+      "y": 7192.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n310",
+      "parent": "n309",
+      "text": "Self-orientation — personal interest is prioritised.",
+      "x": 1049.010447766293,
+      "y": 7117.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n311",
+      "parent": "n309",
+      "text": "Collectivity-orientation — collective obligation is prioritised.",
+      "x": 1049.010447766293,
+      "y": 7192.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n312",
+      "parent": "n309",
+      "text": "📌 Individual performance incentives versus duty to a team or institution.",
+      "x": 1049.010447766293,
+      "y": 7267.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n313",
+      "parent": "n301",
+      "text": "Universalism / particularism",
+      "x": 789.0104477662932,
+      "y": 7417.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n314",
+      "parent": "n313",
+      "text": "Universalism — general rules apply irrespective of personal ties.",
+      "x": 1049.010447766293,
+      "y": 7342.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n315",
+      "parent": "n313",
+      "text": "Particularism — decisions are shaped by particular relationships or circumstances.",
+      "x": 1049.010447766293,
+      "y": 7417.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n316",
+      "parent": "n313",
+      "text": "📌 Impersonal recruitment criteria versus kinship-based preference.",
+      "x": 1049.010447766293,
+      "y": 7492.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n317",
+      "parent": "n301",
+      "text": "Achievement / ascription",
+      "x": 789.0104477662932,
+      "y": 7642.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n318",
+      "parent": "n317",
+      "text": "Achievement — evaluation based on performance or accomplishment.",
+      "x": 1049.010447766293,
+      "y": 7567.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n319",
+      "parent": "n317",
+      "text": "Ascription — evaluation based on given attributes or status.",
+      "x": 1049.010447766293,
+      "y": 7642.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n320",
+      "parent": "n317",
+      "text": "📌 Merit-based selection versus inherited status advantage.",
+      "x": 1049.010447766293,
+      "y": 7717.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n321",
+      "parent": "n301",
+      "text": "Specificity / diffuseness",
+      "x": 789.0104477662932,
+      "y": 7867.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n322",
+      "parent": "n321",
+      "text": "Specificity — relationship limited to a defined domain.",
+      "x": 1049.010447766293,
+      "y": 7792.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n323",
+      "parent": "n321",
+      "text": "Diffuseness — relationship extends across multiple aspects of life.",
+      "x": 1049.010447766293,
+      "y": 7867.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n324",
+      "parent": "n321",
+      "text": "📌 Contractual professional relationship versus broad family obligations.",
+      "x": 1049.010447766293,
+      "y": 7942.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n325",
+      "parent": "n301",
+      "text": "Application and caution",
+      "x": 789.0104477662932,
+      "y": 8092.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n326",
+      "parent": "n325",
+      "text": "Formal recruitment ideally emphasises universalism, achievement and specificity.",
+      "x": 1049.010447766293,
+      "y": 8017.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n327",
+      "parent": "n325",
+      "text": "Family relations commonly involve particularism, affectivity and diffuseness.",
+      "x": 1049.010447766293,
+      "y": 8092.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n328",
+      "parent": "n325",
+      "text": "Real relationships can combine orientations; avoid binary classification of whole societies.",
+      "x": 1049.010447766293,
+      "y": 8167.071934929049,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n329",
+      "parent": "n273",
+      "text": "AGIL — essential theoretical linkage",
+      "x": 529.0104477662932,
+      "y": 8617.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n330",
+      "parent": "n329",
+      "text": "Four functional problems",
+      "x": 789.0104477662932,
+      "y": 8354.571934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n331",
+      "parent": "n330",
+      "text": "Adaptation (A) — secure and allocate resources in relation to the environment.",
+      "x": 1049.010447766293,
+      "y": 8242.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n332",
+      "parent": "n330",
+      "text": "Goal attainment (G) — define collective goals and mobilise resources.",
+      "x": 1049.010447766293,
+      "y": 8317.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n333",
+      "parent": "n330",
+      "text": "Integration (I) — coordinate parts and manage relationships among them.",
+      "x": 1049.010447766293,
+      "y": 8392.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n334",
+      "parent": "n330",
+      "text": "Latency / pattern maintenance (L) — renew motivation and sustain cultural patterns.",
+      "x": 1049.010447766293,
+      "y": 8467.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n335",
+      "parent": "n329",
+      "text": "Institutional illustrations",
+      "x": 789.0104477662932,
+      "y": 8654.571934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n336",
+      "parent": "n335",
+      "text": "Economy — adaptation.",
+      "x": 1049.010447766293,
+      "y": 8542.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n337",
+      "parent": "n335",
+      "text": "Political system and government — goal attainment.",
+      "x": 1049.010447766293,
+      "y": 8617.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n338",
+      "parent": "n335",
+      "text": "Law, community and social control — integration.",
+      "x": 1049.010447766293,
+      "y": 8692.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n339",
+      "parent": "n335",
+      "text": "Family, education and religion — latency / pattern maintenance.",
+      "x": 1049.010447766293,
+      "y": 8767.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n340",
+      "parent": "n329",
+      "text": "Syllabus relevance",
+      "x": 789.0104477662932,
+      "y": 8879.571934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n341",
+      "parent": "n340",
+      "text": "AGIL clarifies Parsons’ conception of enduring social systems.",
+      "x": 1049.010447766293,
+      "y": 8842.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n342",
+      "parent": "n340",
+      "text": "❗ AGIL is a linked enrichment; the explicit syllabus names social system and pattern variables.",
+      "x": 1049.010447766293,
+      "y": 8917.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n343",
+      "parent": "n273",
+      "text": "Criticisms and contemporary relevance",
+      "x": 529.0104477662932,
+      "y": 9179.571934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n344",
+      "parent": "n343",
+      "text": "Consensus bias — may underplay power, inequality and coercion.",
+      "x": 789.0104477662932,
+      "y": 8992.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n345",
+      "parent": "n343",
+      "text": "Change — less effective in explaining revolutionary or conflict-driven transformation.",
+      "x": 789.0104477662932,
+      "y": 9067.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n346",
+      "parent": "n343",
+      "text": "Agency — actors may appear overly constrained by normative systems.",
+      "x": 789.0104477662932,
+      "y": 9142.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n347",
+      "parent": "n343",
+      "text": "Gender critique — can naturalise unequal role allocation and overlook patriarchy.",
+      "x": 789.0104477662932,
+      "y": 9217.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n348",
+      "parent": "n343",
+      "text": "📌 Apply to universities, welfare systems and public institutions by asking who benefits and who bears costs.",
+      "x": 789.0104477662932,
+      "y": 9292.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n349",
+      "parent": "n343",
+      "text": "❓ PYQ emphasis: social system, social equilibrium, pattern variables and contemporary institutional application.",
+      "x": 789.0104477662932,
+      "y": 9367.071934929048,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n350",
+      "parent": "n1",
+      "text": "Robert K. Merton — functional analysis, deviance and reference groups",
+      "x": -250.9895522337068,
+      "y": -4554.803065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n351",
+      "parent": "n350",
+      "text": "Middle-range theory",
+      "x": -510.98955223370683,
+      "y": -6326.678065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n352",
+      "parent": "n351",
+      "text": "Core proposition",
+      "x": -770.9895522337068,
+      "y": -6457.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n353",
+      "parent": "n352",
+      "text": "Merton rejects the ambition to build one all-encompassing theory of society.",
+      "x": -1030.989552233707,
+      "y": -6532.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n354",
+      "parent": "n352",
+      "text": "Middle-range theories explain recurring social processes while remaining close enough to empirical research to be tested.",
+      "x": -1030.989552233707,
+      "y": -6457.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n355",
+      "parent": "n352",
+      "text": "They are abstract enough to travel across cases and concrete enough to be revised.",
+      "x": -1030.989552233707,
+      "y": -6382.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n356",
+      "parent": "n351",
+      "text": "Relationship between theory and research",
+      "x": -770.9895522337068,
+      "y": -6195.428065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n357",
+      "parent": "n356",
+      "text": "Begin with a bounded social problem.",
+      "x": -1030.989552233707,
+      "y": -6307.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n358",
+      "parent": "n356",
+      "text": "Develop concepts and propositions that explain recurring patterns.",
+      "x": -1030.989552233707,
+      "y": -6232.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n359",
+      "parent": "n356",
+      "text": "Test propositions against empirical evidence.",
+      "x": -1030.989552233707,
+      "y": -6157.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n360",
+      "parent": "n356",
+      "text": "Revise explanation when evidence challenges it.",
+      "x": -1030.989552233707,
+      "y": -6082.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n361",
+      "parent": "n350",
+      "text": "Functional analysis",
+      "x": -510.98955223370683,
+      "y": -5482.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n362",
+      "parent": "n361",
+      "text": "Corrections to functionalist postulates",
+      "x": -770.9895522337068,
+      "y": -5895.428065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n363",
+      "parent": "n362",
+      "text": "Functional unity — do not assume all parts are equally integrated or have identical consequences for all groups.",
+      "x": -1030.989552233707,
+      "y": -6007.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n364",
+      "parent": "n362",
+      "text": "Universal functionalism — reject the assumption that every existing practice is functional.",
+      "x": -1030.989552233707,
+      "y": -5932.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n365",
+      "parent": "n362",
+      "text": "Indispensability — reject the claim that one institution is the only possible way to meet a need.",
+      "x": -1030.989552233707,
+      "y": -5857.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n366",
+      "parent": "n362",
+      "text": "Functional alternatives — different arrangements may perform comparable functions.",
+      "x": -1030.989552233707,
+      "y": -5782.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n367",
+      "parent": "n361",
+      "text": "Manifest and latent functions",
+      "x": -770.9895522337068,
+      "y": -5595.428065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n368",
+      "parent": "n367",
+      "text": "Manifest function — intended and recognised consequence.",
+      "x": -1030.989552233707,
+      "y": -5707.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n369",
+      "parent": "n367",
+      "text": "Latent function — unintended or unrecognised consequence.",
+      "x": -1030.989552233707,
+      "y": -5632.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n370",
+      "parent": "n367",
+      "text": "Latent does not mean secret and does not necessarily mean harmful.",
+      "x": -1030.989552233707,
+      "y": -5557.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n371",
+      "parent": "n367",
+      "text": "A latent function may be beneficial or dysfunctional.",
+      "x": -1030.989552233707,
+      "y": -5482.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n372",
+      "parent": "n361",
+      "text": "Dysfunction and non-function",
+      "x": -770.9895522337068,
+      "y": -5332.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n373",
+      "parent": "n372",
+      "text": "Dysfunction — consequence that reduces adaptation or adjustment for a specified unit or group.",
+      "x": -1030.989552233707,
+      "y": -5407.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n374",
+      "parent": "n372",
+      "text": "Non-function — consequence with no significant functional or dysfunctional effect in the specified analysis.",
+      "x": -1030.989552233707,
+      "y": -5332.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n375",
+      "parent": "n372",
+      "text": "Specify the unit of analysis; an institution may benefit one group and disadvantage another.",
+      "x": -1030.989552233707,
+      "y": -5257.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n376",
+      "parent": "n361",
+      "text": "Unanticipated consequences",
+      "x": -770.9895522337068,
+      "y": -5070.428065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n377",
+      "parent": "n376",
+      "text": "Not every unintended consequence is a latent function.",
+      "x": -1030.989552233707,
+      "y": -5182.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n378",
+      "parent": "n376",
+      "text": "Show that the consequence affects a specified unit or system.",
+      "x": -1030.989552233707,
+      "y": -5107.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n379",
+      "parent": "n376",
+      "text": "📌 University education — stated teaching function; peer and marriage networks may be latent consequences.",
+      "x": -1030.989552233707,
+      "y": -5032.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n380",
+      "parent": "n376",
+      "text": "📌 Credential inflation and exclusionary competition may be dysfunctional consequences.",
+      "x": -1030.989552233707,
+      "y": -4957.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n381",
+      "parent": "n350",
+      "text": "Anomie, conformity and deviance",
+      "x": -510.98955223370683,
+      "y": -4376.678065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n382",
+      "parent": "n381",
+      "text": "Merton’s reformulation of anomie",
+      "x": -770.9895522337068,
+      "y": -4807.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n383",
+      "parent": "n382",
+      "text": "Strain arises from disjunction between culturally prescribed goals and institutionally available legitimate means.",
+      "x": -1030.989552233707,
+      "y": -4882.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n384",
+      "parent": "n382",
+      "text": "Deviance is structurally patterned, not merely individual pathology.",
+      "x": -1030.989552233707,
+      "y": -4807.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n385",
+      "parent": "n382",
+      "text": "Unequal opportunity structures shape modes of adaptation.",
+      "x": -1030.989552233707,
+      "y": -4732.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n386",
+      "parent": "n381",
+      "text": "Five modes of adaptation",
+      "x": -770.9895522337068,
+      "y": -4507.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n387",
+      "parent": "n386",
+      "text": "Conformity — accept cultural goals and institutional means.",
+      "x": -1030.989552233707,
+      "y": -4657.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n388",
+      "parent": "n386",
+      "text": "Innovation — accept goals but reject or circumvent legitimate means.",
+      "x": -1030.989552233707,
+      "y": -4582.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n389",
+      "parent": "n386",
+      "text": "Ritualism — scale down or reject major goals while continuing to accept institutional means.",
+      "x": -1030.989552233707,
+      "y": -4507.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n390",
+      "parent": "n386",
+      "text": "Retreatism — reject both dominant goals and approved means.",
+      "x": -1030.989552233707,
+      "y": -4432.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n391",
+      "parent": "n386",
+      "text": "Rebellion — seek to replace existing goals and institutional means.",
+      "x": -1030.989552233707,
+      "y": -4357.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n392",
+      "parent": "n381",
+      "text": "Interpretive cautions",
+      "x": -770.9895522337068,
+      "y": -4207.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n393",
+      "parent": "n392",
+      "text": "These are modes of adaptation, not fixed personality types.",
+      "x": -1030.989552233707,
+      "y": -4282.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n394",
+      "parent": "n392",
+      "text": "The same person may respond differently across contexts.",
+      "x": -1030.989552233707,
+      "y": -4207.928065070957,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n395",
+      "parent": "n392",
+      "text": "Strain theory must be contextualised for gender, caste, race, local moral worlds and diverse aspirations.",
+      "x": -1030.989552233707,
+      "y": -4132.928065070956,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n396",
+      "parent": "n381",
+      "text": "Durkheim and Merton compared",
+      "x": -770.9895522337068,
+      "y": -3945.4280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n397",
+      "parent": "n396",
+      "text": "Durkheim — insufficient or disrupted moral regulation; focus on integration and limits on desires.",
+      "x": -1030.989552233707,
+      "y": -4057.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n398",
+      "parent": "n396",
+      "text": "Merton — disjunction between valued goals and unequal access to legitimate means.",
+      "x": -1030.989552233707,
+      "y": -3982.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n399",
+      "parent": "n396",
+      "text": "Durkheim — rapid change, weakened norms and suicide.",
+      "x": -1030.989552233707,
+      "y": -3907.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n400",
+      "parent": "n396",
+      "text": "Merton — deviance, innovation, opportunity structures and institutional strain.",
+      "x": -1030.989552233707,
+      "y": -3832.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n401",
+      "parent": "n350",
+      "text": "Reference groups",
+      "x": -510.98955223370683,
+      "y": -3345.4280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n402",
+      "parent": "n401",
+      "text": "Definition and membership",
+      "x": -770.9895522337068,
+      "y": -3607.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n403",
+      "parent": "n402",
+      "text": "💡 Group or collectivity used as a standard for self-evaluation, attitude formation or conduct.",
+      "x": -1030.989552233707,
+      "y": -3757.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n404",
+      "parent": "n402",
+      "text": "Membership group — group to which an individual belongs.",
+      "x": -1030.989552233707,
+      "y": -3682.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n405",
+      "parent": "n402",
+      "text": "Non-membership group — group toward which an individual orients despite not belonging.",
+      "x": -1030.989552233707,
+      "y": -3607.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n406",
+      "parent": "n402",
+      "text": "Positive reference group — model whose values or practices are adopted.",
+      "x": -1030.989552233707,
+      "y": -3532.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n407",
+      "parent": "n402",
+      "text": "Negative reference group — group from which an individual seeks distinction.",
+      "x": -1030.989552233707,
+      "y": -3457.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n408",
+      "parent": "n401",
+      "text": "Functions",
+      "x": -770.9895522337068,
+      "y": -3307.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n409",
+      "parent": "n408",
+      "text": "Normative function — supplies standards and expectations for behaviour.",
+      "x": -1030.989552233707,
+      "y": -3382.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n410",
+      "parent": "n408",
+      "text": "Comparative function — benchmark for evaluating one’s position and achievements.",
+      "x": -1030.989552233707,
+      "y": -3307.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n411",
+      "parent": "n408",
+      "text": "Relative deprivation — dissatisfaction shaped by comparison with relevant others, not only absolute conditions.",
+      "x": -1030.989552233707,
+      "y": -3232.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n412",
+      "parent": "n401",
+      "text": "Contemporary application",
+      "x": -770.9895522337068,
+      "y": -3082.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n413",
+      "parent": "n412",
+      "text": "📌 Digital platforms expose users to aspirational reference groups.",
+      "x": -1030.989552233707,
+      "y": -3157.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n414",
+      "parent": "n412",
+      "text": "📌 Online comparison may shape self-evaluation, consumption and aspirations.",
+      "x": -1030.989552233707,
+      "y": -3082.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n415",
+      "parent": "n412",
+      "text": "❗ Effects depend on access, context, identity and which groups are treated as relevant.",
+      "x": -1030.989552233707,
+      "y": -3007.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n416",
+      "parent": "n350",
+      "text": "Linked concepts and criticisms",
+      "x": -510.98955223370683,
+      "y": -2782.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n417",
+      "parent": "n416",
+      "text": "Role-set — array of role relationships attached to one social status.",
+      "x": -770.9895522337068,
+      "y": -2932.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n418",
+      "parent": "n416",
+      "text": "Self-fulfilling prophecy — initially false definition of a situation evokes behaviour that makes the conception come true.",
+      "x": -770.9895522337068,
+      "y": -2857.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n419",
+      "parent": "n416",
+      "text": "Functional analysis must specify whose interests and which unit are being assessed.",
+      "x": -770.9895522337068,
+      "y": -2782.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n420",
+      "parent": "n416",
+      "text": "Manifest/latent distinctions require empirical demonstration.",
+      "x": -770.9895522337068,
+      "y": -2707.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n421",
+      "parent": "n416",
+      "text": "❓ PYQ emphasis: manifest and latent functions, dysfunctions, anomie, conformity/deviance and reference groups.",
+      "x": -770.9895522337068,
+      "y": -2632.9280650709575,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n422",
+      "parent": "n1",
+      "text": "George Herbert Mead — mind, self, identity and symbolic interaction",
+      "x": -250.9895522337068,
+      "y": -1057.928065070955,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n423",
+      "parent": "n422",
+      "text": "Symbolic interactionist foundation",
+      "x": -510.98955223370683,
+      "y": -2445.4280650709575,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n424",
+      "parent": "n423",
+      "text": "Self develops through social interaction rather than being fully formed at birth.",
+      "x": -770.9895522337068,
+      "y": -2557.9280650709575,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n425",
+      "parent": "n423",
+      "text": "Individuals learn to take the role of others, interpret symbols and view themselves from a social standpoint.",
+      "x": -770.9895522337068,
+      "y": -2482.9280650709575,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n426",
+      "parent": "n423",
+      "text": "Mind, self and society emerge through interrelated processes of communication and interaction.",
+      "x": -770.9895522337068,
+      "y": -2407.9280650709575,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n427",
+      "parent": "n423",
+      "text": "👤 Mind, Self and Society — compiled from Mead’s lectures and writings.",
+      "x": -770.9895522337068,
+      "y": -2332.9280650709575,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n428",
+      "parent": "n422",
+      "text": "Mind, self and society",
+      "x": -510.98955223370683,
+      "y": -1976.6780650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n429",
+      "parent": "n428",
+      "text": "Mind",
+      "x": -770.9895522337068,
+      "y": -2182.9280650709575,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n430",
+      "parent": "n429",
+      "text": "Mind emerges through internalisation and use of significant symbols, especially language.",
+      "x": -1030.989552233707,
+      "y": -2257.9280650709575,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n431",
+      "parent": "n429",
+      "text": "Enables rehearsal of possible responses and reflective thought.",
+      "x": -1030.989552233707,
+      "y": -2182.9280650709575,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n432",
+      "parent": "n429",
+      "text": "Meaning is developed through social communication.",
+      "x": -1030.989552233707,
+      "y": -2107.9280650709575,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n433",
+      "parent": "n428",
+      "text": "Self",
+      "x": -770.9895522337068,
+      "y": -1957.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n434",
+      "parent": "n433",
+      "text": "Self develops when an individual becomes an object to themselves.",
+      "x": -1030.989552233707,
+      "y": -2032.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n435",
+      "parent": "n433",
+      "text": "The person can take the attitude of others toward their own conduct.",
+      "x": -1030.989552233707,
+      "y": -1957.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n436",
+      "parent": "n433",
+      "text": "Self is a process formed and revised through interaction.",
+      "x": -1030.989552233707,
+      "y": -1882.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n437",
+      "parent": "n428",
+      "text": "Society",
+      "x": -770.9895522337068,
+      "y": -1770.4280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n438",
+      "parent": "n437",
+      "text": "Organised patterns of interaction make communication possible.",
+      "x": -1030.989552233707,
+      "y": -1807.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n439",
+      "parent": "n437",
+      "text": "Shared meanings and expectations provide the social context for self-development.",
+      "x": -1030.989552233707,
+      "y": -1732.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n440",
+      "parent": "n422",
+      "text": "Significant symbols and role-taking",
+      "x": -510.98955223370683,
+      "y": -1470.4280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n441",
+      "parent": "n440",
+      "text": "Significant symbols",
+      "x": -770.9895522337068,
+      "y": -1582.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n442",
+      "parent": "n441",
+      "text": "A significant symbol evokes a similar response in the person using it and the person addressed.",
+      "x": -1030.989552233707,
+      "y": -1657.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n443",
+      "parent": "n441",
+      "text": "Language enables anticipation of others’ responses.",
+      "x": -1030.989552233707,
+      "y": -1582.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n444",
+      "parent": "n441",
+      "text": "Symbols allow individuals to regulate conduct by considering how others interpret it.",
+      "x": -1030.989552233707,
+      "y": -1507.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n445",
+      "parent": "n440",
+      "text": "Role-taking",
+      "x": -770.9895522337068,
+      "y": -1357.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n446",
+      "parent": "n445",
+      "text": "Individuals imaginatively take the standpoint of others.",
+      "x": -1030.989552233707,
+      "y": -1432.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n447",
+      "parent": "n445",
+      "text": "Role-taking supports communication, coordination and self-reflection.",
+      "x": -1030.989552233707,
+      "y": -1357.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n448",
+      "parent": "n445",
+      "text": "The self develops through an ability to respond to oneself from another’s perspective.",
+      "x": -1030.989552233707,
+      "y": -1282.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n449",
+      "parent": "n422",
+      "text": "Stages of self-development",
+      "x": -510.98955223370683,
+      "y": -907.9280650709554,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n450",
+      "parent": "n449",
+      "text": "Play stage",
+      "x": -770.9895522337068,
+      "y": -1132.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n451",
+      "parent": "n450",
+      "text": "Child takes the role of particular others, often one at a time.",
+      "x": -1030.989552233707,
+      "y": -1207.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n452",
+      "parent": "n450",
+      "text": "Begins to see the self from another person’s standpoint.",
+      "x": -1030.989552233707,
+      "y": -1132.9280650709547,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n453",
+      "parent": "n450",
+      "text": "Role-taking is relatively simple and not yet coordinated into a wider system.",
+      "x": -1030.989552233707,
+      "y": -1057.928065070955,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n454",
+      "parent": "n449",
+      "text": "Game stage",
+      "x": -770.9895522337068,
+      "y": -907.9280650709554,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n455",
+      "parent": "n454",
+      "text": "Child must understand several roles simultaneously.",
+      "x": -1030.989552233707,
+      "y": -982.9280650709554,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n456",
+      "parent": "n454",
+      "text": "Learns organised rules connecting the different roles.",
+      "x": -1030.989552233707,
+      "y": -907.9280650709554,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n457",
+      "parent": "n454",
+      "text": "Develops capacity to view conduct from the standpoint of the group as a whole.",
+      "x": -1030.989552233707,
+      "y": -832.9280650709554,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n458",
+      "parent": "n449",
+      "text": "Generalized other",
+      "x": -770.9895522337068,
+      "y": -682.9280650709554,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n459",
+      "parent": "n458",
+      "text": "💡 Internalised attitudes and expectations of the wider community or organised group.",
+      "x": -1030.989552233707,
+      "y": -757.9280650709554,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n460",
+      "parent": "n458",
+      "text": "Enables self-regulation in relation to shared norms.",
+      "x": -1030.989552233707,
+      "y": -682.9280650709554,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n461",
+      "parent": "n458",
+      "text": "Moves beyond the standpoint of particular individuals.",
+      "x": -1030.989552233707,
+      "y": -607.9280650709554,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n462",
+      "parent": "n422",
+      "text": "The I and the Me",
+      "x": -510.98955223370683,
+      "y": -232.92806507095537,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n463",
+      "parent": "n462",
+      "text": "Me",
+      "x": -770.9895522337068,
+      "y": -457.9280650709553,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n464",
+      "parent": "n463",
+      "text": "💡 Organised set of attitudes of others that the individual has internalised.",
+      "x": -1030.989552233707,
+      "y": -532.9280650709554,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n465",
+      "parent": "n463",
+      "text": "Socialised aspect of the self.",
+      "x": -1030.989552233707,
+      "y": -457.9280650709553,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n466",
+      "parent": "n463",
+      "text": "📌 Considering rules and likely social responses before acting.",
+      "x": -1030.989552233707,
+      "y": -382.9280650709553,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n467",
+      "parent": "n462",
+      "text": "I",
+      "x": -770.9895522337068,
+      "y": -232.92806507095537,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n468",
+      "parent": "n467",
+      "text": "💡 Response of the individual to the organised attitudes of others.",
+      "x": -1030.989552233707,
+      "y": -307.9280650709553,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n469",
+      "parent": "n467",
+      "text": "Spontaneous and less predictable aspect of the self.",
+      "x": -1030.989552233707,
+      "y": -232.92806507095537,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n470",
+      "parent": "n467",
+      "text": "📌 An innovative response to an established expectation.",
+      "x": -1030.989552233707,
+      "y": -157.92806507095545,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n471",
+      "parent": "n462",
+      "text": "Dynamic relationship",
+      "x": -770.9895522337068,
+      "y": -7.9280650709555,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n472",
+      "parent": "n471",
+      "text": "The I responds to the Me.",
+      "x": -1030.989552233707,
+      "y": -82.92806507095553,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n473",
+      "parent": "n471",
+      "text": "The response may become part of the Me in subsequent interaction.",
+      "x": -1030.989552233707,
+      "y": -7.9280650709555,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n474",
+      "parent": "n471",
+      "text": "❗ I and Me are not two separate people or fixed personality compartments.",
+      "x": -1030.989552233707,
+      "y": 67.07193492904446,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n475",
+      "parent": "n422",
+      "text": "Identity, agency and evaluation",
+      "x": -510.98955223370683,
+      "y": 329.5719349290447,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n476",
+      "parent": "n475",
+      "text": "Identity is socially formed but not simply imposed; people interpret, negotiate and resist expectations.",
+      "x": -770.9895522337068,
+      "y": 142.07193492904463,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n477",
+      "parent": "n475",
+      "text": "Mead explains socialisation, role-taking and micro-foundations of social order.",
+      "x": -770.9895522337068,
+      "y": 217.07193492904474,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n478",
+      "parent": "n475",
+      "text": "Compared with Durkheim and Parsons, Mead foregrounds interaction and active meaning construction.",
+      "x": -770.9895522337068,
+      "y": 292.0719349290447,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n479",
+      "parent": "n475",
+      "text": "Criticism — may understate durable structures of class, caste, gender and institutional power without macro-level linkage.",
+      "x": -770.9895522337068,
+      "y": 367.0719349290447,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n480",
+      "parent": "n475",
+      "text": "📌 Contemporary application — online self-presentation, digital audiences and negotiation of multiple identities.",
+      "x": -770.9895522337068,
+      "y": 442.0719349290447,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n481",
+      "parent": "n475",
+      "text": "❓ PYQ emphasis: self, identity, I/Me, generalized other, role-taking and stages of self-development.",
+      "x": -770.9895522337068,
+      "y": 517.0719349290446,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n482",
+      "parent": "n1",
+      "text": "Comparative synthesis and integrated answer linkages",
+      "x": -250.9895522337068,
+      "y": 1717.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n483",
+      "parent": "n482",
+      "text": "Marx and Durkheim",
+      "x": -510.98955223370683,
+      "y": 704.5719349290446,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n484",
+      "parent": "n483",
+      "text": "Marx — alienation rooted in capitalist production relations.",
+      "x": -770.9895522337068,
+      "y": 592.0719349290446,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n485",
+      "parent": "n483",
+      "text": "Durkheim — anomie rooted in weakened or disrupted moral regulation.",
+      "x": -770.9895522337068,
+      "y": 667.0719349290446,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n486",
+      "parent": "n483",
+      "text": "Marx foregrounds exploitation and conflict; Durkheim foregrounds solidarity and integration.",
+      "x": -770.9895522337068,
+      "y": 742.0719349290446,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n487",
+      "parent": "n483",
+      "text": "Division of labour — Marx analyses its relation to class and production; Durkheim analyses its moral and integrative potential.",
+      "x": -770.9895522337068,
+      "y": 817.0719349290446,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n488",
+      "parent": "n482",
+      "text": "Marx and Weber",
+      "x": -510.98955223370683,
+      "y": 1042.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n489",
+      "parent": "n488",
+      "text": "Marx — ownership, production relations, exploitation and class conflict.",
+      "x": -770.9895522337068,
+      "y": 892.0719349290446,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n490",
+      "parent": "n488",
+      "text": "Weber — meaningful action, legitimacy, rationalisation and multidimensional power.",
+      "x": -770.9895522337068,
+      "y": 967.0719349290446,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n491",
+      "parent": "n488",
+      "text": "Marx explains capitalism through historically specific production relations and surplus appropriation.",
+      "x": -770.9895522337068,
+      "y": 1042.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n492",
+      "parent": "n488",
+      "text": "Weber links modern capitalism to multiple historical conditions, including disciplined conduct and rational organisation.",
+      "x": -770.9895522337068,
+      "y": 1117.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n493",
+      "parent": "n488",
+      "text": "Weber’s Protestant ethic does not erase material conditions; it adds the causal role of ideas.",
+      "x": -770.9895522337068,
+      "y": 1192.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n494",
+      "parent": "n482",
+      "text": "Durkheim and Weber — method",
+      "x": -510.98955223370683,
+      "y": 1417.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n495",
+      "parent": "n494",
+      "text": "Durkheim — treat social facts as things and explain social facts through other social facts.",
+      "x": -770.9895522337068,
+      "y": 1267.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n496",
+      "parent": "n494",
+      "text": "Weber — interpret subjective meaning of social action and establish causal explanation.",
+      "x": -770.9895522337068,
+      "y": 1342.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n497",
+      "parent": "n494",
+      "text": "Durkheim — comparative and statistical methods reveal patterned rates.",
+      "x": -770.9895522337068,
+      "y": 1417.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n498",
+      "parent": "n494",
+      "text": "Weber — Verstehen, ideal types and historical comparison.",
+      "x": -770.9895522337068,
+      "y": 1492.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n499",
+      "parent": "n494",
+      "text": "Analytical contrast — social constraint and collective phenomena versus meaningful orientation to others.",
+      "x": -770.9895522337068,
+      "y": 1567.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n500",
+      "parent": "n482",
+      "text": "Durkheim and Merton — anomie",
+      "x": -510.98955223370683,
+      "y": 1717.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n501",
+      "parent": "n500",
+      "text": "Durkheim — regulation and integration; unregulated desires and normative disruption.",
+      "x": -770.9895522337068,
+      "y": 1642.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n502",
+      "parent": "n500",
+      "text": "Merton — culturally prescribed goals and unequal access to legitimate means.",
+      "x": -770.9895522337068,
+      "y": 1717.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n503",
+      "parent": "n500",
+      "text": "Use both to distinguish moral regulation from opportunity-structure strain.",
+      "x": -770.9895522337068,
+      "y": 1792.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n504",
+      "parent": "n482",
+      "text": "Parsons and Merton",
+      "x": -510.98955223370683,
+      "y": 1942.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n505",
+      "parent": "n504",
+      "text": "Parsons — grand theory, system integration and functional prerequisites.",
+      "x": -770.9895522337068,
+      "y": 1867.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n506",
+      "parent": "n504",
+      "text": "Merton — middle-range theory, empirical testability and functional alternatives.",
+      "x": -770.9895522337068,
+      "y": 1942.0719349290453,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n507",
+      "parent": "n504",
+      "text": "Merton challenges universal functionalism, indispensability and assumed functional unity.",
+      "x": -770.9895522337068,
+      "y": 2017.071934929044,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n508",
+      "parent": "n482",
+      "text": "Parsons and Mead",
+      "x": -510.98955223370683,
+      "y": 2167.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n509",
+      "parent": "n508",
+      "text": "Parsons — roles and normative expectations at the level of social systems.",
+      "x": -770.9895522337068,
+      "y": 2092.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n510",
+      "parent": "n508",
+      "text": "Mead — role-taking and interaction explain how expectations are learned and enacted.",
+      "x": -770.9895522337068,
+      "y": 2167.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n511",
+      "parent": "n508",
+      "text": "Use as macro–micro complementarity, while noting different theoretical premises.",
+      "x": -770.9895522337068,
+      "y": 2242.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n512",
+      "parent": "n482",
+      "text": "Durkheim and Parsons",
+      "x": -510.98955223370683,
+      "y": 2392.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n513",
+      "parent": "n512",
+      "text": "Durkheim — collective conscience and moral integration.",
+      "x": -770.9895522337068,
+      "y": 2317.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n514",
+      "parent": "n512",
+      "text": "Parsons — systematisation of normative order, roles and shared values.",
+      "x": -770.9895522337068,
+      "y": 2392.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n515",
+      "parent": "n512",
+      "text": "Both explain social order, but differ in conceptual architecture and historical focus.",
+      "x": -770.9895522337068,
+      "y": 2467.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n516",
+      "parent": "n482",
+      "text": "Six-thinker comparison matrix",
+      "x": -510.98955223370683,
+      "y": 2729.5719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n517",
+      "parent": "n516",
+      "text": "Marx — conflict, production and class relations.",
+      "x": -770.9895522337068,
+      "y": 2542.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n518",
+      "parent": "n516",
+      "text": "Durkheim — solidarity, social facts and regulation.",
+      "x": -770.9895522337068,
+      "y": 2617.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n519",
+      "parent": "n516",
+      "text": "Weber — meaning, authority and rationalisation.",
+      "x": -770.9895522337068,
+      "y": 2692.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n520",
+      "parent": "n516",
+      "text": "Parsons — social system, norms and integration.",
+      "x": -770.9895522337068,
+      "y": 2767.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n521",
+      "parent": "n516",
+      "text": "Merton — functions, strain and reference groups.",
+      "x": -770.9895522337068,
+      "y": 2842.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n522",
+      "parent": "n516",
+      "text": "Mead — interaction, symbols and self.",
+      "x": -770.9895522337068,
+      "y": 2917.0719349290425,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n523",
+      "parent": "n1",
+      "text": "PYQ orientation, diagrams and answer construction",
+      "x": -250.9895522337068,
+      "y": 4417.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n524",
+      "parent": "n523",
+      "text": "PYQ topic map — 2013–2026 cues from study materials",
+      "x": -510.98955223370683,
+      "y": 3217.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n525",
+      "parent": "n524",
+      "text": "Marx — historical materialism, modes of production, dialectics, alienation, commodity fetishism and contemporary relevance.",
+      "x": -770.9895522337068,
+      "y": 2992.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n526",
+      "parent": "n524",
+      "text": "Durkheim — social facts, rules of method, division of labour, solidarity, suicide, religion and anomie comparison.",
+      "x": -770.9895522337068,
+      "y": 3067.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n527",
+      "parent": "n524",
+      "text": "Weber — Verstehen, objectivity/subjectivity, ideal types, authority, bureaucracy, iron cage, class/status/party and Protestant ethic.",
+      "x": -770.9895522337068,
+      "y": 3142.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n528",
+      "parent": "n524",
+      "text": "Parsons — social system, equilibrium, pattern variables and application to institutions.",
+      "x": -770.9895522337068,
+      "y": 3217.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n529",
+      "parent": "n524",
+      "text": "Merton — manifest/latent functions, dysfunctions, anomie, conformity/deviance and reference groups.",
+      "x": -770.9895522337068,
+      "y": 3292.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n530",
+      "parent": "n524",
+      "text": "Mead — self, identity, I/Me, generalized other and role-taking.",
+      "x": -770.9895522337068,
+      "y": 3367.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n531",
+      "parent": "n524",
+      "text": "❗ Year-wise cues are a revision index; verify exact wording, year, paper and marks against original UPSC papers.",
+      "x": -770.9895522337068,
+      "y": 3442.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n532",
+      "parent": "n523",
+      "text": "High-yield diagrams and recall chains",
+      "x": -510.98955223370683,
+      "y": 3742.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n533",
+      "parent": "n532",
+      "text": "Marx historical materialism — forces + relations → mode of production → contradiction / class struggle → transformation.",
+      "x": -770.9895522337068,
+      "y": 3517.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n534",
+      "parent": "n532",
+      "text": "Marx alienation — product | process | species-being | other people.",
+      "x": -770.9895522337068,
+      "y": 3592.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n535",
+      "parent": "n532",
+      "text": "Durkheim suicide — integration × regulation → egoistic / altruistic / anomic / fatalistic.",
+      "x": -770.9895522337068,
+      "y": 3667.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n536",
+      "parent": "n532",
+      "text": "Weber authority — legitimacy → traditional / charismatic / rational-legal.",
+      "x": -770.9895522337068,
+      "y": 3742.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n537",
+      "parent": "n532",
+      "text": "Parsons AGIL — adaptation | goal attainment | integration | latency.",
+      "x": -770.9895522337068,
+      "y": 3817.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n538",
+      "parent": "n532",
+      "text": "Merton adaptation — goals × means → five modes of adaptation.",
+      "x": -770.9895522337068,
+      "y": 3892.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n539",
+      "parent": "n532",
+      "text": "Mead self — play → game → generalized other; Me = internalised attitudes; I = response.",
+      "x": -770.9895522337068,
+      "y": 3967.0719349290425,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n540",
+      "parent": "n523",
+      "text": "10-marker structure",
+      "x": -510.98955223370683,
+      "y": 4154.571934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n541",
+      "parent": "n540",
+      "text": "Open with precise definition or central proposition.",
+      "x": -770.9895522337068,
+      "y": 4042.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n542",
+      "parent": "n540",
+      "text": "Explain two or three core elements with accurate terminology.",
+      "x": -770.9895522337068,
+      "y": 4117.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n543",
+      "parent": "n540",
+      "text": "Add one sociological illustration or brief comparison.",
+      "x": -770.9895522337068,
+      "y": 4192.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n544",
+      "parent": "n540",
+      "text": "Close with a qualification, limitation or contemporary relevance.",
+      "x": -770.9895522337068,
+      "y": 4267.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n545",
+      "parent": "n523",
+      "text": "20-marker structure",
+      "x": -510.98955223370683,
+      "y": 4529.571934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n546",
+      "parent": "n545",
+      "text": "Introduction — define concept and situate thinker’s intellectual project.",
+      "x": -770.9895522337068,
+      "y": 4342.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n547",
+      "parent": "n545",
+      "text": "Conceptual core — explain mechanism in logical sequence.",
+      "x": -770.9895522337068,
+      "y": 4417.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n548",
+      "parent": "n545",
+      "text": "Elaboration — add dimensions, types or stages required by the question.",
+      "x": -770.9895522337068,
+      "y": 4492.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n549",
+      "parent": "n545",
+      "text": "Critical evaluation — include relevant criticisms and limits.",
+      "x": -770.9895522337068,
+      "y": 4567.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n550",
+      "parent": "n545",
+      "text": "Application/comparison — use grounded contemporary or Indian example, or another thinker.",
+      "x": -770.9895522337068,
+      "y": 4642.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n551",
+      "parent": "n545",
+      "text": "Conclusion — balanced judgement that directly answers the command word.",
+      "x": -770.9895522337068,
+      "y": 4717.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n552",
+      "parent": "n523",
+      "text": "Command words",
+      "x": -510.98955223370683,
+      "y": 4942.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n553",
+      "parent": "n552",
+      "text": "Explain — define, unpack mechanism and connect components.",
+      "x": -770.9895522337068,
+      "y": 4792.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n554",
+      "parent": "n552",
+      "text": "Examine — break into dimensions, assess logic and identify qualifications.",
+      "x": -770.9895522337068,
+      "y": 4867.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n555",
+      "parent": "n552",
+      "text": "Critically examine / assess — explain, evaluate strengths and limitations, reach reasoned judgement.",
+      "x": -770.9895522337068,
+      "y": 4942.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n556",
+      "parent": "n552",
+      "text": "Compare — use common dimensions; avoid disconnected mini-essays.",
+      "x": -770.9895522337068,
+      "y": 5017.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n557",
+      "parent": "n552",
+      "text": "Discuss relevance — state original proposition, apply to current conditions and identify limits.",
+      "x": -770.9895522337068,
+      "y": 5092.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n558",
+      "parent": "n523",
+      "text": "Common conceptual errors",
+      "x": -510.98955223370683,
+      "y": 5617.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n559",
+      "parent": "n558",
+      "text": "❗ Do not reduce Marx to economic determinism.",
+      "x": -770.9895522337068,
+      "y": 5167.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n560",
+      "parent": "n558",
+      "text": "❗ Do not conflate alienation, exploitation and commodity fetishism.",
+      "x": -770.9895522337068,
+      "y": 5242.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n561",
+      "parent": "n558",
+      "text": "❗ Do not define social facts as merely common habits or statistics.",
+      "x": -770.9895522337068,
+      "y": 5317.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n562",
+      "parent": "n558",
+      "text": "❗ Do not equate mechanical solidarity with a simplistic primitive/modern hierarchy.",
+      "x": -770.9895522337068,
+      "y": 5392.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n563",
+      "parent": "n558",
+      "text": "❗ Do not confuse Durkheimian anomie with Mertonian strain.",
+      "x": -770.9895522337068,
+      "y": 5467.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n564",
+      "parent": "n558",
+      "text": "❗ Ideal types are not moral ideals or empirical averages.",
+      "x": -770.9895522337068,
+      "y": 5542.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n565",
+      "parent": "n558",
+      "text": "❗ Authority is legitimate domination; power is broader.",
+      "x": -770.9895522337068,
+      "y": 5617.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n566",
+      "parent": "n558",
+      "text": "❗ Protestantism did not single-handedly cause capitalism in Weber’s thesis.",
+      "x": -770.9895522337068,
+      "y": 5692.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n567",
+      "parent": "n558",
+      "text": "❗ Pattern variables are not fixed labels for entire societies.",
+      "x": -770.9895522337068,
+      "y": 5767.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n568",
+      "parent": "n558",
+      "text": "❗ Do not assume every institution benefits everyone.",
+      "x": -770.9895522337068,
+      "y": 5842.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n569",
+      "parent": "n558",
+      "text": "❗ Not every unintended consequence is a latent function.",
+      "x": -770.9895522337068,
+      "y": 5917.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n570",
+      "parent": "n558",
+      "text": "❗ Merton’s adaptations are not personality types.",
+      "x": -770.9895522337068,
+      "y": 5992.071934929043,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n571",
+      "parent": "n558",
+      "text": "❗ Mead’s I and Me are phases of a process, not separate selves.",
+      "x": -770.9895522337068,
+      "y": 6067.071934929043,
+      "color": "#7a3fb0"
+    }
+  ],
+  "links": []
+}
