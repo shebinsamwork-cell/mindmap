@@ -1,0 +1,22 @@
+{
+  "title": "India Bangladesh",
+  "nodes": [
+    {
+      "id": "7j343md",
+      "parent": null,
+      "text": "India - Bangladesh",
+      "x": -87.08333333333331,
+      "y": -45.83333333333328,
+      "color": "#4b47c9",
+      "collapsed": false
+    },
+    {
+      "id": "y02qzjl",
+      "parent": "7j343md",
+      "text": "New idea",
+      "x": 152.91666666666669,
+      "y": -45.83333333333328,
+      "color": "#61187c"
+    }
+  ]
+}
