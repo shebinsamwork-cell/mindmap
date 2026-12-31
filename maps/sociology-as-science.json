@@ -1,0 +1,2959 @@
+{
+  "title": "Sociology as Science",
+  "twoSided": true,
+  "nodes": [
+    {
+      "id": "n1",
+      "parent": null,
+      "text": "Sociology as Science",
+      "x": 0,
+      "y": 0,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n2",
+      "parent": "n1",
+      "text": "Science, Scientific Method and Critique",
+      "x": 260,
+      "y": -4415.625,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n3",
+      "parent": "n2",
+      "text": "Science: two conceptions",
+      "x": 520,
+      "y": -6721.875,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n4",
+      "parent": "n3",
+      "text": "💡 Science as organised knowledge",
+      "x": 780,
+      "y": -6834.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n5",
+      "parent": "n4",
+      "text": "💡 Concepts, propositions and explanations",
+      "x": 1040,
+      "y": -6909.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n6",
+      "parent": "n4",
+      "text": "💡 Accumulated findings and theories",
+      "x": 1040,
+      "y": -6834.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n7",
+      "parent": "n4",
+      "text": "❗ Risk: knowledge appears settled",
+      "x": 1040,
+      "y": -6759.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n8",
+      "parent": "n3",
+      "text": "💡 Science as method of inquiry",
+      "x": 780,
+      "y": -6609.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n9",
+      "parent": "n8",
+      "text": "💡 Systematic, evidence-oriented process",
+      "x": 1040,
+      "y": -6684.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n10",
+      "parent": "n8",
+      "text": "💡 Critical, self-correcting inquiry",
+      "x": 1040,
+      "y": -6609.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n11",
+      "parent": "n8",
+      "text": "💡 Claims remain provisional",
+      "x": 1040,
+      "y": -6534.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n12",
+      "parent": "n2",
+      "text": "Characteristics of scientific inquiry",
+      "x": 520,
+      "y": -6121.875,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n13",
+      "parent": "n12",
+      "text": "💡 Empirical grounding",
+      "x": 780,
+      "y": -6459.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n14",
+      "parent": "n12",
+      "text": "💡 Systematic procedure",
+      "x": 780,
+      "y": -6384.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n15",
+      "parent": "n12",
+      "text": "💡 Conceptual clarity and operationalisation",
+      "x": 780,
+      "y": -6309.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n16",
+      "parent": "n12",
+      "text": "💡 Logical consistency",
+      "x": 780,
+      "y": -6234.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n17",
+      "parent": "n12",
+      "text": "💡 Theoretical orientation",
+      "x": 780,
+      "y": -6159.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n18",
+      "parent": "n12",
+      "text": "💡 Testability and criticisability",
+      "x": 780,
+      "y": -6084.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n19",
+      "parent": "n12",
+      "text": "💡 Intersubjective scrutiny",
+      "x": 780,
+      "y": -6009.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n20",
+      "parent": "n12",
+      "text": "💡 Cumulative and self-correcting",
+      "x": 780,
+      "y": -5934.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n21",
+      "parent": "n12",
+      "text": "💡 Reflexivity",
+      "x": 780,
+      "y": -5859.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n22",
+      "parent": "n12",
+      "text": "💡 Explanatory adequacy and mechanisms",
+      "x": 780,
+      "y": -5784.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n23",
+      "parent": "n2",
+      "text": "Four commonly cited preconditions",
+      "x": 520,
+      "y": -5353.125,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n24",
+      "parent": "n23",
+      "text": "💡 Intersubjective reliability",
+      "x": 780,
+      "y": -5634.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n25",
+      "parent": "n24",
+      "text": "💡 Procedures open to examination",
+      "x": 1040,
+      "y": -5709.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n26",
+      "parent": "n24",
+      "text": "📌 Transparent coding and definitions",
+      "x": 1040,
+      "y": -5634.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n27",
+      "parent": "n24",
+      "text": "❗ Agreement alone does not prove truth",
+      "x": 1040,
+      "y": -5559.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n28",
+      "parent": "n23",
+      "text": "💡 Objectivity",
+      "x": 780,
+      "y": -5446.875,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n29",
+      "parent": "n28",
+      "text": "💡 Evidence and reason discipline claims",
+      "x": 1040,
+      "y": -5484.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n30",
+      "parent": "n28",
+      "text": "❗ Complete detachment is unrealistic",
+      "x": 1040,
+      "y": -5409.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n31",
+      "parent": "n23",
+      "text": "💡 Quantifiability",
+      "x": 780,
+      "y": -5259.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n32",
+      "parent": "n31",
+      "text": "💡 Measurement of social dimensions",
+      "x": 1040,
+      "y": -5334.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n33",
+      "parent": "n31",
+      "text": "📌 Rates, literacy, income and migration",
+      "x": 1040,
+      "y": -5259.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n34",
+      "parent": "n31",
+      "text": "❗ Not compulsory for every inquiry",
+      "x": 1040,
+      "y": -5184.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n35",
+      "parent": "n23",
+      "text": "💡 Theoretical orientation",
+      "x": 780,
+      "y": -5071.875,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n36",
+      "parent": "n35",
+      "text": "💡 Facts organised through concepts",
+      "x": 1040,
+      "y": -5109.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n37",
+      "parent": "n35",
+      "text": "📌 Durkheim: integration and suicide",
+      "x": 1040,
+      "y": -5034.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n38",
+      "parent": "n2",
+      "text": "Is Sociology a science?",
+      "x": 520,
+      "y": -4359.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n39",
+      "parent": "n38",
+      "text": "💡 Arguments supporting scientific status",
+      "x": 780,
+      "y": -4771.875,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n40",
+      "parent": "n39",
+      "text": "💡 Systematic observation and evidence",
+      "x": 1040,
+      "y": -4959.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n41",
+      "parent": "n39",
+      "text": "💡 Surveys, interviews, ethnography and statistics",
+      "x": 1040,
+      "y": -4884.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n42",
+      "parent": "n39",
+      "text": "💡 Concepts and explanatory theories",
+      "x": 1040,
+      "y": -4809.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n43",
+      "parent": "n39",
+      "text": "💡 Causal mechanisms and patterned relations",
+      "x": 1040,
+      "y": -4734.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n44",
+      "parent": "n39",
+      "text": "💡 Peer criticism and re-analysis",
+      "x": 1040,
+      "y": -4659.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n45",
+      "parent": "n39",
+      "text": "💡 Explicit methods and revisable conclusions",
+      "x": 1040,
+      "y": -4584.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n46",
+      "parent": "n38",
+      "text": "💡 Limits of natural-science analogy",
+      "x": 780,
+      "y": -4284.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n47",
+      "parent": "n46",
+      "text": "💡 Subjective meaning and consciousness",
+      "x": 1040,
+      "y": -4509.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n48",
+      "parent": "n46",
+      "text": "💡 Reflexivity of social actors",
+      "x": 1040,
+      "y": -4434.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n49",
+      "parent": "n46",
+      "text": "💡 Value involvement",
+      "x": 1040,
+      "y": -4359.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n50",
+      "parent": "n46",
+      "text": "💡 Historical and cultural specificity",
+      "x": 1040,
+      "y": -4284.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n51",
+      "parent": "n46",
+      "text": "💡 Researcher reactivity",
+      "x": 1040,
+      "y": -4209.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n52",
+      "parent": "n46",
+      "text": "💡 Ethical limits on experiments",
+      "x": 1040,
+      "y": -4134.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n53",
+      "parent": "n46",
+      "text": "💡 Theory-laden observation",
+      "x": 1040,
+      "y": -4059.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n54",
+      "parent": "n38",
+      "text": "💡 Balanced conclusion",
+      "x": 780,
+      "y": -3946.875,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n55",
+      "parent": "n54",
+      "text": "💡 Scientific rigour, not imitation of physics",
+      "x": 1040,
+      "y": -3984.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n56",
+      "parent": "n54",
+      "text": "💡 Methods must fit meaningful social reality",
+      "x": 1040,
+      "y": -3909.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n57",
+      "parent": "n2",
+      "text": "Scientific reasoning and method",
+      "x": 520,
+      "y": -2109.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n58",
+      "parent": "n57",
+      "text": "💡 Research sequence",
+      "x": 780,
+      "y": -3646.875,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n59",
+      "parent": "n58",
+      "text": "💡 Research problem and literature",
+      "x": 1040,
+      "y": -3834.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n60",
+      "parent": "n58",
+      "text": "💡 Conceptualisation and questions",
+      "x": 1040,
+      "y": -3759.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n61",
+      "parent": "n58",
+      "text": "💡 Design and data collection",
+      "x": 1040,
+      "y": -3684.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n62",
+      "parent": "n58",
+      "text": "💡 Analysis, testing and interpretation",
+      "x": 1040,
+      "y": -3609.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n63",
+      "parent": "n58",
+      "text": "💡 Qualified conclusion and scrutiny",
+      "x": 1040,
+      "y": -3534.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n64",
+      "parent": "n58",
+      "text": "💡 Iterative rather than rigid sequence",
+      "x": 1040,
+      "y": -3459.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n65",
+      "parent": "n57",
+      "text": "💡 Core reasoning concepts",
+      "x": 780,
+      "y": -3084.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n66",
+      "parent": "n65",
+      "text": "💡 Empiricism",
+      "x": 1040,
+      "y": -3384.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n67",
+      "parent": "n65",
+      "text": "💡 Induction: cases to patterns",
+      "x": 1040,
+      "y": -3309.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n68",
+      "parent": "n65",
+      "text": "💡 Deduction: theory to testable expectations",
+      "x": 1040,
+      "y": -3234.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n69",
+      "parent": "n65",
+      "text": "💡 Abduction: plausible explanation of surprise",
+      "x": 1040,
+      "y": -3159.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n70",
+      "parent": "n65",
+      "text": "💡 Hypothesis",
+      "x": 1040,
+      "y": -3084.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n71",
+      "parent": "n65",
+      "text": "💡 Reliability",
+      "x": 1040,
+      "y": -3009.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n72",
+      "parent": "n65",
+      "text": "💡 Validity",
+      "x": 1040,
+      "y": -2934.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n73",
+      "parent": "n65",
+      "text": "💡 Generalisation",
+      "x": 1040,
+      "y": -2859.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n74",
+      "parent": "n65",
+      "text": "💡 Triangulation",
+      "x": 1040,
+      "y": -2784.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n75",
+      "parent": "n57",
+      "text": "👤 Karl Popper",
+      "x": 780,
+      "y": -2484.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n76",
+      "parent": "n75",
+      "text": "💡 Falsifiability and critical rationalism",
+      "x": 1040,
+      "y": -2709.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n77",
+      "parent": "n75",
+      "text": "💡 Problem of induction",
+      "x": 1040,
+      "y": -2634.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n78",
+      "parent": "n75",
+      "text": "💡 Conjectures and refutations",
+      "x": 1040,
+      "y": -2559.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n79",
+      "parent": "n75",
+      "text": "💡 Severe tests and corroboration",
+      "x": 1040,
+      "y": -2484.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n80",
+      "parent": "n75",
+      "text": "📌 Black swan illustration",
+      "x": 1040,
+      "y": -2409.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n81",
+      "parent": "n75",
+      "text": "❗ Limit: complex probabilistic theories",
+      "x": 1040,
+      "y": -2334.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n82",
+      "parent": "n75",
+      "text": "📌 The Logic of Scientific Discovery",
+      "x": 1040,
+      "y": -2259.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n83",
+      "parent": "n57",
+      "text": "👤 Thomas Kuhn",
+      "x": 780,
+      "y": -1921.875,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n84",
+      "parent": "n83",
+      "text": "💡 Paradigm",
+      "x": 1040,
+      "y": -2184.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n85",
+      "parent": "n83",
+      "text": "💡 Normal science and puzzle-solving",
+      "x": 1040,
+      "y": -2109.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n86",
+      "parent": "n83",
+      "text": "💡 Anomalies and crisis",
+      "x": 1040,
+      "y": -2034.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n87",
+      "parent": "n83",
+      "text": "💡 Scientific revolution and paradigm shift",
+      "x": 1040,
+      "y": -1959.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n88",
+      "parent": "n83",
+      "text": "💡 Incommensurability",
+      "x": 1040,
+      "y": -1884.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n89",
+      "parent": "n83",
+      "text": "💡 Theory-ladenness",
+      "x": 1040,
+      "y": -1809.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n90",
+      "parent": "n83",
+      "text": "❗ Do not equate Kuhn with irrationalism",
+      "x": 1040,
+      "y": -1734.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n91",
+      "parent": "n83",
+      "text": "📌 The Structure of Scientific Revolutions",
+      "x": 1040,
+      "y": -1659.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n92",
+      "parent": "n57",
+      "text": "👤 Paul Feyerabend",
+      "x": 780,
+      "y": -1396.875,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n93",
+      "parent": "n92",
+      "text": "💡 Epistemological anarchism",
+      "x": 1040,
+      "y": -1584.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n94",
+      "parent": "n92",
+      "text": "💡 Critique of universal fixed method",
+      "x": 1040,
+      "y": -1509.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n95",
+      "parent": "n92",
+      "text": "💡 “Anything goes” as methodological critique",
+      "x": 1040,
+      "y": -1434.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n96",
+      "parent": "n92",
+      "text": "💡 Pluralism and creativity",
+      "x": 1040,
+      "y": -1359.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n97",
+      "parent": "n92",
+      "text": "❗ Pluralism is not arbitrariness",
+      "x": 1040,
+      "y": -1284.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n98",
+      "parent": "n92",
+      "text": "📌 Against Method",
+      "x": 1040,
+      "y": -1209.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n99",
+      "parent": "n57",
+      "text": "👤 David Deutsch",
+      "x": 780,
+      "y": -946.875,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n100",
+      "parent": "n99",
+      "text": "💡 Explanatory depth",
+      "x": 1040,
+      "y": -1134.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n101",
+      "parent": "n99",
+      "text": "💡 Hard-to-vary explanations",
+      "x": 1040,
+      "y": -1059.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n102",
+      "parent": "n99",
+      "text": "💡 Explanatory reach",
+      "x": 1040,
+      "y": -984.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n103",
+      "parent": "n99",
+      "text": "💡 Fallibilism and revisable knowledge",
+      "x": 1040,
+      "y": -909.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n104",
+      "parent": "n99",
+      "text": "📌 Explain mechanisms beyond correlation",
+      "x": 1040,
+      "y": -834.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n105",
+      "parent": "n99",
+      "text": "📌 The Beginning of Infinity",
+      "x": 1040,
+      "y": -759.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n106",
+      "parent": "n57",
+      "text": "💡 Nomothetic and idiographic approaches",
+      "x": 780,
+      "y": -571.875,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n107",
+      "parent": "n106",
+      "text": "💡 Nomothetic: general patterns",
+      "x": 1040,
+      "y": -684.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n108",
+      "parent": "n106",
+      "text": "💡 Idiographic: particular historical context",
+      "x": 1040,
+      "y": -609.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n109",
+      "parent": "n106",
+      "text": "👤 Windelband and Rickert",
+      "x": 1040,
+      "y": -534.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n110",
+      "parent": "n106",
+      "text": "💡 Sociology can combine both",
+      "x": 1040,
+      "y": -459.375,
+      "color": "#c2305f"
+    },
+    {
+      "id": "n111",
+      "parent": "n1",
+      "text": "Positivism and its Critique",
+      "x": 260,
+      "y": 1284.375,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n112",
+      "parent": "n111",
+      "text": "Meaning and postulates",
+      "x": 520,
+      "y": -196.875,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n113",
+      "parent": "n112",
+      "text": "💡 Empiricism",
+      "x": 780,
+      "y": -384.375,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n114",
+      "parent": "n112",
+      "text": "💡 Inductivism",
+      "x": 780,
+      "y": -309.375,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n115",
+      "parent": "n112",
+      "text": "💡 Naturalism and methodological unity",
+      "x": 780,
+      "y": -234.375,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n116",
+      "parent": "n112",
+      "text": "💡 Search for regularities and causal relations",
+      "x": 780,
+      "y": -159.375,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n117",
+      "parent": "n112",
+      "text": "💡 Explicit concepts and indicators",
+      "x": 780,
+      "y": -84.375,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n118",
+      "parent": "n112",
+      "text": "💡 Empirical description versus moral prescription",
+      "x": 780,
+      "y": -9.375,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n119",
+      "parent": "n111",
+      "text": "Auguste Comte",
+      "x": 520,
+      "y": 403.125,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n120",
+      "parent": "n119",
+      "text": "💡 Law of three stages",
+      "x": 780,
+      "y": 140.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n121",
+      "parent": "n120",
+      "text": "💡 Theological stage",
+      "x": 1040,
+      "y": 65.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n122",
+      "parent": "n120",
+      "text": "💡 Metaphysical stage",
+      "x": 1040,
+      "y": 140.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n123",
+      "parent": "n120",
+      "text": "💡 Positive stage",
+      "x": 1040,
+      "y": 215.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n124",
+      "parent": "n119",
+      "text": "💡 Hierarchy: mathematics to Sociology",
+      "x": 780,
+      "y": 290.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n125",
+      "parent": "n119",
+      "text": "💡 Sociology as most complex science",
+      "x": 780,
+      "y": 365.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n126",
+      "parent": "n119",
+      "text": "💡 Social statics: order",
+      "x": 780,
+      "y": 440.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n127",
+      "parent": "n119",
+      "text": "💡 Social dynamics: change",
+      "x": 780,
+      "y": 515.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n128",
+      "parent": "n119",
+      "text": "❗ Linear evolutionary scheme criticised",
+      "x": 780,
+      "y": 590.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n129",
+      "parent": "n119",
+      "text": "📌 Course of Positive Philosophy",
+      "x": 780,
+      "y": 665.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n130",
+      "parent": "n111",
+      "text": "Émile Durkheim",
+      "x": 520,
+      "y": 1228.125,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n131",
+      "parent": "n130",
+      "text": "💡 Social facts",
+      "x": 780,
+      "y": 853.125,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n132",
+      "parent": "n131",
+      "text": "💡 External to individuals",
+      "x": 1040,
+      "y": 740.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n133",
+      "parent": "n131",
+      "text": "💡 Coercive power",
+      "x": 1040,
+      "y": 815.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n134",
+      "parent": "n131",
+      "text": "💡 Ways of acting, thinking and feeling",
+      "x": 1040,
+      "y": 890.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n135",
+      "parent": "n131",
+      "text": "📌 Law, language, norms and rates",
+      "x": 1040,
+      "y": 965.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n136",
+      "parent": "n130",
+      "text": "💡 Rules of sociological method",
+      "x": 780,
+      "y": 1190.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n137",
+      "parent": "n136",
+      "text": "💡 Treat social facts as things",
+      "x": 1040,
+      "y": 1040.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n138",
+      "parent": "n136",
+      "text": "💡 Distinguish normal and pathological",
+      "x": 1040,
+      "y": 1115.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n139",
+      "parent": "n136",
+      "text": "💡 Classify social types",
+      "x": 1040,
+      "y": 1190.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n140",
+      "parent": "n136",
+      "text": "💡 Explain social facts through social facts",
+      "x": 1040,
+      "y": 1265.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n141",
+      "parent": "n136",
+      "text": "💡 Comparison as method of proof",
+      "x": 1040,
+      "y": 1340.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n142",
+      "parent": "n130",
+      "text": "💡 Suicide as methodological illustration",
+      "x": 780,
+      "y": 1603.125,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n143",
+      "parent": "n142",
+      "text": "📌 Official statistics reveal patterned rates",
+      "x": 1040,
+      "y": 1415.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n144",
+      "parent": "n142",
+      "text": "💡 Social integration and regulation",
+      "x": 1040,
+      "y": 1490.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n145",
+      "parent": "n142",
+      "text": "💡 Egoistic, altruistic and anomic suicide",
+      "x": 1040,
+      "y": 1565.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n146",
+      "parent": "n142",
+      "text": "❗ Aggregate patterns do not explain every meaning",
+      "x": 1040,
+      "y": 1640.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n147",
+      "parent": "n142",
+      "text": "📌 The Rules of Sociological Method",
+      "x": 1040,
+      "y": 1715.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n148",
+      "parent": "n142",
+      "text": "📌 Suicide",
+      "x": 1040,
+      "y": 1790.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n149",
+      "parent": "n111",
+      "text": "Major critiques of positivism",
+      "x": 520,
+      "y": 2128.125,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n150",
+      "parent": "n149",
+      "text": "👤 Max Weber: Verstehen and causal adequacy",
+      "x": 780,
+      "y": 1865.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n151",
+      "parent": "n149",
+      "text": "👤 Dilthey: human sciences and hermeneutics",
+      "x": 780,
+      "y": 1940.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n152",
+      "parent": "n149",
+      "text": "👤 Mead and Blumer: changing meanings",
+      "x": 780,
+      "y": 2015.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n153",
+      "parent": "n149",
+      "text": "👤 Husserl and Schutz: lifeworld",
+      "x": 780,
+      "y": 2090.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n154",
+      "parent": "n149",
+      "text": "👤 Garfinkel: members’ practical methods",
+      "x": 780,
+      "y": 2165.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n155",
+      "parent": "n149",
+      "text": "👤 Habermas: power and domination",
+      "x": 780,
+      "y": 2240.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n156",
+      "parent": "n149",
+      "text": "👤 Myrdal and Gouldner: value premises",
+      "x": 780,
+      "y": 2315.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n157",
+      "parent": "n149",
+      "text": "💡 Feminist methodology: situated knowledge",
+      "x": 780,
+      "y": 2390.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n158",
+      "parent": "n111",
+      "text": "Strengths and limitations",
+      "x": 520,
+      "y": 2765.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n159",
+      "parent": "n158",
+      "text": "💡 Strengths",
+      "x": 780,
+      "y": 2540.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n160",
+      "parent": "n159",
+      "text": "💡 Clarity and systematic evidence",
+      "x": 1040,
+      "y": 2465.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n161",
+      "parent": "n159",
+      "text": "💡 Patterns, distributions and inequalities",
+      "x": 1040,
+      "y": 2540.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n162",
+      "parent": "n159",
+      "text": "💡 Comparison and policy relevance",
+      "x": 1040,
+      "y": 2615.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n163",
+      "parent": "n158",
+      "text": "❗ Limitations",
+      "x": 780,
+      "y": 2803.125,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n164",
+      "parent": "n163",
+      "text": "❗ Reduces meaning to observable behaviour",
+      "x": 1040,
+      "y": 2690.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n165",
+      "parent": "n163",
+      "text": "❗ Underplays history, context and agency",
+      "x": 1040,
+      "y": 2765.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n166",
+      "parent": "n163",
+      "text": "❗ Overstates universal laws",
+      "x": 1040,
+      "y": 2840.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n167",
+      "parent": "n163",
+      "text": "❗ Conceals values and power",
+      "x": 1040,
+      "y": 2915.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n168",
+      "parent": "n158",
+      "text": "💡 Balanced position: useful but not exclusive",
+      "x": 780,
+      "y": 2990.625,
+      "color": "#0f766e"
+    },
+    {
+      "id": "n169",
+      "parent": "n1",
+      "text": "Theoretical Strands of Research Methodology",
+      "x": 260,
+      "y": 4415.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n170",
+      "parent": "n169",
+      "text": "Major orientations",
+      "x": 520,
+      "y": 3590.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n171",
+      "parent": "n170",
+      "text": "💡 Classical positivism",
+      "x": 780,
+      "y": 3103.125,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n172",
+      "parent": "n171",
+      "text": "💡 Observable regularities",
+      "x": 1040,
+      "y": 3065.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n173",
+      "parent": "n171",
+      "text": "💡 Measurement, comparison and statistics",
+      "x": 1040,
+      "y": 3140.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n174",
+      "parent": "n170",
+      "text": "💡 Neo-positivism",
+      "x": 780,
+      "y": 3253.125,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n175",
+      "parent": "n174",
+      "text": "💡 Formalisation and measurement",
+      "x": 1040,
+      "y": 3215.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n176",
+      "parent": "n174",
+      "text": "💡 Operational definitions and modelling",
+      "x": 1040,
+      "y": 3290.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n177",
+      "parent": "n170",
+      "text": "💡 Post-positivism",
+      "x": 780,
+      "y": 3440.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n178",
+      "parent": "n177",
+      "text": "💡 Reality exists but imperfectly known",
+      "x": 1040,
+      "y": 3365.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n179",
+      "parent": "n177",
+      "text": "💡 Fallible and provisional claims",
+      "x": 1040,
+      "y": 3440.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n180",
+      "parent": "n177",
+      "text": "💡 Critical testing and triangulation",
+      "x": 1040,
+      "y": 3515.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n181",
+      "parent": "n170",
+      "text": "💡 Interpretivism / non-positivism",
+      "x": 780,
+      "y": 3665.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n182",
+      "parent": "n181",
+      "text": "💡 Social action is meaning-laden",
+      "x": 1040,
+      "y": 3590.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n183",
+      "parent": "n181",
+      "text": "💡 Contextual understanding",
+      "x": 1040,
+      "y": 3665.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n184",
+      "parent": "n181",
+      "text": "💡 Interviews, ethnography and observation",
+      "x": 1040,
+      "y": 3740.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n185",
+      "parent": "n170",
+      "text": "💡 Critical methodology",
+      "x": 780,
+      "y": 3853.125,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n186",
+      "parent": "n185",
+      "text": "💡 Knowledge, power and ideology",
+      "x": 1040,
+      "y": 3815.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n187",
+      "parent": "n185",
+      "text": "💡 Emancipatory critique",
+      "x": 1040,
+      "y": 3890.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n188",
+      "parent": "n170",
+      "text": "💡 Feminist methodology",
+      "x": 780,
+      "y": 4078.125,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n189",
+      "parent": "n188",
+      "text": "💡 Situated knowledge",
+      "x": 1040,
+      "y": 3965.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n190",
+      "parent": "n188",
+      "text": "💡 Gendered power shapes research",
+      "x": 1040,
+      "y": 4040.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n191",
+      "parent": "n188",
+      "text": "💡 Standpoint and reflexivity",
+      "x": 1040,
+      "y": 4115.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n192",
+      "parent": "n188",
+      "text": "❗ No single feminist technique",
+      "x": 1040,
+      "y": 4190.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n193",
+      "parent": "n169",
+      "text": "Theory-driven research",
+      "x": 520,
+      "y": 4378.125,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n194",
+      "parent": "n193",
+      "text": "💡 Begins with existing theory",
+      "x": 780,
+      "y": 4265.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n195",
+      "parent": "n193",
+      "text": "💡 Derives propositions or hypotheses",
+      "x": 780,
+      "y": 4340.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n196",
+      "parent": "n193",
+      "text": "💡 Evidence tests and revises theory",
+      "x": 780,
+      "y": 4415.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n197",
+      "parent": "n193",
+      "text": "❗ Risk: confirmation bias",
+      "x": 780,
+      "y": 4490.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n198",
+      "parent": "n169",
+      "text": "Grounded theory",
+      "x": 520,
+      "y": 4790.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n199",
+      "parent": "n198",
+      "text": "👤 Glaser and Strauss",
+      "x": 780,
+      "y": 4565.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n200",
+      "parent": "n198",
+      "text": "💡 Constant comparison",
+      "x": 780,
+      "y": 4640.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n201",
+      "parent": "n198",
+      "text": "💡 Coding and theoretical sampling",
+      "x": 780,
+      "y": 4715.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n202",
+      "parent": "n198",
+      "text": "💡 Iterative data collection and analysis",
+      "x": 780,
+      "y": 4790.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n203",
+      "parent": "n198",
+      "text": "💡 Develops theory from empirical engagement",
+      "x": 780,
+      "y": 4865.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n204",
+      "parent": "n198",
+      "text": "❗ Prior literature is not irrelevant",
+      "x": 780,
+      "y": 4940.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n205",
+      "parent": "n198",
+      "text": "📌 The Discovery of Grounded Theory",
+      "x": 780,
+      "y": 5015.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n206",
+      "parent": "n169",
+      "text": "Theory and fact: reciprocal relation",
+      "x": 520,
+      "y": 5240.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n207",
+      "parent": "n206",
+      "text": "💡 Facts do not interpret themselves",
+      "x": 780,
+      "y": 5090.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n208",
+      "parent": "n206",
+      "text": "💡 Theory organises and directs evidence",
+      "x": 780,
+      "y": 5165.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n209",
+      "parent": "n206",
+      "text": "💡 Evidence constrains and revises theory",
+      "x": 780,
+      "y": 5240.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n210",
+      "parent": "n206",
+      "text": "👤 Merton: middle-range theory",
+      "x": 780,
+      "y": 5315.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n211",
+      "parent": "n206",
+      "text": "💡 Deduction, induction and abduction",
+      "x": 780,
+      "y": 5390.625,
+      "color": "#a85a00"
+    },
+    {
+      "id": "n212",
+      "parent": "n1",
+      "text": "Non-Positivist Methodologies",
+      "x": -260,
+      "y": -3065.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n213",
+      "parent": "n212",
+      "text": "Interpretive sociology: Max Weber",
+      "x": -520,
+      "y": -5165.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n214",
+      "parent": "n213",
+      "text": "💡 Social action: subjective meaning oriented to others",
+      "x": -780,
+      "y": -5503.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n215",
+      "parent": "n213",
+      "text": "💡 Zweckrational: instrumentally rational action",
+      "x": -780,
+      "y": -5428.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n216",
+      "parent": "n213",
+      "text": "💡 Wertrational: value-rational action",
+      "x": -780,
+      "y": -5353.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n217",
+      "parent": "n213",
+      "text": "💡 Affective action",
+      "x": -780,
+      "y": -5278.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n218",
+      "parent": "n213",
+      "text": "💡 Traditional action",
+      "x": -780,
+      "y": -5203.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n219",
+      "parent": "n213",
+      "text": "💡 Verstehen",
+      "x": -780,
+      "y": -5128.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n220",
+      "parent": "n213",
+      "text": "💡 Causal adequacy",
+      "x": -780,
+      "y": -5053.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n221",
+      "parent": "n213",
+      "text": "💡 Ideal types: analytical constructs",
+      "x": -780,
+      "y": -4978.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n222",
+      "parent": "n213",
+      "text": "❗ Interpretation requires evidence and context",
+      "x": -780,
+      "y": -4903.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n223",
+      "parent": "n213",
+      "text": "📌 Economy and Society",
+      "x": -780,
+      "y": -4828.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n224",
+      "parent": "n212",
+      "text": "Phenomenology",
+      "x": -520,
+      "y": -4228.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n225",
+      "parent": "n224",
+      "text": "👤 Edmund Husserl",
+      "x": -780,
+      "y": -4753.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n226",
+      "parent": "n224",
+      "text": "💡 Consciousness and lived experience",
+      "x": -780,
+      "y": -4678.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n227",
+      "parent": "n224",
+      "text": "💡 Epoché / bracketing",
+      "x": -780,
+      "y": -4603.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n228",
+      "parent": "n224",
+      "text": "👤 Alfred Schutz",
+      "x": -780,
+      "y": -4528.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n229",
+      "parent": "n224",
+      "text": "💡 Lifeworld",
+      "x": -780,
+      "y": -4453.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n230",
+      "parent": "n224",
+      "text": "💡 Stocks of knowledge",
+      "x": -780,
+      "y": -4378.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n231",
+      "parent": "n224",
+      "text": "💡 Typifications",
+      "x": -780,
+      "y": -4303.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n232",
+      "parent": "n224",
+      "text": "💡 Intersubjectivity",
+      "x": -780,
+      "y": -4228.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n233",
+      "parent": "n224",
+      "text": "💡 Recipes for routine situations",
+      "x": -780,
+      "y": -4153.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n234",
+      "parent": "n224",
+      "text": "👤 Berger and Luckmann",
+      "x": -780,
+      "y": -4078.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n235",
+      "parent": "n224",
+      "text": "💡 Externalisation",
+      "x": -780,
+      "y": -4003.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n236",
+      "parent": "n224",
+      "text": "💡 Objectivation",
+      "x": -780,
+      "y": -3928.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n237",
+      "parent": "n224",
+      "text": "💡 Internalisation",
+      "x": -780,
+      "y": -3853.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n238",
+      "parent": "n224",
+      "text": "💡 Social construction of reality",
+      "x": -780,
+      "y": -3778.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n239",
+      "parent": "n224",
+      "text": "❗ May underplay macro-power",
+      "x": -780,
+      "y": -3703.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n240",
+      "parent": "n212",
+      "text": "Ethnomethodology",
+      "x": -520,
+      "y": -3253.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n241",
+      "parent": "n240",
+      "text": "👤 Harold Garfinkel",
+      "x": -780,
+      "y": -3628.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n242",
+      "parent": "n240",
+      "text": "💡 Members’ methods",
+      "x": -780,
+      "y": -3553.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n243",
+      "parent": "n240",
+      "text": "💡 Indexicality",
+      "x": -780,
+      "y": -3478.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n244",
+      "parent": "n240",
+      "text": "💡 Reflexivity",
+      "x": -780,
+      "y": -3403.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n245",
+      "parent": "n240",
+      "text": "💡 Accountability",
+      "x": -780,
+      "y": -3328.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n246",
+      "parent": "n240",
+      "text": "💡 Breaching experiments",
+      "x": -780,
+      "y": -3253.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n247",
+      "parent": "n240",
+      "text": "📌 Queue rules as tacit order",
+      "x": -780,
+      "y": -3178.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n248",
+      "parent": "n240",
+      "text": "💡 Context-rich insight",
+      "x": -780,
+      "y": -3103.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n249",
+      "parent": "n240",
+      "text": "❗ Limited population generalisation",
+      "x": -780,
+      "y": -3028.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n250",
+      "parent": "n240",
+      "text": "❗ Not simply participant observation",
+      "x": -780,
+      "y": -2953.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n251",
+      "parent": "n240",
+      "text": "📌 Studies in Ethnomethodology",
+      "x": -780,
+      "y": -2878.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n252",
+      "parent": "n212",
+      "text": "Symbolic interactionism",
+      "x": -520,
+      "y": -2390.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n253",
+      "parent": "n252",
+      "text": "👤 George Herbert Mead",
+      "x": -780,
+      "y": -2803.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n254",
+      "parent": "n252",
+      "text": "💡 Self develops through interaction",
+      "x": -780,
+      "y": -2728.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n255",
+      "parent": "n252",
+      "text": "💡 I: spontaneous response",
+      "x": -780,
+      "y": -2653.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n256",
+      "parent": "n252",
+      "text": "💡 Me: internalised social expectations",
+      "x": -780,
+      "y": -2578.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n257",
+      "parent": "n252",
+      "text": "💡 Role-taking",
+      "x": -780,
+      "y": -2503.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n258",
+      "parent": "n252",
+      "text": "💡 Generalised other",
+      "x": -780,
+      "y": -2428.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n259",
+      "parent": "n252",
+      "text": "👤 Charles Horton Cooley",
+      "x": -780,
+      "y": -2353.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n260",
+      "parent": "n252",
+      "text": "💡 Looking-glass self",
+      "x": -780,
+      "y": -2278.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n261",
+      "parent": "n252",
+      "text": "👤 Herbert Blumer",
+      "x": -780,
+      "y": -2203.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n262",
+      "parent": "n252",
+      "text": "💡 Meaning arises through interaction",
+      "x": -780,
+      "y": -2128.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n263",
+      "parent": "n252",
+      "text": "💡 Meanings modified through interpretation",
+      "x": -780,
+      "y": -2053.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n264",
+      "parent": "n252",
+      "text": "❗ May underplay structural constraints",
+      "x": -780,
+      "y": -1978.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n265",
+      "parent": "n212",
+      "text": "Dramaturgical perspective",
+      "x": -520,
+      "y": -1790.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n266",
+      "parent": "n265",
+      "text": "👤 Erving Goffman",
+      "x": -780,
+      "y": -1903.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n267",
+      "parent": "n265",
+      "text": "💡 Social interaction as performance",
+      "x": -780,
+      "y": -1828.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n268",
+      "parent": "n265",
+      "text": "💡 Front stage and back stage",
+      "x": -780,
+      "y": -1753.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n269",
+      "parent": "n265",
+      "text": "💡 Impression management",
+      "x": -780,
+      "y": -1678.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n270",
+      "parent": "n212",
+      "text": "Feminist methodologies",
+      "x": -520,
+      "y": -1378.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n271",
+      "parent": "n270",
+      "text": "👤 Dorothy Smith: institutional ethnography",
+      "x": -780,
+      "y": -1603.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n272",
+      "parent": "n270",
+      "text": "👤 Sandra Harding: strong objectivity",
+      "x": -780,
+      "y": -1528.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n273",
+      "parent": "n270",
+      "text": "👤 Donna Haraway: situated knowledges",
+      "x": -780,
+      "y": -1453.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n274",
+      "parent": "n270",
+      "text": "👤 Patricia Hill Collins: Black feminist thought",
+      "x": -780,
+      "y": -1378.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n275",
+      "parent": "n270",
+      "text": "👤 Ann Oakley: interview relationship critique",
+      "x": -780,
+      "y": -1303.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n276",
+      "parent": "n270",
+      "text": "💡 Gendered power and silenced experiences",
+      "x": -780,
+      "y": -1228.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n277",
+      "parent": "n270",
+      "text": "💡 Reflexivity and participatory approaches",
+      "x": -780,
+      "y": -1153.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n278",
+      "parent": "n212",
+      "text": "Critical and post-structural approaches",
+      "x": -520,
+      "y": -965.625,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n279",
+      "parent": "n278",
+      "text": "👤 Habermas: emancipatory knowledge interest",
+      "x": -780,
+      "y": -1078.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n280",
+      "parent": "n278",
+      "text": "👤 Foucault: power/knowledge and discourse",
+      "x": -780,
+      "y": -1003.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n281",
+      "parent": "n278",
+      "text": "💡 Regimes of truth",
+      "x": -780,
+      "y": -928.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n282",
+      "parent": "n278",
+      "text": "👤 Derrida: deconstruction",
+      "x": -780,
+      "y": -853.125,
+      "color": "#7a3fb0"
+    },
+    {
+      "id": "n283",
+      "parent": "n1",
+      "text": "Fact, Value and Objectivity",
+      "x": -260,
+      "y": 478.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n284",
+      "parent": "n283",
+      "text": "Core definitions",
+      "x": -520,
+      "y": -553.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n285",
+      "parent": "n284",
+      "text": "💡 Fact: evidence-supported claim",
+      "x": -780,
+      "y": -778.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n286",
+      "parent": "n284",
+      "text": "💡 Value: normative judgement",
+      "x": -780,
+      "y": -703.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n287",
+      "parent": "n284",
+      "text": "💡 Objectivity: disciplined evidence-based scrutiny",
+      "x": -780,
+      "y": -628.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n288",
+      "parent": "n284",
+      "text": "💡 Value relevance",
+      "x": -780,
+      "y": -553.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n289",
+      "parent": "n284",
+      "text": "💡 Value freedom",
+      "x": -780,
+      "y": -478.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n290",
+      "parent": "n284",
+      "text": "💡 Value neutrality",
+      "x": -780,
+      "y": -403.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n291",
+      "parent": "n284",
+      "text": "💡 Reflexivity",
+      "x": -780,
+      "y": -328.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n292",
+      "parent": "n283",
+      "text": "Max Weber: value relevance and value freedom",
+      "x": -520,
+      "y": -103.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n293",
+      "parent": "n292",
+      "text": "💡 Values shape topic selection",
+      "x": -780,
+      "y": -253.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n294",
+      "parent": "n292",
+      "text": "💡 Empirical analysis disciplined by evidence",
+      "x": -780,
+      "y": -178.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n295",
+      "parent": "n292",
+      "text": "💡 Do not disguise preference as fact",
+      "x": -780,
+      "y": -103.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n296",
+      "parent": "n292",
+      "text": "💡 Separate findings from policy judgement",
+      "x": -780,
+      "y": -28.125,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n297",
+      "parent": "n292",
+      "text": "❗ Weber is not anti-science",
+      "x": -780,
+      "y": 46.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n298",
+      "parent": "n283",
+      "text": "Myrdal and Gouldner",
+      "x": -520,
+      "y": 234.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n299",
+      "parent": "n298",
+      "text": "👤 Myrdal: value premises",
+      "x": -780,
+      "y": 121.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n300",
+      "parent": "n298",
+      "text": "💡 Make assumptions explicit",
+      "x": -780,
+      "y": 196.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n301",
+      "parent": "n298",
+      "text": "👤 Gouldner: reflexive sociology",
+      "x": -780,
+      "y": 271.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n302",
+      "parent": "n298",
+      "text": "💡 Researcher position and institutions matter",
+      "x": -780,
+      "y": 346.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n303",
+      "parent": "n283",
+      "text": "Habermas and Lacey",
+      "x": -520,
+      "y": 496.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n304",
+      "parent": "n303",
+      "text": "💡 Technical, practical and emancipatory interests",
+      "x": -780,
+      "y": 421.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n305",
+      "parent": "n303",
+      "text": "💡 Lacey: impartiality, neutrality, autonomy",
+      "x": -780,
+      "y": 496.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n306",
+      "parent": "n303",
+      "text": "❗ Three concepts are distinct",
+      "x": -780,
+      "y": 571.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n307",
+      "parent": "n283",
+      "text": "Sources of research bias",
+      "x": -520,
+      "y": 909.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n308",
+      "parent": "n307",
+      "text": "💡 Topic selection and institutional priorities",
+      "x": -780,
+      "y": 646.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n309",
+      "parent": "n307",
+      "text": "💡 Problem framing and indicators",
+      "x": -780,
+      "y": 721.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n310",
+      "parent": "n307",
+      "text": "💡 Field access and positionality",
+      "x": -780,
+      "y": 796.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n311",
+      "parent": "n307",
+      "text": "💡 Observation and reactivity",
+      "x": -780,
+      "y": 871.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n312",
+      "parent": "n307",
+      "text": "💡 Interpretation and theory",
+      "x": -780,
+      "y": 946.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n313",
+      "parent": "n307",
+      "text": "💡 Publication incentives",
+      "x": -780,
+      "y": 1021.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n314",
+      "parent": "n307",
+      "text": "📌 Béteille: caste and field access",
+      "x": -780,
+      "y": 1096.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n315",
+      "parent": "n307",
+      "text": "📌 Whyte: Street Corner Society",
+      "x": -780,
+      "y": 1171.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n316",
+      "parent": "n283",
+      "text": "Safeguards for disciplined objectivity",
+      "x": -520,
+      "y": 1509.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n317",
+      "parent": "n316",
+      "text": "💡 Disclose assumptions and limitations",
+      "x": -780,
+      "y": 1246.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n318",
+      "parent": "n316",
+      "text": "💡 Positionality and reflexive field notes",
+      "x": -780,
+      "y": 1321.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n319",
+      "parent": "n316",
+      "text": "💡 Transparent sampling and coding",
+      "x": -780,
+      "y": 1396.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n320",
+      "parent": "n316",
+      "text": "💡 Triangulation",
+      "x": -780,
+      "y": 1471.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n321",
+      "parent": "n316",
+      "text": "💡 Peer review and replication",
+      "x": -780,
+      "y": 1546.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n322",
+      "parent": "n316",
+      "text": "💡 Counter-evidence and negative cases",
+      "x": -780,
+      "y": 1621.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n323",
+      "parent": "n316",
+      "text": "💡 Separate findings from recommendations",
+      "x": -780,
+      "y": 1696.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n324",
+      "parent": "n316",
+      "text": "💡 Disciplined objectivity remains possible",
+      "x": -780,
+      "y": 1771.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n325",
+      "parent": "n1",
+      "text": "PYQ Themes and Answer Angles",
+      "x": -260,
+      "y": 3065.625,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n326",
+      "parent": "n325",
+      "text": "Very high priority",
+      "x": -520,
+      "y": 1921.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n327",
+      "parent": "n326",
+      "text": "❓ Positivism and natural-science methods",
+      "x": -780,
+      "y": 1846.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n328",
+      "parent": "n326",
+      "text": "❓ Fact, value, objectivity and Weber",
+      "x": -780,
+      "y": 1921.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n329",
+      "parent": "n326",
+      "text": "❓ Interpretivism and non-positivist methods",
+      "x": -780,
+      "y": 1996.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n330",
+      "parent": "n325",
+      "text": "High priority",
+      "x": -520,
+      "y": 2146.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n331",
+      "parent": "n330",
+      "text": "❓ Scientific method and its limitations",
+      "x": -780,
+      "y": 2071.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n332",
+      "parent": "n330",
+      "text": "❓ Feminist method and dramaturgy",
+      "x": -780,
+      "y": 2146.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n333",
+      "parent": "n330",
+      "text": "❓ Grounded theory versus theory-driven research",
+      "x": -780,
+      "y": 2221.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n334",
+      "parent": "n325",
+      "text": "2026 PYQ prompts",
+      "x": -520,
+      "y": 2484.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n335",
+      "parent": "n334",
+      "text": "❓ Methods inadequate for complex social phenomena",
+      "x": -780,
+      "y": 2296.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n336",
+      "parent": "n334",
+      "text": "❓ Interpretivism versus positivism",
+      "x": -780,
+      "y": 2371.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n337",
+      "parent": "n334",
+      "text": "❓ Objectivity in sociological research",
+      "x": -780,
+      "y": 2446.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n338",
+      "parent": "n334",
+      "text": "❓ Data and theory relationship",
+      "x": -780,
+      "y": 2521.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n339",
+      "parent": "n334",
+      "text": "❓ Grounded theory versus theory-driven method",
+      "x": -780,
+      "y": 2596.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n340",
+      "parent": "n334",
+      "text": "❓ Definition of the situation",
+      "x": -780,
+      "y": 2671.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n341",
+      "parent": "n325",
+      "text": "2025–2023 PYQ prompts",
+      "x": -520,
+      "y": 2971.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n342",
+      "parent": "n341",
+      "text": "❓ Positivism and arguments against it",
+      "x": -780,
+      "y": 2746.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n343",
+      "parent": "n341",
+      "text": "❓ Natural-science methods in Sociology",
+      "x": -780,
+      "y": 2821.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n344",
+      "parent": "n341",
+      "text": "❓ Weber’s Verstehen and objectivity",
+      "x": -780,
+      "y": 2896.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n345",
+      "parent": "n341",
+      "text": "❓ Objectivity and non-positivist methods",
+      "x": -780,
+      "y": 2971.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n346",
+      "parent": "n341",
+      "text": "❓ Distinctiveness of feminist method",
+      "x": -780,
+      "y": 3046.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n347",
+      "parent": "n341",
+      "text": "❓ Dramaturgical perspective and everyday life",
+      "x": -780,
+      "y": 3121.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n348",
+      "parent": "n341",
+      "text": "❓ Scientific method: characteristics and limits",
+      "x": -780,
+      "y": 3196.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n349",
+      "parent": "n325",
+      "text": "2022–2020 PYQ prompts",
+      "x": -520,
+      "y": 3496.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n350",
+      "parent": "n349",
+      "text": "❓ Objectivity in interpretative research",
+      "x": -780,
+      "y": 3271.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n351",
+      "parent": "n349",
+      "text": "❓ Shortfalls of positivist philosophy",
+      "x": -780,
+      "y": 3346.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n352",
+      "parent": "n349",
+      "text": "❓ Ethnomethodology: reliability and validity",
+      "x": -780,
+      "y": 3421.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n353",
+      "parent": "n349",
+      "text": "❓ Justification for positivist approach",
+      "x": -780,
+      "y": 3496.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n354",
+      "parent": "n349",
+      "text": "❓ Is Sociology a value-free science?",
+      "x": -780,
+      "y": 3571.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n355",
+      "parent": "n349",
+      "text": "❓ Methodology as rules and procedures",
+      "x": -780,
+      "y": 3646.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n356",
+      "parent": "n349",
+      "text": "❓ Phenomenology as critique of positivism",
+      "x": -780,
+      "y": 3721.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n357",
+      "parent": "n325",
+      "text": "2019–2013 PYQ prompts",
+      "x": -520,
+      "y": 4209.375,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n358",
+      "parent": "n357",
+      "text": "❓ Interpretive understanding and limitations",
+      "x": -780,
+      "y": 3796.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n359",
+      "parent": "n357",
+      "text": "❓ Fact and value in Weber",
+      "x": -780,
+      "y": 3871.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n360",
+      "parent": "n357",
+      "text": "❓ Is non-positivist methodology scientific?",
+      "x": -780,
+      "y": 3946.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n361",
+      "parent": "n357",
+      "text": "❓ Durkheim and scientific method",
+      "x": -780,
+      "y": 4021.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n362",
+      "parent": "n357",
+      "text": "❓ Ethnomethodology and phenomenology",
+      "x": -780,
+      "y": 4096.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n363",
+      "parent": "n357",
+      "text": "❓ Positivism and post-positivism",
+      "x": -780,
+      "y": 4171.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n364",
+      "parent": "n357",
+      "text": "❓ Weber and objectivity",
+      "x": -780,
+      "y": 4246.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n365",
+      "parent": "n357",
+      "text": "❓ Value-free Sociology",
+      "x": -780,
+      "y": 4321.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n366",
+      "parent": "n357",
+      "text": "❓ Sociology as science",
+      "x": -780,
+      "y": 4396.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n367",
+      "parent": "n357",
+      "text": "❓ Value neutrality in social research",
+      "x": -780,
+      "y": 4471.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n368",
+      "parent": "n357",
+      "text": "❓ Interpretive versus positivist method",
+      "x": -780,
+      "y": 4546.875,
+      "color": "#1f66b8"
+    },
+    {
+      "id": "n369",
+      "parent": "n357",
+      "text": "❓ Critique of positivistic approach",
+      "x": -780,
+      "y": 4621.875,
+      "color": "#1f66b8"
+    }
+  ],
+  "links": []
+}
