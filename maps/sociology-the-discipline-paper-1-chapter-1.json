@@ -1,0 +1,1734 @@
+{
+  "title": "Sociology: The Discipline — Paper 1 Chapter 1",
+  "twoSided": true,
+  "nodes": [
+    {
+      "id": "n1",
+      "parent": null,
+      "text": "Sociology: The Discipline",
+      "x": 0,
+      "y": 0,
+      "color": "#4b47c9"
+    },
+    {
+      "id": "n97",
+      "parent": "n1",
+      "text": "Paper I Chapter 1: emergence, scope, disciplinary comparisons, and the relationship between Sociology and common sense.",
+      "x": 260,
+      "y": -890.625,
+      "color": "#4b47c9",
+      "icon": "💡"
+    },
+    {
+      "id": "n2",
+      "parent": "n1",
+      "text": "Paper 1: Modernity and Emergence",
+      "x": 260,
+      "y": 890.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n98",
+      "parent": "n2",
+      "text": "Historical and intellectual conditions that made society an object of systematic inquiry.",
+      "x": 520,
+      "y": -815.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n3",
+      "parent": "n2",
+      "text": "Modernity: social transformation",
+      "x": 520,
+      "y": -515.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n99",
+      "parent": "n3",
+      "text": "Transition towards industrial, urban, bureaucratic and interconnected social organisation.",
+      "x": 780,
+      "y": -740.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n4",
+      "parent": "n2",
+      "text": "Enlightenment: intellectual precondition",
+      "x": 520,
+      "y": 9.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n100",
+      "parent": "n4",
+      "text": "Reason, critical inquiry, empiricism, progress and secular explanations challenged inherited authority.",
+      "x": 780,
+      "y": -215.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n5",
+      "parent": "n2",
+      "text": "Renaissance and Reformation",
+      "x": 520,
+      "y": 384.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n101",
+      "parent": "n5",
+      "text": "Humanism, individual inquiry, religious pluralism and weakened medieval authority.",
+      "x": 780,
+      "y": 309.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n6",
+      "parent": "n2",
+      "text": "Scientific Revolution",
+      "x": 520,
+      "y": 571.875,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n102",
+      "parent": "n6",
+      "text": "Observation, mathematical reasoning and law-seeking inquiry strengthened systematic explanation.",
+      "x": 780,
+      "y": 534.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n7",
+      "parent": "n2",
+      "text": "French Revolution: political rupture",
+      "x": 520,
+      "y": 796.875,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n103",
+      "parent": "n7",
+      "text": "Challenge to hereditary privilege and monarchy; liberty, equality, fraternity and new legitimacy.",
+      "x": 780,
+      "y": 684.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n8",
+      "parent": "n2",
+      "text": "Industrial Revolution and capitalism",
+      "x": 520,
+      "y": 1209.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n104",
+      "parent": "n8",
+      "text": "Factory production, wage labour, capital accumulation, markets and changing social relations.",
+      "x": 780,
+      "y": 984.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n9",
+      "parent": "n2",
+      "text": "Social question: modern problems",
+      "x": 520,
+      "y": 1696.875,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n105",
+      "parent": "n9",
+      "text": "Inequality, anomie, urban anonymity, bureaucracy, political disorder and gendered exclusions.",
+      "x": 780,
+      "y": 1509.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n10",
+      "parent": "n2",
+      "text": "Counter-Enlightenment response",
+      "x": 520,
+      "y": 2071.875,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n106",
+      "parent": "n10",
+      "text": "Conservative emphasis on continuity, tradition, authority, religion, community and social order.",
+      "x": 780,
+      "y": 1959.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n11",
+      "parent": "n2",
+      "text": "Intellectual currents",
+      "x": 520,
+      "y": 2371.875,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n107",
+      "parent": "n11",
+      "text": "Positivism, utilitarianism, liberalism, socialism, conservatism and evolutionary thought.",
+      "x": 780,
+      "y": 2259.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n12",
+      "parent": "n2",
+      "text": "Institutionalisation of Sociology",
+      "x": 520,
+      "y": 2596.875,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n108",
+      "parent": "n12",
+      "text": "Sociology developed through nineteenth-century inquiry, research and academic institutionalisation.",
+      "x": 780,
+      "y": 2559.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n13",
+      "parent": "n3",
+      "text": "Economic transformation",
+      "x": 780,
+      "y": -665.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n109",
+      "parent": "n13",
+      "text": "Industrial capitalism, wage labour, factory production and expanding markets.",
+      "x": 1040,
+      "y": -665.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n14",
+      "parent": "n3",
+      "text": "Political transformation",
+      "x": 780,
+      "y": -590.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n110",
+      "parent": "n14",
+      "text": "Nation-state, constitutionalism, citizenship, bureaucracy and mass politics.",
+      "x": 1040,
+      "y": -590.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n15",
+      "parent": "n3",
+      "text": "Social transformation",
+      "x": 780,
+      "y": -515.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n111",
+      "parent": "n15",
+      "text": "Class formation, mobility, anonymity and changing solidarities.",
+      "x": 1040,
+      "y": -515.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n16",
+      "parent": "n3",
+      "text": "Cultural transformation",
+      "x": 780,
+      "y": -440.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n112",
+      "parent": "n16",
+      "text": "Rational inquiry, secularisation and contested inherited authority.",
+      "x": 1040,
+      "y": -440.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n17",
+      "parent": "n3",
+      "text": "Spatial transformation",
+      "x": 780,
+      "y": -365.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n113",
+      "parent": "n17",
+      "text": "Urbanisation, population concentration and new urban problems.",
+      "x": 1040,
+      "y": -365.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n18",
+      "parent": "n3",
+      "text": "Institutional differentiation",
+      "x": 780,
+      "y": -290.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n114",
+      "parent": "n18",
+      "text": "Formal education, mass media and specialised organisations.",
+      "x": 1040,
+      "y": -290.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n19",
+      "parent": "n4",
+      "text": "Hobbes, Locke, Rousseau",
+      "x": 780,
+      "y": -140.625,
+      "color": "#c2305f",
+      "icon": "👤"
+    },
+    {
+      "id": "n115",
+      "parent": "n19",
+      "text": "Social contract treated political authority as a human institution requiring explanation.",
+      "x": 1040,
+      "y": -140.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n20",
+      "parent": "n4",
+      "text": "Montesquieu",
+      "x": 780,
+      "y": -65.625,
+      "color": "#c2305f",
+      "icon": "👤"
+    },
+    {
+      "id": "n116",
+      "parent": "n20",
+      "text": "Separation of powers and comparative analysis of laws and institutions.",
+      "x": 1040,
+      "y": -65.625,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n21",
+      "parent": "n4",
+      "text": "Immanuel Kant",
+      "x": 780,
+      "y": 9.375,
+      "color": "#c2305f",
+      "icon": "👤"
+    },
+    {
+      "id": "n117",
+      "parent": "n21",
+      "text": "Sapere aude: courage to use one's own understanding.",
+      "x": 1040,
+      "y": 9.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n22",
+      "parent": "n4",
+      "text": "Reason and critical inquiry",
+      "x": 780,
+      "y": 84.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n118",
+      "parent": "n22",
+      "text": "Social arrangements could be questioned rather than accepted as immutable.",
+      "x": 1040,
+      "y": 84.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n23",
+      "parent": "n4",
+      "text": "Empiricism and scientific method",
+      "x": 780,
+      "y": 159.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n119",
+      "parent": "n23",
+      "text": "Knowledge should be supported by observation and evidence.",
+      "x": 1040,
+      "y": 159.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n24",
+      "parent": "n4",
+      "text": "Progress and secular explanation",
+      "x": 780,
+      "y": 234.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n120",
+      "parent": "n24",
+      "text": "Knowledge and deliberate action could improve society.",
+      "x": 1040,
+      "y": 234.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n25",
+      "parent": "n5",
+      "text": "Renaissance humanism",
+      "x": 780,
+      "y": 384.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n121",
+      "parent": "n25",
+      "text": "Humanism, classical learning and individual achievement widened inquiry.",
+      "x": 1040,
+      "y": 384.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n26",
+      "parent": "n5",
+      "text": "Reformation",
+      "x": 780,
+      "y": 459.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n122",
+      "parent": "n26",
+      "text": "Religious authority was challenged, contributing to pluralism and new power relations.",
+      "x": 1040,
+      "y": 459.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n27",
+      "parent": "n6",
+      "text": "Copernicus, Galileo, Newton",
+      "x": 780,
+      "y": 609.375,
+      "color": "#c2305f",
+      "icon": "👤"
+    },
+    {
+      "id": "n123",
+      "parent": "n27",
+      "text": "Scientific exemplars of observation, mathematical reasoning and law-seeking inquiry.",
+      "x": 1040,
+      "y": 609.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n28",
+      "parent": "n7",
+      "text": "Liberty, equality, fraternity",
+      "x": 780,
+      "y": 759.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n124",
+      "parent": "n28",
+      "text": "Revolution challenged estates, inherited privilege and absolute monarchy.",
+      "x": 1040,
+      "y": 759.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n29",
+      "parent": "n7",
+      "text": "Citizenship and sovereignty",
+      "x": 780,
+      "y": 834.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n125",
+      "parent": "n29",
+      "text": "New political institutions raised questions of rights, legitimacy and state formation.",
+      "x": 1040,
+      "y": 834.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n30",
+      "parent": "n7",
+      "text": "Problem of social order",
+      "x": 780,
+      "y": 909.375,
+      "color": "#c2305f",
+      "icon": "❓"
+    },
+    {
+      "id": "n126",
+      "parent": "n30",
+      "text": "Added: Suggested answer angle—explain how rapid political rupture generated concern with cohesion and authority.",
+      "x": 1040,
+      "y": 909.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n31",
+      "parent": "n8",
+      "text": "Factory system and wage labour",
+      "x": 780,
+      "y": 1059.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n127",
+      "parent": "n31",
+      "text": "Workers increasingly depended on wages and employers.",
+      "x": 1040,
+      "y": 1059.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n32",
+      "parent": "n8",
+      "text": "Capitalist class relations",
+      "x": 780,
+      "y": 1134.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n128",
+      "parent": "n32",
+      "text": "Owners of capital and wage workers occupied structurally unequal positions.",
+      "x": 1040,
+      "y": 1134.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n33",
+      "parent": "n8",
+      "text": "Urbanisation and poverty",
+      "x": 780,
+      "y": 1209.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n129",
+      "parent": "n33",
+      "text": "Industrial towns experienced overcrowding, poor sanitation, housing shortages and poverty.",
+      "x": 1040,
+      "y": 1209.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n34",
+      "parent": "n8",
+      "text": "Division of labour",
+      "x": 780,
+      "y": 1284.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n130",
+      "parent": "n34",
+      "text": "Specialisation and interdependence transformed work and community.",
+      "x": 1040,
+      "y": 1284.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n35",
+      "parent": "n8",
+      "text": "Family and gender change",
+      "x": 780,
+      "y": 1359.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n131",
+      "parent": "n35",
+      "text": "Home-work separation, women's and children's labour, and domestic work became central questions.",
+      "x": 1040,
+      "y": 1359.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n36",
+      "parent": "n8",
+      "text": "Labour movements and ideologies",
+      "x": 780,
+      "y": 1434.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n132",
+      "parent": "n36",
+      "text": "Liberalism, socialism, conservatism, trade unionism and reform responded to industrial capitalism.",
+      "x": 1040,
+      "y": 1434.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n37",
+      "parent": "n9",
+      "text": "Marx: class and exploitation",
+      "x": 780,
+      "y": 1584.375,
+      "color": "#c2305f",
+      "icon": "👤"
+    },
+    {
+      "id": "n133",
+      "parent": "n37",
+      "text": "Explains wealth, property and power through capitalist relations and class conflict.",
+      "x": 1040,
+      "y": 1584.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n38",
+      "parent": "n9",
+      "text": "Durkheim: anomie and solidarity",
+      "x": 780,
+      "y": 1659.375,
+      "color": "#c2305f",
+      "icon": "👤"
+    },
+    {
+      "id": "n134",
+      "parent": "n38",
+      "text": "Rapid change raises questions of moral regulation, integration and social cohesion.",
+      "x": 1040,
+      "y": 1659.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n39",
+      "parent": "n9",
+      "text": "Tönnies and Simmel",
+      "x": 780,
+      "y": 1734.375,
+      "color": "#c2305f",
+      "icon": "👤"
+    },
+    {
+      "id": "n135",
+      "parent": "n39",
+      "text": "Community-association change and urban interaction illuminate anonymity and weakened community.",
+      "x": 1040,
+      "y": 1734.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n40",
+      "parent": "n9",
+      "text": "Weber: rationalisation",
+      "x": 780,
+      "y": 1809.375,
+      "color": "#c2305f",
+      "icon": "👤"
+    },
+    {
+      "id": "n136",
+      "parent": "n40",
+      "text": "Bureaucracy and formal rules reshape social action and institutions.",
+      "x": 1040,
+      "y": 1809.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n41",
+      "parent": "n9",
+      "text": "Martineau: gender and exclusion",
+      "x": 780,
+      "y": 1884.375,
+      "color": "#c2305f",
+      "icon": "👤"
+    },
+    {
+      "id": "n137",
+      "parent": "n41",
+      "text": "Highlights whose experiences were excluded from classical accounts.",
+      "x": 1040,
+      "y": 1884.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n42",
+      "parent": "n10",
+      "text": "Burke, de Bonald, de Maistre",
+      "x": 780,
+      "y": 2034.375,
+      "color": "#c2305f",
+      "icon": "👤"
+    },
+    {
+      "id": "n138",
+      "parent": "n42",
+      "text": "Conservative thinkers stressed continuity, authority, religion, family and social order.",
+      "x": 1040,
+      "y": 2034.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n43",
+      "parent": "n10",
+      "text": "Zeitlin's conservative propositions",
+      "x": 780,
+      "y": 2109.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n139",
+      "parent": "n43",
+      "text": "Society exceeds individuals; institutions interdepend; abrupt change may disorganise social life.",
+      "x": 1040,
+      "y": 2109.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n44",
+      "parent": "n10",
+      "text": "Conservative contribution and limits",
+      "x": 780,
+      "y": 2184.375,
+      "color": "#c2305f",
+      "icon": "❗"
+    },
+    {
+      "id": "n140",
+      "parent": "n44",
+      "text": "Helped focus Sociology on institutions and cohesion, but could defend hierarchy and underplay domination.",
+      "x": 1040,
+      "y": 2184.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n45",
+      "parent": "n11",
+      "text": "Comte: positivism",
+      "x": 780,
+      "y": 2334.375,
+      "color": "#c2305f",
+      "icon": "👤"
+    },
+    {
+      "id": "n141",
+      "parent": "n45",
+      "text": "Project of a science of society; statics, dynamics and three stages.",
+      "x": 1040,
+      "y": 2334.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n46",
+      "parent": "n11",
+      "text": "Saint-Simon: industrialism",
+      "x": 780,
+      "y": 2409.375,
+      "color": "#c2305f",
+      "icon": "👤"
+    },
+    {
+      "id": "n142",
+      "parent": "n46",
+      "text": "Intellectual precursor to Comte and science of society.",
+      "x": 1040,
+      "y": 2409.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n47",
+      "parent": "n11",
+      "text": "Spencer: evolution",
+      "x": 780,
+      "y": 2484.375,
+      "color": "#c2305f",
+      "icon": "👤"
+    },
+    {
+      "id": "n143",
+      "parent": "n47",
+      "text": "Evolutionary sociology and organic analogy; avoid endorsing Social Darwinism.",
+      "x": 1040,
+      "y": 2484.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n48",
+      "parent": "n12",
+      "text": "Systematic study of society",
+      "x": 780,
+      "y": 2634.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n144",
+      "parent": "n48",
+      "text": "Sociology emerged as a historically situated inquiry into modern social order and change.",
+      "x": 1040,
+      "y": 2634.375,
+      "color": "#c2305f",
+      "icon": "💡"
+    },
+    {
+      "id": "n49",
+      "parent": "n1",
+      "text": "Paper 1: Scope and Comparisons",
+      "x": -260,
+      "y": -900,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n145",
+      "parent": "n49",
+      "text": "What Sociology studies, its schools of scope, and its relationship with other social sciences.",
+      "x": -520,
+      "y": -1800,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n50",
+      "parent": "n49",
+      "text": "Meaning and scope of Sociology",
+      "x": -520,
+      "y": -1612.5,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n146",
+      "parent": "n50",
+      "text": "Systematic study of social relationships, interaction, groups, institutions, structures and processes.",
+      "x": -780,
+      "y": -1725,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n51",
+      "parent": "n50",
+      "text": "Subject matter",
+      "x": -780,
+      "y": -1650,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n147",
+      "parent": "n51",
+      "text": "Family, religion, economy, politics, education, caste, class, gender, community and social change.",
+      "x": -1040,
+      "y": -1650,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n52",
+      "parent": "n50",
+      "text": "Sociological perspective",
+      "x": -780,
+      "y": -1575,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n148",
+      "parent": "n52",
+      "text": "Connects individual action with social relations, institutions, history, power and patterned processes.",
+      "x": -1040,
+      "y": -1575,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n53",
+      "parent": "n50",
+      "text": "Methods of Sociology",
+      "x": -780,
+      "y": -1500,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n149",
+      "parent": "n53",
+      "text": "Empirical and theoretical; quantitative, qualitative, comparative, historical, interpretive and critical.",
+      "x": -1040,
+      "y": -1500,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n54",
+      "parent": "n49",
+      "text": "Formal / specialistic school",
+      "x": -520,
+      "y": -1275,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n150",
+      "parent": "n54",
+      "text": "Studies specific forms of social relationships and interaction.",
+      "x": -780,
+      "y": -1425,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n55",
+      "parent": "n54",
+      "text": "Georg Simmel",
+      "x": -780,
+      "y": -1350,
+      "color": "#0f766e",
+      "icon": "👤"
+    },
+    {
+      "id": "n151",
+      "parent": "n55",
+      "text": "Forms of interaction; formal sociology.",
+      "x": -1040,
+      "y": -1350,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n56",
+      "parent": "n54",
+      "text": "Ferdinand Tönnies",
+      "x": -780,
+      "y": -1275,
+      "color": "#0f766e",
+      "icon": "👤"
+    },
+    {
+      "id": "n152",
+      "parent": "n56",
+      "text": "Gemeinschaft and Gesellschaft: community and association.",
+      "x": -1040,
+      "y": -1275,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n57",
+      "parent": "n54",
+      "text": "Leopold von Wiese",
+      "x": -780,
+      "y": -1200,
+      "color": "#0f766e",
+      "icon": "👤"
+    },
+    {
+      "id": "n153",
+      "parent": "n57",
+      "text": "Associative and dissociative social processes.",
+      "x": -1040,
+      "y": -1200,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n58",
+      "parent": "n54",
+      "text": "Max Weber",
+      "x": -780,
+      "y": -1125,
+      "color": "#0f766e",
+      "icon": "👤"
+    },
+    {
+      "id": "n154",
+      "parent": "n58",
+      "text": "Meaningful social action and Verstehen; linked to formal-school discussion.",
+      "x": -1040,
+      "y": -1125,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n59",
+      "parent": "n49",
+      "text": "Synthetic school",
+      "x": -520,
+      "y": -900,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n155",
+      "parent": "n59",
+      "text": "Sees Sociology as synthesising social sciences and studying society as a whole.",
+      "x": -780,
+      "y": -1050,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n60",
+      "parent": "n59",
+      "text": "Émile Durkheim",
+      "x": -780,
+      "y": -975,
+      "color": "#0f766e",
+      "icon": "👤"
+    },
+    {
+      "id": "n156",
+      "parent": "n60",
+      "text": "Social morphology, social physiology and general sociology.",
+      "x": -1040,
+      "y": -975,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n61",
+      "parent": "n59",
+      "text": "Morris Ginsberg",
+      "x": -780,
+      "y": -900,
+      "color": "#0f766e",
+      "icon": "👤"
+    },
+    {
+      "id": "n157",
+      "parent": "n61",
+      "text": "Four branches: social morphology, social control, social processes and social pathology.",
+      "x": -1040,
+      "y": -900,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n62",
+      "parent": "n59",
+      "text": "Pitirim Sorokin",
+      "x": -780,
+      "y": -825,
+      "color": "#0f766e",
+      "icon": "👤"
+    },
+    {
+      "id": "n158",
+      "parent": "n62",
+      "text": "Distinguished general and special sociology.",
+      "x": -1040,
+      "y": -825,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n63",
+      "parent": "n59",
+      "text": "L. T. Hobhouse",
+      "x": -780,
+      "y": -750,
+      "color": "#0f766e",
+      "icon": "👤"
+    },
+    {
+      "id": "n159",
+      "parent": "n63",
+      "text": "Associated with the synthetic conception of Sociology.",
+      "x": -1040,
+      "y": -750,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n64",
+      "parent": "n49",
+      "text": "Formal and synthetic debate",
+      "x": -520,
+      "y": -675,
+      "color": "#0f766e",
+      "icon": "❗"
+    },
+    {
+      "id": "n160",
+      "parent": "n64",
+      "text": "Avoid reducing the distinction to micro versus macro; it concerns Sociology's scope and subject matter.",
+      "x": -780,
+      "y": -675,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n65",
+      "parent": "n49",
+      "text": "History and Sociology",
+      "x": -520,
+      "y": -600,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n161",
+      "parent": "n65",
+      "text": "History emphasises events and temporal sequences; Sociology examines patterns, relations and processes; methods overlap.",
+      "x": -780,
+      "y": -600,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n66",
+      "parent": "n49",
+      "text": "Economics and Sociology",
+      "x": -520,
+      "y": -525,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n162",
+      "parent": "n66",
+      "text": "Economics often studies markets and allocation; Sociology situates economic action in institutions and social relations.",
+      "x": -780,
+      "y": -525,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n67",
+      "parent": "n49",
+      "text": "Political Science and Sociology",
+      "x": -520,
+      "y": -450,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n163",
+      "parent": "n67",
+      "text": "Political Science studies political systems and authority; Sociology examines their social bases and contexts.",
+      "x": -780,
+      "y": -450,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n68",
+      "parent": "n49",
+      "text": "Anthropology and Sociology",
+      "x": -520,
+      "y": -375,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n164",
+      "parent": "n68",
+      "text": "Historically distinct emphases and methods; contemporary disciplinary boundaries overlap substantially.",
+      "x": -780,
+      "y": -375,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n69",
+      "parent": "n49",
+      "text": "Psychology and Sociology",
+      "x": -520,
+      "y": -300,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n165",
+      "parent": "n69",
+      "text": "Psychology focuses on individual mind; Sociology explains action through social context and patterned relations.",
+      "x": -780,
+      "y": -300,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n70",
+      "parent": "n49",
+      "text": "Multidisciplinarity and distinctiveness",
+      "x": -520,
+      "y": -225,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n166",
+      "parent": "n70",
+      "text": "Disciplines overlap, while Sociology retains a relational, comparative and contextual perspective.",
+      "x": -780,
+      "y": -225,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n71",
+      "parent": "n49",
+      "text": "Changing scope in globalisation",
+      "x": -520,
+      "y": -150,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n167",
+      "parent": "n71",
+      "text": "Globalisation expands inquiry into migration, diaspora, transnational identities, digital networks and changing work.",
+      "x": -780,
+      "y": -150,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n72",
+      "parent": "n49",
+      "text": "Global-local interaction",
+      "x": -520,
+      "y": -75,
+      "color": "#0f766e",
+      "icon": "📌"
+    },
+    {
+      "id": "n168",
+      "parent": "n72",
+      "text": "Global processes interact with caste, class, gender and regional institutions; they do not replace local structures.",
+      "x": -780,
+      "y": -75,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n73",
+      "parent": "n49",
+      "text": "Disciplinary boundary caution",
+      "x": -520,
+      "y": 0,
+      "color": "#0f766e",
+      "icon": "❗"
+    },
+    {
+      "id": "n169",
+      "parent": "n73",
+      "text": "Avoid absolute claims: Anthropology is not only small-scale, nor Sociology only modern large-scale societies.",
+      "x": -780,
+      "y": 0,
+      "color": "#0f766e",
+      "icon": "💡"
+    },
+    {
+      "id": "n74",
+      "parent": "n1",
+      "text": "Paper 1: Sociology and Common Sense",
+      "x": -280.8130488123992,
+      "y": 1300.2509386999786,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n170",
+      "parent": "n74",
+      "text": "Relationship, differences, advantages and limits of everyday knowledge in sociological inquiry.",
+      "x": -545.9394780374614,
+      "y": 394.9368808406523,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n75",
+      "parent": "n74",
+      "text": "Meaning of common sense",
+      "x": -540.8130488123982,
+      "y": 550.2509386999807,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n171",
+      "parent": "n75",
+      "text": "Everyday, taken-for-granted knowledge often grounded in experience, tradition and local assumptions.",
+      "x": -800.8130488123982,
+      "y": 550.2509386999807,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n76",
+      "parent": "n74",
+      "text": "Shared subject matter",
+      "x": -540.8130488123982,
+      "y": 625.2509386999806,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n172",
+      "parent": "n76",
+      "text": "Both address social relationships, institutions and everyday behaviour.",
+      "x": -800.8130488123982,
+      "y": 625.2509386999806,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n77",
+      "parent": "n74",
+      "text": "Common sense as research starting point",
+      "x": -540.8130488123982,
+      "y": 700.2509386999806,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n173",
+      "parent": "n77",
+      "text": "Can provide observations, local knowledge, questions and hypotheses.",
+      "x": -800.8130488123982,
+      "y": 700.2509386999806,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n78",
+      "parent": "n74",
+      "text": "Systematic sociological inquiry",
+      "x": -540.8130488123982,
+      "y": 775.2509386999805,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n174",
+      "parent": "n78",
+      "text": "Uses concepts, evidence, comparison, critical scrutiny and methodological reasoning.",
+      "x": -800.8130488123982,
+      "y": 775.2509386999805,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n79",
+      "parent": "n74",
+      "text": "Intuition versus systematic method",
+      "x": -540.8130488123982,
+      "y": 850.2509386999801,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n175",
+      "parent": "n79",
+      "text": "Common sense may be anecdotal; Sociology makes reasoning explicit and tests claims.",
+      "x": -800.8130488123982,
+      "y": 850.2509386999801,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n80",
+      "parent": "n74",
+      "text": "Local knowledge versus comparison",
+      "x": -540.8130488123982,
+      "y": 925.2509386999799,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n176",
+      "parent": "n80",
+      "text": "Everyday beliefs are often particular and culture-bound; Sociology seeks reasoned generalisation.",
+      "x": -800.8130488123982,
+      "y": 925.2509386999799,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n81",
+      "parent": "n74",
+      "text": "Stereotypes and taken-for-granted beliefs",
+      "x": -540.8130488123982,
+      "y": 1000.2509386999799,
+      "color": "#a85a00",
+      "icon": "❗"
+    },
+    {
+      "id": "n177",
+      "parent": "n81",
+      "text": "Common sense may reproduce stereotypes, rumour, contradiction and status-quo assumptions.",
+      "x": -800.8130488123982,
+      "y": 1000.2509386999799,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n82",
+      "parent": "n74",
+      "text": "Structural versus individual explanation",
+      "x": -540.8130488123982,
+      "y": 1075.250938699979,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n178",
+      "parent": "n82",
+      "text": "Sociology connects outcomes to institutions, inequality, labour markets, power and social structure.",
+      "x": -800.8130488123982,
+      "y": 1075.250938699979,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n83",
+      "parent": "n74",
+      "text": "Common sense and dominant ideology",
+      "x": -540.8130488123982,
+      "y": 1150.2509386999782,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n179",
+      "parent": "n83",
+      "text": "Everyday assumptions may legitimise hierarchy and dominant ideas.",
+      "x": -800.8130488123982,
+      "y": 1150.2509386999782,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n84",
+      "parent": "n74",
+      "text": "Berger: debunking motif",
+      "x": -540.8130488123982,
+      "y": 1225.2509386999786,
+      "color": "#a85a00",
+      "icon": "👤"
+    },
+    {
+      "id": "n180",
+      "parent": "n84",
+      "text": "Sociology questions surface appearances and taken-for-granted explanations.",
+      "x": -800.8130488123982,
+      "y": 1225.2509386999786,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n85",
+      "parent": "n74",
+      "text": "Mills: sociological imagination",
+      "x": -540.8130488123982,
+      "y": 1300.2509386999786,
+      "color": "#a85a00",
+      "icon": "👤"
+    },
+    {
+      "id": "n181",
+      "parent": "n85",
+      "text": "Connects personal troubles with public issues, biography and history.",
+      "x": -800.8130488123982,
+      "y": 1300.2509386999786,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n86",
+      "parent": "n74",
+      "text": "Schutz: stock of knowledge",
+      "x": -545.939478037461,
+      "y": 1371.2637159693727,
+      "color": "#a85a00",
+      "icon": "👤"
+    },
+    {
+      "id": "n182",
+      "parent": "n86",
+      "text": "Everyday knowledge and typifications help actors interpret social life.",
+      "x": -805.939478037461,
+      "y": 1371.2637159693727,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n87",
+      "parent": "n74",
+      "text": "Garfinkel: ethnomethodology",
+      "x": -545.9394780374613,
+      "y": 1443.985302980456,
+      "color": "#a85a00",
+      "icon": "👤"
+    },
+    {
+      "id": "n183",
+      "parent": "n87",
+      "text": "Studies methods through which people produce everyday social order.",
+      "x": -805.9394780374613,
+      "y": 1443.985302980456,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n88",
+      "parent": "n74",
+      "text": "Gramsci: hegemony and common sense",
+      "x": -545.9394780374613,
+      "y": 1518.985302980456,
+      "color": "#a85a00",
+      "icon": "👤"
+    },
+    {
+      "id": "n184",
+      "parent": "n88",
+      "text": "Dominant ideas can become accepted as ordinary common sense.",
+      "x": -805.9394780374613,
+      "y": 1518.985302980456,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n89",
+      "parent": "n74",
+      "text": "Giddens: double hermeneutic",
+      "x": -547.0786845319194,
+      "y": 1582.5932380358702,
+      "color": "#a85a00",
+      "icon": "👤"
+    },
+    {
+      "id": "n185",
+      "parent": "n89",
+      "text": "Sociological ideas re-enter society and can change the world they describe.",
+      "x": -807.0786845319194,
+      "y": 1582.5932380358702,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n90",
+      "parent": "n74",
+      "text": "Interpretive sociology and meanings",
+      "x": -540.8130488123982,
+      "y": 1675.250938699978,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n186",
+      "parent": "n90",
+      "text": "Understanding social action requires attention to actors' meanings and practical knowledge.",
+      "x": -800.8130488123982,
+      "y": 1675.250938699978,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n91",
+      "parent": "n74",
+      "text": "Poverty: sociological reframing",
+      "x": -546.5090812846908,
+      "y": 1795.819198478323,
+      "color": "#a85a00",
+      "icon": "📌"
+    },
+    {
+      "id": "n187",
+      "parent": "n91",
+      "text": "Move beyond laziness explanations; examine wages, ownership, labour markets, discrimination and unequal opportunity.",
+      "x": -806.5090812846908,
+      "y": 1795.819198478323,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n92",
+      "parent": "n74",
+      "text": "Gendered domestic labour",
+      "x": -539.6738423179388,
+      "y": 1947.1460336070456,
+      "color": "#a85a00",
+      "icon": "📌"
+    },
+    {
+      "id": "n188",
+      "parent": "n92",
+      "text": "Examine socialisation, sexual division of labour, unpaid care and reproduction of labour power.",
+      "x": -799.6738423179388,
+      "y": 1947.1460336070456,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n93",
+      "parent": "n74",
+      "text": "Suicide: social dimensions",
+      "x": -542.5218585540854,
+      "y": 2134.9274765584373,
+      "color": "#a85a00",
+      "icon": "📌"
+    },
+    {
+      "id": "n189",
+      "parent": "n93",
+      "text": "Durkheim studies patterned rates through social integration and regulation without denying individual dimensions.",
+      "x": -802.5218585540854,
+      "y": 2134.9274765584373,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n94",
+      "parent": "n74",
+      "text": "Crime and social context",
+      "x": -539.1042390707102,
+      "y": 2274.8622467425757,
+      "color": "#a85a00",
+      "icon": "📌"
+    },
+    {
+      "id": "n190",
+      "parent": "n94",
+      "text": "Examine opportunity structures, labelling, inequality, institutions and social control.",
+      "x": -799.1042390707102,
+      "y": 2274.8622467425757,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n95",
+      "parent": "n74",
+      "text": "Limits of sharp separation",
+      "x": -543.661065048544,
+      "y": 2525.869650136423,
+      "color": "#a85a00",
+      "icon": "❗"
+    },
+    {
+      "id": "n191",
+      "parent": "n95",
+      "text": "Everyday knowledge can inform inquiry; Sociology tests and contextualises rather than rejecting it wholesale.",
+      "x": -803.661065048544,
+      "y": 2525.869650136423,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n96",
+      "parent": "n74",
+      "text": "Reflexivity and self-correction",
+      "x": -532.8386033511867,
+      "y": 2811.0532483640245,
+      "color": "#a85a00",
+      "icon": "💡"
+    },
+    {
+      "id": "n192",
+      "parent": "n96",
+      "text": "Sociology seeks transparency, validity and systematic revision; complete value-freedom remains debated.",
+      "x": -784.8641578899778,
+      "y": 3051.9954219420065,
+      "color": "#a85a00",
+      "icon": "💡"
+    }
+  ],
+  "links": []
+}
